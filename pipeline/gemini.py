@@ -9,33 +9,41 @@ def _key():
     return k
 
 _discovered = None
+FALLBACK_TEXT_MODELS = ['gemini-2.5-pro', 'gemini-2.5-flash']   # sama seperti repo dimasNarik
+EXCLUDED = re.compile(r'(embedding|tts|image|imagen|veo|audio|live|aqa|bisection|robotics|computer-use|customtools)', re.I)
+
+def score(mid):
+    """sama seperti scoreProModel di dimasNarik: ultra > pro > flash > flash-lite, versi terbaru, stabil > preview > exp"""
+    m = re.match(r'^gemini-(\d+(?:\.\d+)?)', mid); ver = float(m.group(1)) if m else 0
+    tier = 5 if 'ultra' in mid else 4 if '-pro' in mid else 1 if '-flash-lite' in mid else 2 if '-flash' in mid else 1
+    stab = 0 if 'exp' in mid else 1 if 'preview' in mid else 2
+    return tier * 1000 + ver * 100 + stab
+
 def discover():
-    """newest pro/flash text models that support generateContent"""
     global _discovered
     if _discovered is not None: return _discovered
+    found = []
     try:
         r = requests.get(f'{API}/models', params={'key': _key(), 'pageSize': 200}, timeout=60); r.raise_for_status()
-        ms = [m for m in r.json().get('models', []) if 'generateContent' in m.get('supportedGenerationMethods', [])]
-        names = [m['name'].split('/')[-1] for m in ms]
-        def ok(n):
-            if not n.startswith('gemini-'): return False
-            bad = ('tts', 'image', 'embedding', 'vision', 'audio', 'live', 'customtools', 'computer-use', 'robotics', 'thinking-exp', 'learnlm', 'aqa')
-            return not any(x in n for x in bad)
-        def score(n):
-            v = re.findall(r'(\d+(?:\.\d+)?)', n); ver = float(v[0]) if v else 0
-            # flash first (free quota), stable before preview, newest first
-            return (2 if 'flash' in n and 'lite' not in n else 1 if 'pro' in n else 0, 'preview' not in n and 'exp' not in n, ver)
-        names = sorted([n for n in names if ok(n)], key=score, reverse=True)
-        _discovered = names[:6]
+        for m in r.json().get('models', []):
+            mid = m['name'].split('/')[-1]; acts = m.get('supportedGenerationMethods', [])
+            if (not acts or 'generateContent' in acts) and re.match(r'^gemini-\d+(\.\d+)?-(ultra|pro|flash)', mid) and not EXCLUDED.search(mid): found.append(mid)
     except Exception as e:
-        log('discover models failed:', e); _discovered = []
-    return _discovered
+        log('Gagal mengambil daftar model otomatis, memakai fallback list:', e)
+    found.sort(key=score, reverse=True)
+    _discovered = found; return found
 
 def models():
-    first = [m for m in [os.environ.get('GEMINI_MODEL', '').strip()] if m]
-    lst = first + list(cfg('gemini_models', []))
-    seen = []; [seen.append(m) for m in lst if m not in seen]
-    return seen
+    """sama seperti getPrioritizedProModels di dimasNarik:
+    variable GEMINI_MODEL diisi -> pakai model itu saja (plus cadangan non-Pro bila model itu bukan Pro);
+    kosong -> semua model gemini yang tersedia, diurutkan Pro dulu, plus cadangan."""
+    gm = os.environ.get('GEMINI_MODEL', '').strip()
+    if gm:
+        lst = [gm] + [m for m in FALLBACK_TEXT_MODELS if '-pro' not in m or '-pro' in gm]
+    else:
+        lst = discover() + FALLBACK_TEXT_MODELS
+    out = []; [out.append(m) for m in lst if m not in out]
+    return out
 
 def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=None, max_tokens=16384):
     """returns (text, grounding_sources). tries each model, then discovered models."""
@@ -44,9 +52,9 @@ def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=N
     if search: body['tools'] = [{'google_search': {}}]
     if json_mode: body['generationConfig']['responseMimeType'] = 'application/json'
     tried = []; last = None
-    for pool in (models(), None):
-        cand = pool if pool is not None else [m for m in discover() if m not in tried]
-        for m in cand:
+    cand = models(); log('Urutan prioritas model Gemini:', ' -> '.join(cand[:6]))
+    for pool in (cand,):
+        for m in pool:
             tried.append(m)
             for attempt in range(3):
                 try:

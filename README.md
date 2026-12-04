@@ -39,7 +39,7 @@ Minimal isi salah satu: **service account + webhook**, atau **OAuth**. Kalau tid
 | `VOICE_MODE` | `drive` (Anda upload MP3) / `tts` (otomatis penuh) | `drive` |
 | `TTS_PROVIDER` | `edge` (gratis) / `gemini` / `elevenlabs` | `edge` |
 | `TTS_VOICE` | mis. `id-ID-ArdiNeural`, `id-ID-GadisNeural` (edge) atau `Charon`, `Puck` (gemini) | `id-ID-ArdiNeural` |
-| `GEMINI_MODEL` | paksa model tertentu, mis. `gemini-2.5-flash` saat kuota Pro habis | kosong (otomatis) |
+| `GEMINI_MODEL` | sama seperti dimasNarik: isi `gemini-2.5-flash` kalau API key tidak punya kuota Pro (disarankan untuk akun gratis) | kosong = cari otomatis, Pro dulu |
 
 Kalau memakai TTS ElevenLabs, tambahkan secret `ELEVENLABS_API_KEY` dan `ELEVENLABS_VOICE_ID`.
 
@@ -85,7 +85,7 @@ Data aneh dari Gemini tidak akan membuat render gagal: semua isian diperiksa ula
 ## 5. Supaya stabil bertahun-tahun
 
 - Semua versi dikunci: Node 22 LTS, Python 3.12, Remotion 4.0.242, three.js 0.169, dan paket Python (`requirements.txt`), plus `package-lock.json`.
-- Nama model Gemini sering berganti. Pipeline mencoba `GEMINI_MODEL`, lalu daftar di `config/channel.json`, lalu **mencari sendiri model Pro/Flash terbaru** yang tersedia di akun Anda.
+- Nama model Gemini sering berganti. Logikanya sama dengan dimasNarik: kalau `GEMINI_MODEL` diisi, model itu yang dipakai; kalau kosong, pipeline **mencari sendiri model Gemini terbaru** di akun Anda (Pro dulu, lalu Flash), dan model yang kuotanya habis langsung dilewati.
 - TTS punya cadangan otomatis: jika provider pilihan gagal, pipeline mencoba `edge`, lalu `gemini`.
 - Render memakai Chrome bawaan runner. Kalau suatu saat tidak ada, Remotion mengunduh sendiri.
 - Kalau GitHub mengganti image runner, ubah `ubuntu-24.04` di `.github/workflows/*.yml` ke versi yang tersedia.
