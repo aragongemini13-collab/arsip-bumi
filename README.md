@@ -72,6 +72,9 @@ Status setiap episode tercatat di `episodes/index.json`: `menunggu_suara` → `d
 - Episode lain yang dibuat di luar pipeline: buat folder `episodes/epNNN/`, taruh `video.mp4` (+ `thumbnail.png`, `captions.md`), dan tambahkan entri `"status": "selesai"` beserta `topic` di `episodes/index.json`.
 - Topik yang sudah ada di `index.json` tidak akan dibuat lagi: pipeline melewati topik dengan nama tempat yang sama dan tahun yang sama (atau tanpa tahun). Topik "Kelud 2014" tetap boleh karena tahunnya beda dari "Kelud 1919". Kalau memang ingin mengulang, centang **force**.
 
+### Pustaka adegan (v2)
+Selain adegan bencana & sejarah Nusantara, tersedia: **prasejarah** (dinosaurus per era, asteroid & dampaknya), **zaman_es** (mamut, manusia purba), **gua** (api unggun, lukisan gua), **medan_perang** (kuno, abad pertengahan, mesiu, Perang Dunia, Nusantara; latar padang/benteng/pantai), **situs_kuno** (piramida, Borobudur, candi Hindu, kuil Yunani, Stonehenge, Colosseum, kota kuno + gunung api), **padang** (tornado, badai debu, kekeringan, banjir). Tokoh baru: manusia_purba, prajurit_kuno, ksatria, prajurit_nusantara, tentara, tentara_lama; aksi serbu & bertarung; musik epik & purba. Uji visual: `tests/ancient_scenes.json`.
+
 ## 4. Cara kerja visual
 
 Gemini tidak menulis kode. Ia memilih adegan dari **pustaka 18 adegan 3D** (`engine/src/catalog.json`) lalu mengisi parameternya:

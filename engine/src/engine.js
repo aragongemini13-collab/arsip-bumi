@@ -48,6 +48,12 @@ const LOOKS = {
   nelayan: [{palette: 'mustard', hat: 'cap'}, {palette: 'teal'}, {palette: 'kokoGreen', hat: 'peci'}],
   pekerja: [{palette: 'welder', hat: 'cap'}, {palette: 'engineer', hat: 'cap'}, {palette: 'kaos'}],
   pejabat: [{palette: 'official', mustache: true}, {palette: 'navy', glasses: true}, {palette: 'clerk'}],
+  manusia_purba: [{palette: 'kulit', hat: 'purba', weapon: 'tombak', beard: true}, {palette: 'kulit2', hat: 'purba', weapon: 'gada'}, {palette: 'kulit', hat: 'purba', weapon: 'obor', beard: true}, {palette: 'kulit2', hat: 'purba'}],
+  prajurit_kuno: [{palette: 'legiun', hat: 'helm_romawi', weapon: 'tombak', shield: 'kotak'}, {palette: 'legiun', hat: 'helm_romawi', weapon: 'pedang', shield: 'kotak', mustache: true}],
+  ksatria: [{palette: 'zirah', hat: 'helm_ksatria', weapon: 'pedang', shield: 'bulat'}, {palette: 'zirah2', hat: 'helm_ksatria', weapon: 'tombak', shield: 'bulat'}, {palette: 'zirah', hat: 'none', weapon: 'pedang', beard: true}],
+  prajurit_nusantara: [{palette: 'lurik', hat: 'iket', weapon: 'tombak', mustache: true}, {palette: 'lurik2', hat: 'iket', weapon: 'keris'}, {palette: 'lurik', hat: 'iket', weapon: 'tombak', shield: 'bulat'}],
+  tentara: [{palette: 'tentara', hat: 'helm_tentara', weapon: 'senapan'}, {palette: 'tentara2', hat: 'helm_tentara', weapon: 'senapan', mustache: true}, {palette: 'tentara', hat: 'cap', weapon: 'senapan'}],
+  tentara_lama: [{palette: 'mantel', hat: 'tricorne', weapon: 'senapan'}, {palette: 'mantel', hat: 'top', weapon: 'senapan', mustache: true}, {palette: 'red', hat: 'tricorne', weapon: 'senapan'}],
 };
 
 // ---------------------------------------------------------------- world
@@ -143,11 +149,11 @@ function buildAll() {
 
   // global events
   const SHAKE = [], FLASH = [], DIM = [];
-  const SHAKERS = {guncang: [0.08, 1.4], gempa: [0.1, 2.0], meletus: [0.08, 1.6], ledakan: [0.1, 1.2], mendarat: [0.1, 0.7], awan_panas: [0.05, 1.5], longsor: [0.06, 1.4], meletus_jauh: [0.03, 1.2], mesin_mati: [0.04, 1.0], jatuh: [0.06, 1.0]};
+  const SHAKERS = {dampak: [0.16, 2.6], runtuh: [0.07, 1.6], meriam: [0.04, 0.6], raungan: [0.03, 1.0], tornado: [0.03, 2.0], guncang: [0.08, 1.4], gempa: [0.1, 2.0], meletus: [0.08, 1.6], ledakan: [0.1, 1.2], mendarat: [0.1, 0.7], awan_panas: [0.05, 1.5], longsor: [0.06, 1.4], meletus_jauh: [0.03, 1.2], mesin_mati: [0.04, 1.0], jatuh: [0.06, 1.0]};
   for (const k of KEYS) for (const e of SHOTCFG[k].events) {
     const et = wordT(k, e.at ?? 0);
     if (SHAKERS[e.type]) SHAKE.push({t: et, amp: SHAKERS[e.type][0], dur: SHAKERS[e.type][1]});
-    if (e.type === 'kilat' || e.type === 'petir' || e.type === 'ledakan') FLASH.push({t: et, f: e.type === 'petir' ? 0.5 : 0.7});
+    if (['kilat', 'petir', 'ledakan', 'dampak'].includes(e.type)) FLASH.push({t: et, f: e.type === 'petir' ? 0.5 : e.type === 'dampak' ? 0.95 : 0.7});
     if (e.type === 'redup') DIM.push({t: et, end: shotSpan(k)[1]});
   }
 
@@ -172,6 +178,8 @@ function buildAll() {
         else if (cr.action === 'panik') { c.userData.armR.rotation.z = 2.4 + Math.sin(ph) * 0.3; c.userData.armL.rotation.z = -2.4 - Math.sin(ph + 1) * 0.3; c.position.x += Math.sin(t * 5 + i) * 0.08; }
         else if (cr.action === 'sorak') { c.userData.armR.rotation.z = 2.7 + Math.sin(ph) * 0.2; c.userData.armL.rotation.z = -2.7 - Math.sin(ph) * 0.2; c.position.y += Math.abs(Math.sin(ph * 0.9)) * 0.12 * (cr.spot.scale || 1); }
         else if (cr.action === 'lari') { const dir = cr.spot.run || [0, 0, -1]; const sp = 2.2 * (cr.spot.scale || 1); c.position.x += dir[0] * el * sp; c.position.z += dir[2] * el * sp; c.position.y += (cr.spot.runY ? cr.spot.runY(c.position.x, c.position.z) : 0) + Math.abs(Math.sin(ph * 1.2)) * 0.08 * (cr.spot.scale || 1); c.userData.armR.rotation.z = 0.8 + Math.sin(ph * 1.2) * 0.6; c.userData.armL.rotation.z = -0.8 + Math.sin(ph * 1.2 + 3) * 0.6; }
+        else if (cr.action === 'serbu') { const dir = cr.spot.run || [1, 0, 0]; const sp = 3.2 * (cr.spot.scale || 1); c.position.x += dir[0] * el * sp; c.position.z += dir[2] * el * sp; c.position.y += (cr.spot.runY ? cr.spot.runY(c.position.x, c.position.z) : 0) + Math.abs(Math.sin(ph * 1.4)) * 0.1 * (cr.spot.scale || 1); c.userData.armR.rotation.z = 2.0 + Math.sin(ph * 1.4) * 0.25; c.userData.armL.rotation.z = -0.9 + Math.sin(ph * 1.4 + 3) * 0.5; }
+        else if (cr.action === 'bertarung') { const sw = Math.sin(t * 7 + i * 2); c.userData.armR.rotation.z = 1.4 + sw * 0.9; c.userData.armL.rotation.z = -0.6; c.position.x += Math.sin(t * 3.5 + i) * 0.15; }
         else if (cr.action === 'menatap') { c.userData.armR.rotation.z = i % 2 ? 1.2 : 0.3; }
       });
       cr.notes.forEach((n, i) => { const A = cr.list[i % cr.list.length].position; const q = ((t * 0.45 + i * 0.37) % 1 + 1) % 1; const sc = cr.spot.scale || 1; n.position.set(A.x + Math.sin(t * 2 + i) * 0.3 * sc, A.y + (1.7 + q * 1.4) * sc, A.z + 0.2); n.scale.setScalar(Math.max(0.01, Math.sin(q * Math.PI)) * sc); });

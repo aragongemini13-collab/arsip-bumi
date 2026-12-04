@@ -1,0 +1,469 @@
+{
+ "ep": 0,
+ "title": "Uji adegan baru",
+ "shots": [
+  {
+   "key": "d1",
+   "text": "Enam puluh enam juta tahun lalu, seekor tiranosaurus mengaum di tepi danau purba.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "sore"
+   },
+   "focus": "dino",
+   "motion": "push",
+   "events": [
+    {
+     "type": "raungan",
+     "at": 5
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "d2",
+   "text": "Kawanan triceratops lari ketakutan menjauhi pemangsa itu.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "siang"
+   },
+   "focus": "kawanan",
+   "motion": "pan",
+   "events": [
+    {
+     "type": "lari",
+     "at": 1
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "d3",
+   "text": "Lalu sebuah batu raksasa dari luar angkasa melesat dan menghantam Bumi.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "pagi"
+   },
+   "focus": "langit",
+   "motion": "rise",
+   "events": [
+    {
+     "type": "asteroid",
+     "at": 2
+    },
+    {
+     "type": "dampak",
+     "at": 8
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "d4",
+   "text": "Langit berubah merah, hutan terbakar, dan abu menutupi matahari.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "siang",
+    "state": "setelah"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "events": [],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "d5",
+   "text": "Di zaman jura, sauropoda raksasa merumput di tepi air.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "jura",
+    "time": "siang"
+   },
+   "focus": "air",
+   "motion": "orbit",
+   "events": [],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "e1",
+   "text": "Di zaman es, manusia purba memburu mamut berbulu tebal.",
+   "scene": "zaman_es",
+   "params": {
+    "time": "siang"
+   },
+   "focus": "kawanan",
+   "motion": "push",
+   "events": [
+    {
+     "type": "berburu",
+     "at": 3
+    }
+   ],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "manusia_purba",
+    "count": 4,
+    "action": "serbu",
+    "where": "kawanan"
+   }
+  },
+  {
+   "key": "e2",
+   "text": "Malam hari mereka berkumpul di depan api unggun.",
+   "scene": "zaman_es",
+   "params": {
+    "time": "malam",
+    "weather": "badai_salju"
+   },
+   "focus": "pemburu",
+   "motion": "push",
+   "events": [],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "manusia_purba",
+    "count": 3,
+    "action": "bicara",
+    "where": "pemburu"
+   }
+  },
+  {
+   "key": "g1",
+   "text": "Di dalam gua, mereka melukis hewan buruan di dinding batu.",
+   "scene": "gua",
+   "params": {
+    "lukisan": "keduanya"
+   },
+   "focus": "dinding",
+   "motion": "push",
+   "events": [
+    {
+     "type": "lukisan",
+     "at": 2
+    }
+   ],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "manusia_purba",
+    "count": 2,
+    "action": "menunjuk",
+    "where": "dinding"
+   }
+  },
+  {
+   "key": "g2",
+   "text": "Api unggun menjadi pusat kehidupan mereka setiap malam.",
+   "scene": "gua",
+   "params": {
+    "lukisan": "hewan"
+   },
+   "focus": "api",
+   "motion": "orbit",
+   "events": [],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "manusia_purba",
+    "count": 3,
+    "action": "bicara",
+    "where": "api"
+   }
+  },
+  {
+   "key": "w1",
+   "text": "Legiun Romawi berbaris rapat menghadapi musuhnya di padang terbuka.",
+   "scene": "medan_perang",
+   "params": {
+    "era": "kuno",
+    "latar": "padang",
+    "time": "pagi"
+   },
+   "focus": "pasukan",
+   "motion": "push",
+   "events": [
+    {
+     "type": "panah",
+     "at": 4
+    }
+   ],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "prajurit_kuno",
+    "count": 3,
+    "action": "menatap",
+    "where": "pasukan"
+   }
+  },
+  {
+   "key": "w2",
+   "text": "Para ksatria menyerbu benteng di bawah hujan panah.",
+   "scene": "medan_perang",
+   "params": {
+    "era": "abad_tengah",
+    "latar": "benteng",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "events": [
+    {
+     "type": "serbu",
+     "at": 1
+    },
+    {
+     "type": "panah",
+     "at": 3
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "w3",
+   "text": "Meriam menyalak dari benteng kolonial di tepi pantai.",
+   "scene": "medan_perang",
+   "params": {
+    "era": "nusantara",
+    "latar": "pantai",
+    "time": "sore"
+   },
+   "focus": "meriam",
+   "motion": "push",
+   "events": [
+    {
+     "type": "tembakan",
+     "at": 1
+    },
+    {
+     "type": "serbu",
+     "at": 5
+    }
+   ],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "prajurit_nusantara",
+    "count": 3,
+    "action": "serbu",
+    "where": "pasukan"
+   }
+  },
+  {
+   "key": "w4",
+   "text": "Di parit perang dunia, ledakan mengguncang tanah tanpa henti.",
+   "scene": "medan_perang",
+   "params": {
+    "era": "perang_dunia",
+    "latar": "padang",
+    "time": "siang",
+    "weather": "mendung"
+   },
+   "focus": "garis_depan",
+   "motion": "pan",
+   "events": [
+    {
+     "type": "ledakan",
+     "at": 2
+    },
+    {
+     "type": "tembakan",
+     "at": 4
+    }
+   ],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "tentara",
+    "count": 3,
+    "action": "bertarung",
+    "where": "garis_depan"
+   }
+  },
+  {
+   "key": "s1",
+   "text": "Piramida itu dibangun oleh ribuan pekerja selama puluhan tahun.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "piramida",
+    "state": "dibangun",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "events": [],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "warga_lama",
+    "count": 4,
+    "action": "lari",
+    "where": "warga"
+   }
+  },
+  {
+   "key": "s2",
+   "text": "Borobudur berdiri megah di tengah hutan tropis Jawa.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "candi",
+    "state": "utuh",
+    "time": "pagi"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "events": [],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "s3",
+   "text": "Kuil Yunani itu runtuh diguncang gempa besar.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "kuil",
+    "state": "utuh",
+    "time": "sore"
+   },
+   "focus": "objek",
+   "motion": "push",
+   "events": [
+    {
+     "type": "gempa",
+     "at": 3
+    },
+    {
+     "type": "runtuh",
+     "at": 4
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "s4",
+   "text": "Kota Pompeii terkubur abu ketika Vesuvius meletus.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "kota_kuno",
+    "state": "utuh",
+    "time": "siang",
+    "gunung": "ya"
+   },
+   "focus": "gunung",
+   "motion": "push",
+   "events": [
+    {
+     "type": "letusan",
+     "at": 1
+    },
+    {
+     "type": "abu_turun",
+     "at": 6
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "s5",
+   "text": "Stonehenge berdiri di dataran Inggris sejak ribuan tahun lalu.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "stonehenge",
+    "state": "utuh",
+    "time": "sore"
+   },
+   "focus": "objek",
+   "motion": "orbit",
+   "events": [],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "s6",
+   "text": "Colosseum di Roma menampung puluhan ribu penonton.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "colosseum",
+    "state": "utuh",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "events": [],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "s7",
+   "text": "Candi Hindu menjulang dengan menara batu bertingkat.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "candi_hindu",
+    "state": "utuh",
+    "time": "sore"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "events": [],
+   "mood": "epik",
+   "sfx": []
+  },
+  {
+   "key": "p1",
+   "text": "Puting beliung raksasa menghantam ladang di Amerika.",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "siang",
+    "weather": "badai"
+   },
+   "focus": "langit",
+   "motion": "push",
+   "events": [
+    {
+     "type": "tornado",
+     "at": 1
+    }
+   ],
+   "mood": "epik",
+   "sfx": [],
+   "people": {
+    "type": "warga_lama",
+    "count": 3,
+    "action": "panik",
+    "where": "rumah"
+   }
+  },
+  {
+   "key": "p2",
+   "text": "Tembok debu setinggi gedung menelan kota-kota pertanian.",
+   "scene": "padang",
+   "params": {
+    "state": "kekeringan",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "events": [
+    {
+     "type": "badai_debu",
+     "at": 2
+    }
+   ],
+   "mood": "epik",
+   "sfx": []
+  }
+ ]
+}

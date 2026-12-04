@@ -73,6 +73,8 @@ MOODS = {
     'harapan': dict(prog=['F', 'C', 'G', 'Am'], cut=1500, pulse='piano', mel=[72, 74, 76, 79], drone=False),
     'kagum': dict(prog=['C', 'G', 'Am', 'F'], cut=1600, pulse='bells', mel=[84, 88, 91, 88], drone=False),
     'hangat': dict(prog=['C', 'F', 'Am', 'G'], cut=1300, pulse='musicbox', mel=[76, 72, 74, 71, 72, 69, 71, 67], drone=False),
+    'epik': dict(prog=['Dm', 'Bb', 'F', 'C'], cut=1400, pulse='march', mel=[74, 77, 81, 79], drone=True),
+    'purba': dict(prog=['Em', 'Am', 'Em', 'G'], cut=800, pulse='tribal', mel=None, drone=True),
 }
 segs = []
 for k in KEYS:
@@ -92,6 +94,11 @@ for si, (m, a, b) in enumerate(segs):
     if p == 'ostinato':
         for i, x in enumerate(np.arange(a, b - 0.1, 0.25)): place(bgm, pluck(note([40, 40, 47, 40, 43, 40, 47, 45][i % 8]) * 2), x, 0.16)
         for x in np.arange(a, b - 0.1, 1.0): place(bgm, tom(60), x, 0.08)
+    if p == 'march':
+        for i, x in enumerate(np.arange(a, b - 0.1, 0.25)): place(bgm, tom(70 if i % 4 == 0 else 140) if i % 2 == 0 else bp(noise(0.06), 1500, 5000) * np.exp(-np.arange(int(0.06 * SR)) / SR * 50), x, 0.12 if i % 2 == 0 else 0.05)
+        for i, x in enumerate(np.arange(a + 0.2, b - 0.3, 1.0)): place(bgm, piano(note(mel[i % len(mel)] - 12), 1.6), x, 0.07)
+    if p == 'tribal':
+        for i, x in enumerate(np.arange(a, b - 0.1, 0.375)): place(bgm, tom([55, 75, 55, 95][i % 4]), x, 0.13)
     if p == 'taiko':
         for i, x in enumerate(np.arange(a, b - 0.1, 0.5)): place(bgm, tom(55 if i % 2 == 0 else 80), x, 0.15)
         r = saw(note(36), 1.6); place(bgm, lp(r, 600) * np.linspace(0, 1, len(r)), max(0, a - 1.2), 0.1)
@@ -124,6 +131,8 @@ def amb(kind, a, b, gain):
     elif kind == 'langkah': x = np.zeros(n); [place(x, lp(bp(noise(0.05), 300, 900), 1200) * np.exp(-np.arange(int(0.05 * SR)) / SR * 80) * 2.5, y, 1) for y in np.arange(0, b - a, 0.28)]
     elif kind == 'kereta_kuda': x = np.zeros(n); [place(x, bp(noise(0.04), 600, 2200) * np.exp(-np.arange(int(0.04 * SR)) / SR * 90) * 2, y + d, 1) for y in np.arange(0, b - a, 0.6) for d in (0, 0.12, 0.3, 0.42)]
     elif kind == 'mesin_ketik': x = np.zeros(n); [place(x, bp(noise(0.02), 2000, 5000) * np.exp(-np.arange(int(0.02 * SR)) / SR * 200) * 2, y, 1) for y in np.cumsum(0.08 + rng.random(int((b - a) * 10)) * 0.12) if y < b - a]
+    elif kind == 'perang': x = np.zeros(n); [place(x, bp(noise(0.3), 300, 1400) * env(int(0.3 * SR), 0.05, 0.2), rng.random() * (b - a), 0.8) for _ in range(int((b - a) * 6))]; [place(x, bp(noise(0.04), 2000, 6000) * np.exp(-np.arange(int(0.04 * SR)) / SR * 90) * 1.5, rng.random() * (b - a), 1) for _ in range(int((b - a) * 8))]; x += lp(noise(b - a), 150) * 0.8
+    elif kind == 'gua_tetes': x = lp(noise(b - a), 200) * 0.3; [place(x, np.sin(2 * np.pi * (900 + rng.random() * 700) * np.arange(int(0.08 * SR)) / SR) * np.exp(-np.arange(int(0.08 * SR)) / SR * 50), rng.random() * (b - a), 0.8) for _ in range(int((b - a) * 1.5))]
     elif kind == 'kapal': x = lp(noise(b - a), 200) * 0.8; h = np.sin(2 * np.pi * 110 * np.arange(int(1.6 * SR)) / SR) * fades(int(1.6 * SR), 0.1, 0.4); place(x, h, 0.4, 0.6)
     else: return
     place(sfx, x * f, a, gain)
@@ -137,9 +146,13 @@ def pop(at, gain=0.09, f=700): n = int(0.25 * SR); tt = np.arange(n) / SR; place
 def spool(at, gain, up=False, sec=1.4): n = int(sec * SR); tt = np.arange(n) / SR; k = tt / sec; f = (300 + 2200 * k) if up else (2400 - 2100 * k); place(sfx, np.sin(2 * np.pi * np.cumsum(f) / SR) * (np.sin(np.pi * k) if up else (1 - k)), at, gain)
 def beep(a, b, gain):
     for x in np.arange(a, b, 0.5): n = int(0.22 * SR); tt = np.arange(n) / SR; place(sfx, np.sign(np.sin(2 * np.pi * 980 * tt)) * 0.5 * np.minimum(1, (0.22 - tt) / 0.02), x, gain)
+def roar(at, gain): n = int(2.0 * SR); tt = np.arange(n) / SR; f = 70 + 40 * np.sin(np.pi * tt / 2.0); x = lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.6 + noise(2.0) * 0.8, 900) * np.sin(np.pi * tt / 2.0) ** 0.6; place(sfx, reverb(x, 2.0, 0.3), at, gain)
+def gunfire(a, b, gain):
+    for x in np.arange(a, b, 0.18):
+        if rng.random() < 0.5: m = int(0.12 * SR); u = np.arange(m) / SR; place(sfx, (bp(noise(0.12), 300, 3000) * np.exp(-u * 40) + lp(noise(0.12), 200) * np.exp(-u * 15) * 1.5), x + rng.random() * 0.1, gain * (0.5 + rng.random()))
 def cheer(at, gain): n = int(2.2 * SR); place(sfx, bp(rng.standard_normal(n), 400, 2500) * env(n, 0.2, 0.9), at, gain)
 def siren(a, b, gain): n = int((b - a) * SR); tt = np.arange(n) / SR; f = 700 + 300 * np.sin(2 * np.pi * tt / 1.6); place(sfx, np.sin(2 * np.pi * np.cumsum(f) / SR) * fades(n), a, gain)
-AMB_GAIN = {'laut': 0.04, 'angin': 0.045, 'salju': 0.035, 'hujan': 0.04, 'gemuruh': 0.05, 'air_deras': 0.035, 'mesin': 0.04, 'pesawat': 0.045, 'keramaian': 0.025, 'jangkrik': 0.03, 'burung': 0.03, 'api': 0.05, 'langkah': 0.06, 'kereta_kuda': 0.05, 'mesin_ketik': 0.05, 'kapal': 0.04}
+AMB_GAIN = {'perang': 0.045, 'gua_tetes': 0.04, 'laut': 0.04, 'angin': 0.045, 'salju': 0.035, 'hujan': 0.04, 'gemuruh': 0.05, 'air_deras': 0.035, 'mesin': 0.04, 'pesawat': 0.045, 'keramaian': 0.025, 'jangkrik': 0.03, 'burung': 0.03, 'api': 0.05, 'langkah': 0.06, 'kereta_kuda': 0.05, 'mesin_ketik': 0.05, 'kapal': 0.04}
 for k in KEYS:
     c = CFG.get(k) or {}; a, b = span(k)
     for tag in (c.get('sfx') or [])[:4]:
@@ -149,6 +162,9 @@ for k in KEYS:
         elif tag == 'alarm': beep(a + 0.3, b, 0.018)
         elif tag == 'lonceng': place(sfx, bell(note(79), 3), a + 0.3, 0.06)
         elif tag == 'sirene': siren(a, b, 0.03)
+        elif tag == 'raungan': roar(a + 0.5, 0.12)
+        elif tag == 'genderang': [place(sfx, tom(65 if i % 2 == 0 else 90), x, 0.1) for i, x in enumerate(np.arange(a, b, 0.5))]
+        elif tag == 'tembakan': gunfire(a + 0.3, b, 0.06)
     for e in (c.get('events') or [])[:8]:
         et = w(k, e.get('at', 0) or 0); ty = e.get('type')
         if ty in ('gempa', 'guncang', 'longsor'): amb('gemuruh', et - 0.2, et + 2.8, 0.07); boom(et, 0.12, 3.0, 40)
@@ -168,6 +184,17 @@ for k in KEYS:
         elif ty == 'sirene': siren(et, b, 0.03)
         elif ty in ('badai_pasir', 'badai_salju'): amb('angin', et, b, 0.06)
         elif ty == 'asap': pass
+        elif ty == 'raungan': roar(et, 0.14)
+        elif ty == 'dampak': boom(et, 0.2, 4.0, 30); amb('gemuruh', et + 0.3, min(b + 2, et + 5), 0.08)
+        elif ty in ('asteroid',): whoosh(et, 0.1, 2.6, 200, 3000)
+        elif ty == 'letusan': boom(et, 0.15)
+        elif ty in ('runtuh',): amb('gemuruh', et, et + 2.2, 0.07); boom(et + 0.6, 0.08, 2.0, 60)
+        elif ty == 'tembakan': gunfire(et, min(b, et + 3), 0.07)
+        elif ty == 'panah': [whoosh(et + d, 0.04, 0.5, 1500, 5000) for d in (0, 0.15, 0.3, 0.45)]
+        elif ty == 'serbu': cheer(et, 0.07); amb('langkah', et, b, 0.05)
+        elif ty == 'berburu': cheer(et, 0.04)
+        elif ty == 'tornado': amb('angin', et, b, 0.08); amb('gemuruh', et, b, 0.04)
+        elif ty == 'lukisan': pass
         elif ty == 'cahaya_aneh': [place(sfx, hp(bp(noise(0.03), 3000, 6000), 3000) * np.exp(-np.arange(int(0.03 * SR)) / SR * 120), et + rng.random() * (b - et), 0.05 * rng.random()) for _ in range(60)]
 # ---------------------------------------------------------------- mix with automatic balance
 def norm_rms(x, db): m = np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2)) + 1e-9; return x * (10 ** (db / 20) / m)

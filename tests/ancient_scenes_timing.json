@@ -1,0 +1,159 @@
+{
+ "duration": 88.8,
+ "shots": [
+  {
+   "key": "d1",
+   "text": "Enam puluh enam juta tahun lalu, seekor tiranosaurus mengaum di tepi danau purba.",
+   "start": 0.3,
+   "end": 3.9,
+   "words": 13
+  },
+  {
+   "key": "d2",
+   "text": "Kawanan triceratops lari ketakutan menjauhi pemangsa itu.",
+   "start": 4.3,
+   "end": 7.9,
+   "words": 7
+  },
+  {
+   "key": "d3",
+   "text": "Lalu sebuah batu raksasa dari luar angkasa melesat dan menghantam Bumi.",
+   "start": 8.3,
+   "end": 11.9,
+   "words": 11
+  },
+  {
+   "key": "d4",
+   "text": "Langit berubah merah, hutan terbakar, dan abu menutupi matahari.",
+   "start": 12.3,
+   "end": 15.9,
+   "words": 9
+  },
+  {
+   "key": "d5",
+   "text": "Di zaman jura, sauropoda raksasa merumput di tepi air.",
+   "start": 16.3,
+   "end": 19.9,
+   "words": 9
+  },
+  {
+   "key": "e1",
+   "text": "Di zaman es, manusia purba memburu mamut berbulu tebal.",
+   "start": 20.3,
+   "end": 23.9,
+   "words": 9
+  },
+  {
+   "key": "e2",
+   "text": "Malam hari mereka berkumpul di depan api unggun.",
+   "start": 24.3,
+   "end": 27.9,
+   "words": 8
+  },
+  {
+   "key": "g1",
+   "text": "Di dalam gua, mereka melukis hewan buruan di dinding batu.",
+   "start": 28.3,
+   "end": 31.9,
+   "words": 10
+  },
+  {
+   "key": "g2",
+   "text": "Api unggun menjadi pusat kehidupan mereka setiap malam.",
+   "start": 32.3,
+   "end": 35.9,
+   "words": 8
+  },
+  {
+   "key": "w1",
+   "text": "Legiun Romawi berbaris rapat menghadapi musuhnya di padang terbuka.",
+   "start": 36.3,
+   "end": 39.9,
+   "words": 9
+  },
+  {
+   "key": "w2",
+   "text": "Para ksatria menyerbu benteng di bawah hujan panah.",
+   "start": 40.3,
+   "end": 43.9,
+   "words": 8
+  },
+  {
+   "key": "w3",
+   "text": "Meriam menyalak dari benteng kolonial di tepi pantai.",
+   "start": 44.3,
+   "end": 47.9,
+   "words": 8
+  },
+  {
+   "key": "w4",
+   "text": "Di parit perang dunia, ledakan mengguncang tanah tanpa henti.",
+   "start": 48.3,
+   "end": 51.9,
+   "words": 9
+  },
+  {
+   "key": "s1",
+   "text": "Piramida itu dibangun oleh ribuan pekerja selama puluhan tahun.",
+   "start": 52.3,
+   "end": 55.9,
+   "words": 9
+  },
+  {
+   "key": "s2",
+   "text": "Borobudur berdiri megah di tengah hutan tropis Jawa.",
+   "start": 56.3,
+   "end": 59.9,
+   "words": 8
+  },
+  {
+   "key": "s3",
+   "text": "Kuil Yunani itu runtuh diguncang gempa besar.",
+   "start": 60.3,
+   "end": 63.9,
+   "words": 7
+  },
+  {
+   "key": "s4",
+   "text": "Kota Pompeii terkubur abu ketika Vesuvius meletus.",
+   "start": 64.3,
+   "end": 67.9,
+   "words": 7
+  },
+  {
+   "key": "s5",
+   "text": "Stonehenge berdiri di dataran Inggris sejak ribuan tahun lalu.",
+   "start": 68.3,
+   "end": 71.9,
+   "words": 9
+  },
+  {
+   "key": "s6",
+   "text": "Colosseum di Roma menampung puluhan ribu penonton.",
+   "start": 72.3,
+   "end": 75.9,
+   "words": 7
+  },
+  {
+   "key": "s7",
+   "text": "Candi Hindu menjulang dengan menara batu bertingkat.",
+   "start": 76.3,
+   "end": 79.9,
+   "words": 7
+  },
+  {
+   "key": "p1",
+   "text": "Puting beliung raksasa menghantam ladang di Amerika.",
+   "start": 80.3,
+   "end": 83.9,
+   "words": 7
+  },
+  {
+   "key": "p2",
+   "text": "Tembok debu setinggi gedung menelan kota-kota pertanian.",
+   "start": 84.3,
+   "end": 87.9,
+   "words": 7
+  }
+ ]
+}

@@ -18,6 +18,9 @@ export const LIGHTS = {
   kabin: {sun: '#fff4e4', si: 1.0, sky: '#fff4e4', gnd: '#7a6a5a', hi: 1.25, fog: '#c9c2b4', near: 40, far: 120, sunOff: [2, 8, 4], shadow: 14, top: '#c9c2b4', hor: '#c9c2b4', sunOn: 0},
   studio: {sun: '#fff6e6', si: 1.4, sky: '#ffffff', gnd: '#4a3a3a', hi: 1.3, fog: '#351f22', near: 60, far: 200, sunOff: [-4, 10, 8], shadow: 14, top: '#351f22', hor: '#4a2a2e', sunOn: 0},
   studio_terang: {sun: '#fff6e6', si: 1.6, sky: '#ffffff', gnd: '#c9b89a', hi: 1.4, fog: '#f6ecd6', near: 60, far: 200, sunOff: [-4, 10, 8], shadow: 14, top: '#f6ecd6', hor: '#f6ecd6', sunOn: 0},
+  kiamat: {...base, sun: '#ff9a5a', si: 1.3, sky: '#c9704a', gnd: '#3a2a22', hi: 1.1, fog: '#7a3a2a', near: 40, far: 260, top: '#3a1a1a', hor: '#d9643a', sunOn: 0, far: 520},
+  gua: {sun: '#ffd0a0', si: 1.1, sky: '#c9a080', gnd: '#4a3020', hi: 1.35, fog: '#1a120e', near: 30, far: 120, sunOff: [3, 8, 4], shadow: 12, top: '#1a120e', hor: '#2a1c14', sunOn: 0},
+  debu: {...base, sun: '#e0b080', si: 1.2, sky: '#c9a070', gnd: '#7a5a3a', hi: 1.2, fog: '#b08a5a', near: 20, far: 160, top: '#8a6a4a', hor: '#c9a070', sunOn: 0},
   sepia: {...base, sun: '#ffd9a0', si: 2.0, sky: '#e8cfa0', gnd: '#8a6a46', hi: 1.1, fog: '#d9c39a', near: 50, far: 300, top: '#b08a5a', hor: '#efd9b0', sunOn: 0},
 };
 // pick an outdoor preset from time + weather

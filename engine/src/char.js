@@ -62,9 +62,19 @@ export const PALETTES = {
   gamis: {jacket: '#c96f8f', jacket2: '#b35f7d', tie: '#c96f8f', hair: '#2b1d17'},
   gamisBlue: {jacket: '#5d7fb3', jacket2: '#4d6c9c', tie: '#5d7fb3', hair: '#2b1d17'},
   kaos: {jacket: '#d9a441', jacket2: '#3e5a7a', tie: '#d9a441', hair: '#3b2a22'},
+  kulit: {jacket: '#8a5a36', jacket2: '#6b4428', tie: '#a8784a', hair: '#2b1d17'},
+  kulit2: {jacket: '#a8784a', jacket2: '#7a5232', tie: '#c9a06a', hair: '#3b2a22'},
+  legiun: {jacket: '#b3392f', jacket2: '#9a8f72', tie: '#c9a046', hair: '#2b1d17'},
+  zirah: {jacket: '#9aa1a8', jacket2: '#6f767d', tie: '#c43d32', hair: '#5a3a26'},
+  zirah2: {jacket: '#8d949b', jacket2: '#2f5d9e', tie: '#e0b04a', hair: '#3b2a22'},
+  tentara: {jacket: '#6b6f3f', jacket2: '#585c33', tie: '#6b6f3f', hair: '#2b1d17'},
+  tentara2: {jacket: '#7a6a4a', jacket2: '#5f523a', tie: '#7a6a4a', hair: '#3b2a22'},
+  lurik: {jacket: '#4a3b2e', jacket2: '#7a2f2a', tie: '#d9a441', hair: '#1f1a18'},
+  lurik2: {jacket: '#2f3a4a', jacket2: '#6b4a2a', tie: '#c9a046', hair: '#1f1a18'},
+  mantel: {jacket: '#2f4a8a', jacket2: '#e9e2cf', tie: '#e9e2cf', hair: '#5a3a26'},
 };
 
-export function character({palette = 'engineer', hat = 'none', glasses = false, seed = 1, scale = 1, tie = true, hijab = null, gamis = false, mustache = false} = {}) {
+export function character({palette = 'engineer', hat = 'none', glasses = false, seed = 1, scale = 1, tie = true, hijab = null, gamis = false, mustache = false, weapon = null, shield = null, beard = false} = {}) {
   const P = PALETTES[palette];
   const root = new THREE.Group();
   const body = new THREE.Group(); root.add(body);
@@ -99,6 +109,14 @@ export function character({palette = 'engineer', hat = 'none', glasses = false, 
   armL.add(stick(0, 0, -0.08, -0.42, 0.026, 0.02)); armR.add(stick(0, 0, 0.08, -0.42, 0.026, 0.02));
   armL.add(flat(circlePts(-0.085, -0.45, 0.05), INK, 0.002, 0.0, seed + 8)); armR.add(flat(circlePts(0.085, -0.45, 0.05), INK, 0.002, 0.0, seed + 9));
   body.add(armL, armR);
+  // hand-held weapon on the right arm, shield on the left (flat, inked like the body)
+  if (weapon === 'tombak') { const sp = stick(0.085, 0.45, 0.085, -1.05, 0.016, 0.016); sp.position.z = 0.02; armR.add(sp); armR.add(flat([[0.05, 0.45], [0.12, 0.45], [0.085, 0.68]], '#c9ccd2', 0.025, 0.008, seed + 40)); }
+  else if (weapon === 'pedang') { armR.add(flat([[0.07, -0.42], [0.1, -0.42], [0.1, 0.25], [0.085, 0.33], [0.07, 0.25]], '#d9dde2', 0.025, 0.008, seed + 41)); armR.add(flat([[0.0, -0.44], [0.17, -0.44], [0.17, -0.4], [0.0, -0.4]], '#8a6a3a', 0.026, 0.006, seed + 42)); }
+  else if (weapon === 'keris') { armR.add(flat([[0.07, -0.44], [0.1, -0.44], [0.11, -0.3], [0.075, -0.2], [0.1, -0.08], [0.085, 0.0], [0.07, -0.1], [0.06, -0.25]], '#b8b0a0', 0.025, 0.006, seed + 43)); }
+  else if (weapon === 'senapan') { const gun = stick(-0.05, -0.5, 0.25, 0.25, 0.022, 0.016); gun.position.z = 0.025; armR.add(gun); }
+  else if (weapon === 'gada') { const cl = stick(0.085, -0.45, 0.1, 0.05, 0.02, 0.045); cl.position.z = 0.02; armR.add(cl); }
+  else if (weapon === 'obor') { const st = stick(0.085, -0.45, 0.085, 0.0, 0.018, 0.018); st.position.z = 0.02; armR.add(st); armR.add(flat(circlePts(0.085, 0.06, 0.07, 0.11), '#ffb03a', 0.026, 0.0, seed + 44)); armR.add(flat(circlePts(0.085, 0.04, 0.035, 0.06), '#fff2a0', 0.027, 0.0, seed + 45)); }
+  if (shield) { const sh = shield === 'kotak' ? [[-0.2, -0.65], [0.12, -0.65], [0.12, -0.05], [-0.2, -0.05]] : circlePts(-0.05, -0.4, 0.22, 0.22, 20); armL.add(flat(sh, shield === 'kotak' ? '#b3392f' : '#8a5a3b', 0.03, 0.018, seed + 46)); armL.add(flat(circlePts(-0.04, -0.37, 0.05), '#d9a441', 0.032, 0.0, seed + 47)); }
   // head
   const head = new THREE.Group(); head.position.set(0, 1.56, 0.04); body.add(head);
   if (hijab) {
@@ -149,6 +167,26 @@ export function character({palette = 'engineer', hat = 'none', glasses = false, 
     head.add(flat([[-0.2, 0.2], [0.2, 0.2], [0.18, 0.62], [-0.18, 0.62]], '#2e2a2b', 0.035, 0.02, seed + 17));
     head.add(flat([[-0.36, 0.22], [0.36, 0.22], [0.36, 0.16], [-0.36, 0.16]], '#2e2a2b', 0.036, 0.02, seed + 18));
   }
+  else if (hat === 'purba') {
+    head.add(flat([[-0.38, -0.05], [-0.36, 0.2], [-0.25, 0.34], [-0.1, 0.4], [0.05, 0.36], [0.2, 0.42], [0.33, 0.28], [0.39, 0.05], [0.3, 0.12], [0.2, 0.2], [-0.2, 0.2], [-0.3, 0.1]], P.hair, 0.034, 0.02, seed + 50));
+  } else if (hat === 'helm_romawi') {
+    head.add(flat(circlePts(0, 0.12, 0.35, 0.3, 20, 0, Math.PI), '#c9a046', 0.035, 0.02, seed + 51));
+    head.add(flat([[-0.35, 0.12], [-0.3, -0.18], [-0.24, -0.18], [-0.26, 0.12]], '#c9a046', 0.036, 0.012, seed + 52));
+    head.add(flat([[-0.05, 0.4], [0.05, 0.4], [0.3, 0.6], [-0.3, 0.6]], '#c43d32', 0.034, 0.015, seed + 53));
+  } else if (hat === 'helm_ksatria') {
+    head.add(flat([[-0.34, -0.2], [0.34, -0.2], [0.34, 0.38], [0.2, 0.45], [-0.2, 0.45], [-0.34, 0.38]], '#a8aeb4', 0.04, 0.02, seed + 54));
+    head.add(flat([[-0.24, -0.02], [0.24, -0.02], [0.24, 0.04], [-0.24, 0.04]], '#2b2b30', 0.045, 0.0, seed + 55));
+    head.add(flat([[-0.02, -0.18], [0.02, -0.18], [0.02, 0.0], [-0.02, 0.0]], '#2b2b30', 0.045, 0.0, seed + 56));
+  } else if (hat === 'helm_tentara') {
+    head.add(flat(circlePts(0, 0.15, 0.36, 0.25, 20, 0, Math.PI), '#5a5e35', 0.035, 0.02, seed + 57));
+    head.add(flat([[-0.45, 0.17], [0.45, 0.17], [0.45, 0.12], [-0.45, 0.12]], '#5a5e35', 0.036, 0.02, seed + 58));
+  } else if (hat === 'iket') {
+    head.add(flat([[-0.33, 0.12], [0.33, 0.12], [0.3, 0.3], [-0.3, 0.3]], '#7a2f2a', 0.035, 0.018, seed + 59));
+    head.add(flat([[0.25, 0.28], [0.42, 0.42], [0.34, 0.22]], '#7a2f2a', 0.036, 0.012, seed + 60));
+  } else if (hat === 'tricorne') {
+    head.add(flat([[-0.42, 0.16], [0.42, 0.16], [0.3, 0.42], [0, 0.32], [-0.3, 0.42]], '#1f1d22', 0.035, 0.02, seed + 61));
+  }
+  if (beard) head.add(flat([[-0.24, -0.08], [0.24, -0.08], [0.18, -0.3], [0, -0.38], [-0.18, -0.3]], P.hair, 0.027, 0.012, seed + 62));
   // soft contact shadow blob
   const blob = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({color: '#000', transparent: true, opacity: 0.22, depthWrite: false}));
   blob.rotation.x = -Math.PI / 2; blob.position.y = 0.01; blob.scale.y = 0.55;
