@@ -1,0 +1,402 @@
+{
+ "ep": 9,
+ "title": "Tsunami Air Mendidih dari Puncak Gunung",
+ "topic": "Letusan Gunung Kelud 1919 dan terowongan pembuang air danau kawah",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sebuah tsunami air mendidih pernah meluncur turun dari puncak gunung setinggi seribu tujuh ratus meter.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "malam",
+    "setting": "daratan"
+   },
+   "focus": "kawah",
+   "motion": "push",
+   "label": "Gunung Kelud, Jawa Timur",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "meletus",
+     "at": 1.0
+    },
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Tengah malam sembilan belas Mei sembilan belas sembilan belas, Gunung Kelud di Jawa Timur meletus dahsyat.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "19–20 Mei 1919",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 16.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Gunung Kelud",
+      "lon": 112.308,
+      "lat": -7.93,
+      "at": 11.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 112.308,
+      "lat": -7.93,
+      "at": 16.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "19 MEI 1919"
+   }
+  },
+  {
+   "key": "eskalasi_air",
+   "text": "Letusan itu melemparkan hampir empat puluh juta meter kubik air danau kawah hanya dalam hitungan menit.",
+   "scene": "gunung",
+   "params": {
+    "stage": "awan_panas",
+    "time": "malam",
+    "setting": "daratan"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "label": "Danau Kawah Kelud",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "awan_panas",
+     "at": 2.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "40 Juta m³ Air",
+     "sub": "volume danau kawah",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "key": "lahar_menyapu",
+   "text": "Bagaikan wajan panas raksasa yang tumpah, lahar mendidih menerjang sejauh tiga puluh delapan kilometer dalam empat puluh lima menit.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "travel",
+   "label": "Jalur Lahar Letusan",
+   "mood": "tegang",
+   "sfx": [
+    "air_deras"
+   ],
+   "focus2": "pin2",
+   "travel_at": 9.0,
+   "events": [],
+   "signs": [
+    {
+     "text": "38 KM / 45 MENIT",
+     "sub": "kecepatan lahar",
+     "at": 8.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Kawah Kelud",
+      "lon": 112.308,
+      "lat": -7.93,
+      "at": 0
+     },
+     {
+      "name": "Kota Blitar",
+      "lon": 112.1681,
+      "lat": -8.0983,
+      "at": 10.0
+     }
+    ],
+    "routes": [
+     {
+      "from": [
+       112.308,
+       -7.93
+      ],
+      "to": [
+       112.1681,
+       -8.0983
+      ],
+      "at": 7.0,
+      "until": 19,
+      "icon": "kapal"
+     }
+    ],
+    "rings": [],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "dampak_korban",
+   "text": "Seratus empat desa terkubur, dan lebih dari lima ribu seratus orang kehilangan nyawa di Blitar dan sekitarnya.",
+   "scene": "sawah",
+   "params": {
+    "state": "banjir",
+    "time": "pagi",
+    "weather": "mendung"
+   },
+   "focus": "desa",
+   "motion": "push",
+   "label": "Blitar & Kediri, Mei 1919",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "5.110 Korban Jiwa",
+     "sub": "bencana lahar 1919",
+     "at": 8.0
+    }
+   ],
+   "people": {
+    "type": "warga_lama",
+    "count": 3,
+    "action": "menatap",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "dinas_vulkanol",
+   "text": "label: September sembilan belas dua puluh",
+   "scene": "ruang",
+   "params": {
+    "variant": "kantor",
+    "time": "siang",
+    "board": "Vulkanologische Dienst"
+   },
+   "focus": "meja",
+   "motion": "pan",
+   "label": "September 1919",
+   "mood": "misteri",
+   "sfx": [
+    "langkah"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "bicara",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "pertanyaan_sol",
+   "text": "Lalu, bagaimana cara mencegah air danau kawah itu tumpah kembali saat letusan berikutnya tiba?",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Danau Kawah",
+      "icon": "air"
+     },
+     {
+      "title": "Letusan Kelud",
+      "icon": "gunung"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "Tantangan Mitigasi",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "proyek_terowon",
+   "text": "Insinyur tambang mengebor terowongan menembus dinding batu kawah untuk menguras air secara alami lewat gravitasi.",
+   "scene": "gunung",
+   "params": {
+    "stage": "tenang",
+    "time": "siang",
+    "setting": "daratan"
+   },
+   "focus": "kawah",
+   "motion": "push",
+   "label": "Proyek Terowongan (1923–1926)",
+   "mood": "harapan",
+   "sfx": [
+    "mesin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "950+ METER",
+     "sub": "panjang lorong",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "pekerja",
+    "count": 3,
+    "action": "diam",
+    "where": "kawah"
+   }
+  },
+  {
+   "key": "hasil_penguran",
+   "text": "Hasilnya luar biasa, volume air danau terpangkas drastis menjadi kurang dari dua juta meter kubik.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "40 Juta m³",
+      "sub": "sebelum terowongan"
+     },
+     {
+      "value": "<2 Juta m³",
+      "sub": "setelah dikuras"
+     }
+    ],
+    "theme": "terang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Hasil Pengeringan Kawah",
+   "mood": "kagum",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 3.0
+    },
+    {
+     "type": "hitung",
+     "at": 9.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "twist",
+   "text": "Mereka tidak membendung lahar, melainkan melubangi lambung gunung aktif itu agar danau mautnya terkuras habis.",
+   "scene": "gunung",
+   "params": {
+    "stage": "tenang",
+    "time": "sore",
+    "setting": "daratan"
+   },
+   "focus": "kawah",
+   "motion": "pull",
+   "label": "Kawah Gunung Kelud",
+   "mood": "kagum",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Tsunami air panas dari puncak gunung api setinggi 1.700 meter. #arsipbumi #gunungkelud #sejarahindonesia #mitigasibencana #vulkanologi #blitar",
+  "instagram": "Bukan lava pijar, melainkan puluhan juta kubik air danau kawah mendidih yang menyapu puluhan desa dalam sekejap. Solusi para insinyur zaman dulu benar-benar di luar nalar. Simpan dan bagikan video ini untuk belajar dari sejarah geologi kita! #arsipbumi #sejarahbumi #gunungkelud #blitar #geologi #infounik",
+  "youtube_title": "Tsunami Mendidih dari Puncak Gunung Kelud 1919 #shorts",
+  "youtube_description": "Tragedi letusan lahar Gunung Kelud 1919 memicu proyek rekayasa gila: melubangi dinding kawah aktif demi menguras danau mautnya. Ilustrasi peristiwa nyata. Sumber: Smithsonian Institution GVP & Badan Geologi ESDM. #arsipbumi #kelud #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "TSUNAMI MENDIDIH|DARI PUNCAK|GUNUNG KELUD",
+  "hl": 1,
+  "sub": "Kelud · 1919"
+ },
+ "sources": [
+  "https://volcano.si.edu/volcano.cfm?vn=263280",
+  "https://vsi.esdm.go.id/portal/gunungapi/kelud",
+  "https://www.jstage.jst.go.jp/article/jdr/8/1/8_94/_article",
+  "https://ijog.geologi.esdm.go.id"
+ ],
+ "facts": [
+  {
+   "claim": "Danau kawah Gunung Kelud sebelum letusan 1919 menampung sekitar 38-40 juta meter kubik air.",
+   "sources": [
+    "https://volcano.si.edu/volcano.cfm?vn=263280",
+    "https://vsi.esdm.go.id/portal/gunungapi/kelud"
+   ]
+  },
+  {
+   "claim": "Lahar letusan 1919 menewaskan lebih dari 5.100 jiwa dan menyapu 38 kilometer dalam waktu sekitar 45 menit.",
+   "sources": [
+    "https://vsi.esdm.go.id/portal/gunungapi/kelud",
+    "https://www.jstage.jst.go.jp/article/jdr/8/1/8_94/_article"
+   ]
+  },
+  {
+   "claim": "Tragedi Kelud 1919 melahirkan dinas pengawas gunung api Vulkanologische Dienst pada September 1919.",
+   "sources": [
+    "https://esdm.go.id",
+    "https://vsi.esdm.go.id"
+   ]
+  },
+  {
+   "claim": "Sistem terowongan drainase kawah Von Steiger (1923-1926) berhasil memangkas isi danau hingga tersisa kurang dari 2 juta meter kubik.",
+   "sources": [
+    "https://volcano.si.edu/volcano.cfm?vn=263280",
+    "https://ijog.geologi.esdm.go.id"
+   ]
+  }
+ ],
+ "omitted": [
+  "perdebatan angka korban pasti antara versi Kemmerling (5.160) dan PVMBG (5.110): digunakan narasi umum 'lebih dari lima ribu seratus orang'",
+  "rincian detail kerja paksa kolonial tidak dispekulasikan karena durasi pendek dan fokus pada aspek teknik mitigasi"
+ ]
+}
