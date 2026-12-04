@@ -24,14 +24,14 @@ def pick_episode(want, voice):
         e = ix.get(str(n), {})
         if not os.path.exists(ep_path(n, 'episode.json')): log(f'Ep {n}: episode.json tidak ada'); continue
         mode = voice or e.get('voice_mode') or cfg('voice_mode', 'drive')
+        local = sorted([p for p in glob.glob(ep_path(n, '*')) if p.lower().endswith(AUDIO_EXT)], key=os.path.getmtime, reverse=True)
+        if local and voice != 'tts': return n, 'local', local[0]   # MP3 yang diupload manual selalu diutamakan
         if mode == 'tts': return n, 'tts', None
         if drive.enabled() and e.get('drive_folder'):
             files = [f for f in drive.list_files(e['drive_folder']) if f['name'].lower().endswith(AUDIO_EXT) and not f['name'].lower().startswith(('voiceover', 'tts'))]
             if files:
                 files.sort(key=lambda f: f['modifiedTime'], reverse=True); return n, 'drive', files[0]
             log(f'Ep {n}: belum ada MP3 di folder Drive')
-        local = sorted([p for p in glob.glob(ep_path(n, '*')) if p.lower().endswith(AUDIO_EXT)], key=os.path.getmtime, reverse=True)
-        if local and (mode in ('drive', 'local')): return n, 'local', local[0]
         if not local: log(f'Ep {n}: belum ada file suara (MP3) di episodes/{epname(n)}/' + (' atau folder Drive' if drive.enabled() else ''))
     return None, None, None
 
