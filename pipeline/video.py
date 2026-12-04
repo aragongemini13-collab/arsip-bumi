@@ -80,9 +80,12 @@ def render(a):
 
 def finish(a):
     n = a.ep; W = wdir(n); link_modules(W); ep = json.load(open(os.path.join(W, 'src', 'episode.json')))
+    plan = json.load(open(os.path.join(W, 'plan.json'))); os.makedirs(os.path.join(W, 'parts'), exist_ok=True)
+    for p in plan['parts']:   # bagian yang gagal/macet di runner paralel dirender ulang di sini
+        if not os.path.exists(os.path.join(W, 'parts', f"p{int(p['part']):02d}.mp4")):
+            log(f"Bagian {p['part']} tidak ada, render ulang di sini (frame {p['frames']})")
+            render(argparse.Namespace(ep=n, part=p['part'], frames=p['frames']))
     parts = sorted(glob.glob(os.path.join(W, 'parts', 'p*.mp4')))
-    plan = json.load(open(os.path.join(W, 'plan.json')))
-    if len(parts) != len(plan['parts']): raise SystemExit(f'bagian render kurang: {len(parts)}/{len(plan["parts"])}')
     open(os.path.join(W, 'list.txt'), 'w').write(''.join(f"file '{p}'\n" for p in parts))
     name = f"Arsip_Bumi_Ep{n:02d}_{safe_name(ep['title']).replace(' ', '_')[:40]}"
     out = os.path.join(W, name + '.mp4')

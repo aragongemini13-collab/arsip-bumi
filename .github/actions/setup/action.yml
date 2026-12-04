@@ -15,13 +15,14 @@ runs:
     - name: System packages + fonts
       shell: bash
       run: |
-        sudo apt-get update -qq
+        # tiap langkah diberi batas waktu: mirror apt / SourceForge (mscorefonts) kadang macet
+        for i in 1 2 3; do sudo timeout 300 apt-get update -qq && break; sleep 10; done
         echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
-        sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-noto-color-emoji > /dev/null
-        sudo apt-get install -y -qq ttf-mscorefonts-installer > /dev/null || echo "mscorefonts gagal, pakai fallback"
+        for i in 1 2 3; do sudo timeout 600 apt-get install -y -qq ffmpeg fonts-dejavu fonts-noto-color-emoji > /dev/null && break; sleep 10; done
+        sudo timeout 180 apt-get install -y -qq ttf-mscorefonts-installer > /dev/null 2>&1 || { echo "mscorefonts dilewati, pakai font cadangan"; sudo dpkg --configure -a > /dev/null 2>&1 || true; }
         mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
     - name: npm + pip
       shell: bash
       run: |
-        (cd engine && npm ci --no-audit --no-fund)
+        (cd engine && for i in 1 2 3; do timeout 600 npm ci --no-audit --no-fund && break; sleep 10; done)
         pip install -q -r requirements.txt

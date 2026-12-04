@@ -74,7 +74,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.ready == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
@@ -98,8 +98,10 @@ jobs:
           retention-days: 3
   finish:
     needs: [prepare, render]
+    # tetap jalan walau ada bagian render yang gagal; bagian yang hilang dirender ulang di sini
+    if: ${{ !cancelled() && needs.prepare.outputs.ready == 'true' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:   # video arsip (episodes/*/video.mp4) tidak diunduh supaya cepat

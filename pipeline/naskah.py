@@ -17,7 +17,8 @@ ix = load_index(); eps = ix['episodes']
 waiting = [k for k, v in eps.items() if v.get('status') in ('menunggu_suara', 'siap_video')]
 if not a.force and not a.ep and len(waiting) >= int(cfg('scripts_ahead', 2)):
     log(f'Sudah ada {len(waiting)} naskah menunggu ({", ".join(waiting)}); tidak membuat baru.'); gh_output(made='false'); sys.exit(0)
-n = a.ep or max([int(k) for k in eps] + [int(cfg('first_episode', 5)) - 1]) + 1
+n = a.ep or max([int(k) for k, v in eps.items() if v.get('status') != 'duplikat'] + [int(cfg('first_episode', 5)) - 1]) + 1
+if str(n) in eps and not a.ep: n = max(int(k) for k in eps) + 1  # jangan menimpa folder lama
 topics_used = [v.get('topic', '') for v in eps.values() if v.get('topic')]
 used = topics_used + [v.get('title', '') for v in eps.values() if v.get('title')]
 GENERIC = set('letusan gunung gempa tsunami bencana danau pulau banjir kisah tragedi kapal kota desa hujan abu tahun yang dan dari di ke the of jawa sumatra sumatera kalimantan sulawesi papua indonesia nusantara puncak barat timur utara selatan tengah'.split())
