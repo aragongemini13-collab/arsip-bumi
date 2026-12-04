@@ -18,20 +18,42 @@ waiting = [k for k, v in eps.items() if v.get('status') in ('menunggu_suara', 's
 if not a.force and not a.ep and len(waiting) >= int(cfg('scripts_ahead', 2)):
     log(f'Sudah ada {len(waiting)} naskah menunggu ({", ".join(waiting)}); tidak membuat baru.'); gh_output(made='false'); sys.exit(0)
 n = a.ep or max([int(k) for k in eps] + [int(cfg('first_episode', 5)) - 1]) + 1
-used = [v.get('topic', '') for v in eps.values() if v.get('topic')] + [v.get('title', '') for v in eps.values() if v.get('title')]
-topic = a.topic.strip()
-if not topic:
+topics_used = [v.get('topic', '') for v in eps.values() if v.get('topic')]
+used = topics_used + [v.get('title', '') for v in eps.values() if v.get('title')]
+GENERIC = set('letusan gunung gempa tsunami bencana danau pulau banjir kisah tragedi kapal kota desa hujan abu tahun yang dan dari di ke the of jawa sumatra sumatera kalimantan sulawesi papua indonesia nusantara puncak barat timur utara selatan tengah'.split())
+def key(s):
+    """Nama penting (Krakatau, Simeulue, ...) dan tahun dari sebuah topik/judul."""
+    toks = re.findall(r"[A-Za-z\u00C0-\u024F]+|\d{3,4}", s)
+    years = {t for t in toks if t.isdigit()}
+    names = {t.lower() for t in toks if not t.isdigit() and len(t) > 3 and t.lower() not in GENERIC and t[0].isupper()}
+    return names, years
+def is_dup(t):
+    """Sama dengan episode lama bila berbagi nama penting DAN (tahun sama ATAU salah satu tanpa tahun)."""
+    n1, y1 = key(t)
     norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())[:30]
-    usedn = {norm(u) for u in used}
+    for u in used:
+        if norm(u) and norm(u) == norm(t): return u
+    for u in topics_used:
+        n2, y2 = key(u)
+        if n1 & n2 and (y1 & y2 or not y1 or not y2): return u
+    return None
+topic = a.topic.strip()
+if topic and not a.force and is_dup(topic):
+    log(f'Topik "{topic}" sudah pernah dibuat ({is_dup(topic)}). Pakai --force / centang force kalau memang mau diulang.'); gh_output(made='false'); sys.exit(1)
+if not topic:
     for line in open(os.path.join(ROOT, 'config', 'topics.txt'), encoding='utf-8'):
         line = line.strip()
-        if line and not line.startswith('#') and norm(line) not in usedn: topic = line; break
+        if not line or line.startswith('#'): continue
+        d = is_dup(line)
+        if d: log(f'Lewati topik "{line}" (sudah ada: {d})'); continue
+        topic = line; break
 log(f'Episode {n}: topik = {topic or "(Gemini memilih)"}')
 
 # 1) research with Google Search grounding
 research, gsrc = gemini.generate(research_prompt(topic, used), search=True, temperature=0.4)
 if not topic:
     m = re.search(r'TOPIK:\s*(.+)', research); topic = (m.group(1).strip() if m else 'Kisah nyata Arsip Bumi')[:150]
+    if is_dup(topic): raise SystemExit(f'Gemini memilih topik yang sudah ada ({is_dup(topic)}). Jalankan ulang atau tambah topik baru di config/topics.txt.')
 # 2) compose episode json (retry with feedback)
 ep, problems, fb = None, [], ''
 for attempt in range(3):

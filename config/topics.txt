@@ -1,6 +1,7 @@
 # Daftar topik Arsip Bumi (satu per baris). Pipeline mengambil dari atas yang belum dipakai.
 # Tambah/hapus bebas. Baris diawali # diabaikan. Kalau habis, Gemini mengusulkan topik baru sendiri.
-# Sudah tayang: Krakatau 1883, Tambora 1815, Smong Simeulue, British Airways 9 Galunggung 1982
+# Topik yang sudah ada di episodes/index.json (judul/topik) otomatis dilewati, termasuk topik dengan nama tempat sama
+# dan tahun sama / tanpa tahun. Sudah tayang: Krakatau 1883, Tambora 1815, Smong Simeulue, BA9 Galunggung 1982, Danau Nyos 1986, Kelud 1919
 Letusan Gunung Kelud 1919 dan terowongan pembuang air danau kawah
 Tsunami Flores 1992 dan Pulau Babi
 Gempa dan tsunami Palu 2018: likuefaksi Petobo

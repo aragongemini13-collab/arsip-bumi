@@ -44,6 +44,12 @@ jobs:
       matrix: ${{ steps.p.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
+        with:   # video arsip (episodes/*/video.mp4) tidak diunduh supaya cepat
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episodes/*/video.mp4
       - uses: ./.github/actions/setup
       - id: p
         name: "Pilih episode, siapkan suara, timing, audio, bundle"
@@ -74,6 +80,12 @@ jobs:
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+        with:   # video arsip (episodes/*/video.mp4) tidak diunduh supaya cepat
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episodes/*/video.mp4
       - uses: ./.github/actions/setup
       - uses: actions/download-artifact@v4
         with: {name: 'work-${{ needs.prepare.outputs.dir }}', path: 'work/${{ needs.prepare.outputs.dir }}'}
@@ -90,6 +102,12 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:   # video arsip (episodes/*/video.mp4) tidak diunduh supaya cepat
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episodes/*/video.mp4
       - uses: ./.github/actions/setup
       - uses: actions/download-artifact@v4
         with: {name: 'work-${{ needs.prepare.outputs.dir }}', path: 'work/${{ needs.prepare.outputs.dir }}'}

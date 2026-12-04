@@ -82,6 +82,7 @@ Balas HANYA JSON valid dengan bentuk seperti contoh ini (isi lengkap, jangan pak
 def research_prompt(topic, used):
     pick = '' if topic else f"""Belum ada topik. Pilih SATU kisah nyata baru yang cocok (Indonesia diutamakan, sesekali dunia), BUKAN salah satu dari yang sudah tayang: {'; '.join(used[-80:])}.
 Tulis topik terpilih di baris pertama dengan format: TOPIK: <judul singkat>
+""" + f"""Episode yang SUDAH tayang (jangan mengulang peristiwa yang sama, cari sudut dan fakta yang berbeda dari ini): {'; '.join(used[-80:])}.
 """
     return f"""{STYLE}
 

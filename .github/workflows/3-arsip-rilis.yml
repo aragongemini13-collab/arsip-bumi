@@ -1,0 +1,34 @@
+name: "3. Arsip ke Releases"
+# Episode yang dibuat di luar pipeline (video.mp4 di episodes/epNNN/) dijadikan GitHub Release
+# supaya semua video ada di satu tempat (tab Releases). Release yang sudah ada tidak diubah.
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/*/video.mp4']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: "Buat release untuk episode yang belum punya"
+        run: |
+          for d in episodes/ep*/; do
+            d=${d%/}; tag=$(basename "$d"); [ -f "$d/video.mp4" ] || continue
+            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag sudah ada"; continue; fi
+            n=$((10#${tag#ep}))
+            title=$(python3 -c "import json;print(json.load(open('episodes/index.json'))['episodes'].get('$n',{}).get('title',''))")
+            name=$(printf "Arsip_Bumi_Ep%02d" "$n")
+            mkdir -p /tmp/r/$tag
+            cp "$d/video.mp4" "/tmp/r/$tag/$name.mp4"
+            files="/tmp/r/$tag/$name.mp4"
+            [ -f "$d/thumbnail.png" ] && cp "$d/thumbnail.png" "/tmp/r/$tag/${name}_thumbnail.png" && files="$files /tmp/r/$tag/${name}_thumbnail.png"
+            [ -f "$d/captions.md" ] && files="$files $d/captions.md"
+            notes="Video, thumbnail, dan caption Ep.$(printf %02d $n). Unduh di bagian Assets."
+            [ -f "$d/captions.md" ] && notes="$notes"$'\n\n'"$(cat $d/captions.md)"
+            gh release create "$tag" $files --title "Ep.$(printf %02d $n): $title" --notes "$notes"
+          done

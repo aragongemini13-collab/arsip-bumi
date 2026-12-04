@@ -67,6 +67,11 @@ Kalau secret di repo dimasNarik masih Anda simpan, cukup salin nilainya. Kalau m
 
 Status setiap episode tercatat di `episodes/index.json`: `menunggu_suara` → `dirender` → `selesai`.
 
+### Episode lama & topik ganda
+- `episodes/ep001`–`ep004` berisi episode yang dibuat manual (naskah, SHOTS, caption, thumbnail, `video.mp4`). Workflow **3. Arsip ke Releases** otomatis menjadikannya Release `ep001`–`ep004`.
+- Episode lain yang dibuat di luar pipeline: buat folder `episodes/epNNN/`, taruh `video.mp4` (+ `thumbnail.png`, `captions.md`), dan tambahkan entri `"status": "selesai"` beserta `topic` di `episodes/index.json`.
+- Topik yang sudah ada di `index.json` tidak akan dibuat lagi: pipeline melewati topik dengan nama tempat yang sama dan tahun yang sama (atau tanpa tahun). Topik "Kelud 2014" tetap boleh karena tahunnya beda dari "Kelud 1919". Kalau memang ingin mengulang, centang **force**.
+
 ## 4. Cara kerja visual
 
 Gemini tidak menulis kode. Ia memilih adegan dari **pustaka 18 adegan 3D** (`engine/src/catalog.json`) lalu mengisi parameternya:

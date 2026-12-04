@@ -3,22 +3,40 @@
   "1": {
    "status": "selesai",
    "title": "Krakatau 1883",
-   "topic": "Krakatau 1883"
+   "topic": "Krakatau 1883",
+   "files": "episodes/ep001",
+   "video": "episodes/ep001/video.mp4",
+   "dibuat": "manual (chat Claude)"
   },
   "2": {
    "status": "selesai",
    "title": "Tambora 1815",
-   "topic": "Tambora 1815 tahun tanpa musim panas"
+   "topic": "Tambora 1815 tahun tanpa musim panas",
+   "files": "episodes/ep002",
+   "video": "episodes/ep002/video.mp4",
+   "dibuat": "manual (chat Claude)"
   },
   "3": {
    "status": "selesai",
    "title": "Smong",
-   "topic": "Smong Simeulue 1907 2004"
+   "topic": "Smong Simeulue 1907 2004",
+   "files": "episodes/ep003",
+   "video": "episodes/ep003/video.mp4",
+   "dibuat": "manual (chat Claude)"
   },
   "4": {
    "status": "selesai",
    "title": "Malam Empat Mesin Mati di Atas Jawa",
-   "topic": "British Airways 9 Galunggung 1982"
+   "topic": "British Airways 9 Galunggung 1982",
+   "files": "episodes/ep004",
+   "video": "episodes/ep004/video.mp4",
+   "dibuat": "manual (chat Claude)"
+  },
+  "5": {
+   "status": "selesai",
+   "title": "Danau yang Membunuh dalam Semalam",
+   "topic": "Bencana Danau Nyos 1986",
+   "dibuat": "manual (chat Claude lain), file belum di repo"
   },
   "9": {
    "status": "dirender",
