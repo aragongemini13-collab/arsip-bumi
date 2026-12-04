@@ -203,7 +203,7 @@
   },
   {
    "key": "dinas_vulkanol",
-   "text": "label: September sembilan belas dua puluh",
+   "text": "Tragedi kelam ini langsung memicu pembentukan dinas pengawas gunung api pertama di Nusantara pada tahun sembilan belas dua puluh.",
    "scene": "ruang",
    "params": {
     "variant": "kantor",
@@ -212,7 +212,7 @@
    },
    "focus": "meja",
    "motion": "pan",
-   "label": "September 1919",
+   "label": "1920 · Dinas Vulkanologi",
    "mood": "misteri",
    "sfx": [
     "langkah"

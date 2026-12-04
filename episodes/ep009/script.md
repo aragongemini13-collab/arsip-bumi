@@ -1,7 +1,7 @@
 # Ep.09: Tsunami Air Mendidih dari Puncak Gunung
 
 Topik: Letusan Gunung Kelud 1919 dan terowongan pembuang air danau kawah  
-Jumlah kata: 150 (±60 detik)
+Jumlah kata: 163 (±65 detik)
 
 | # | Narasi | Adegan |
 |---|---|---|
@@ -10,7 +10,7 @@ Jumlah kata: 150 (±60 detik)
 | 3 | Letusan itu melemparkan hampir empat puluh juta meter kubik air danau kawah hanya dalam hitungan menit. | gunung (awan_panas, malam, daratan) |
 | 4 | Bagaikan wajan panas raksasa yang tumpah, lahar mendidih menerjang sejauh tiga puluh delapan kilometer dalam empat puluh lima menit. | peta (jawa_bali) |
 | 5 | Seratus empat desa terkubur, dan lebih dari lima ribu seratus orang kehilangan nyawa di Blitar dan sekitarnya. | sawah (banjir, pagi, mendung) |
-| 6 | label: September sembilan belas dua puluh | ruang (kantor, siang, Vulkanologische Dienst) |
+| 6 | Tragedi kelam ini langsung memicu pembentukan dinas pengawas gunung api pertama di Nusantara pada tahun sembilan belas dua puluh. | ruang (kantor, siang, Vulkanologische Dienst) |
 | 7 | Lalu, bagaimana cara mencegah air danau kawah itu tumpah kembali saat letusan berikutnya tiba? | papan (siang) |
 | 8 | Insinyur tambang mengebor terowongan menembus dinding batu kawah untuk menguras air secara alami lewat gravitasi. | gunung (tenang, siang, daratan) |
 | 9 | Hasilnya luar biasa, volume air danau terpangkas drastis menjadi kurang dari dua juta meter kubik. | angka (terang) |

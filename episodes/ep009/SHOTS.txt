@@ -3,7 +3,7 @@ latar | Jadi begini. Tengah malam sembilan belas Mei sembilan belas sembilan bel
 eskalasi_air | Letusan itu melemparkan hampir empat puluh juta meter kubik air danau kawah hanya dalam hitungan menit.
 lahar_menyapu | Bagaikan wajan panas raksasa yang tumpah, lahar mendidih menerjang sejauh tiga puluh delapan kilometer dalam empat puluh lima menit.
 dampak_korban | Seratus empat desa terkubur, dan lebih dari lima ribu seratus orang kehilangan nyawa di Blitar dan sekitarnya.
-dinas_vulkanol | label: September sembilan belas dua puluh
+dinas_vulkanol | Tragedi kelam ini langsung memicu pembentukan dinas pengawas gunung api pertama di Nusantara pada tahun sembilan belas dua puluh.
 pertanyaan_sol | Lalu, bagaimana cara mencegah air danau kawah itu tumpah kembali saat letusan berikutnya tiba?
 proyek_terowon | Insinyur tambang mengebor terowongan menembus dinding batu kawah untuk menguras air secara alami lewat gravitasi.
 hasil_penguran | Hasilnya luar biasa, volume air danau terpangkas drastis menjadi kurang dari dua juta meter kubik.

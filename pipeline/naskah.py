@@ -45,7 +45,7 @@ for attempt in range(3):
 if ep is None: raise SystemExit('Gagal membuat naskah valid')
 ep['topic'] = topic
 # 3) fact check with search; apply corrected sentences
-fc_notes = []
+fc_notes = []; fixed = set()
 try:
     fc_txt, fc_src = gemini.generate(factcheck_prompt(ep), search=True, temperature=0.1)
     fc = gemini.parse_json(fc_txt)
@@ -53,7 +53,9 @@ try:
         s = next((x for x in ep['shots'] if x['key'] == it.get('key')), None)
         fx = str(it.get('fixed_text') or '').strip()
         fc_notes.append(f"- [{it.get('key')}] {it.get('problem')}" + (f" → diganti: {fx}" if fx else ''))
-        if s and fx and not re.search(r'\d', fx):
+        okfix = fx and not re.search(r'\d', fx) and not re.match(r'^\s*(label|papan|teks|sign)\s*:', fx, re.I) and len(words(fx)) >= max(5, 0.5 * len(words(s['text'])) if s else 5)
+        if s and okfix and s['key'] not in fixed:
+            fixed.add(s['key'])
             nw = len(words(fx)); s['text'] = fx
             for e in s['events'] + s['signs']: e['at'] = min(e['at'], nw)
     gsrc += fc_src
