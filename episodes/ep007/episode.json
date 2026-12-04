@@ -1,0 +1,377 @@
+{
+ "ep": 7,
+ "title": "Tragedi Pulau Babi dan Gelombang yang Mengepung dari Dua Arah",
+ "topic": "Tsunami Flores 1992 dan Pulau Babi",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sebuah pulau tidak disapu air dari satu arah, melainkan dikepung gelombang raksasa dari dua sisi berwaranan.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "siang",
+    "weather": "badai",
+    "state": "gelombang_jauh",
+    "era": "lama"
+   },
+   "focus": "pantai",
+   "motion": "push",
+   "label": "Pulau Babi, 1992",
+   "mood": "bencana",
+   "sfx": [
+    "laut",
+    "gemuruh",
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 4,
+    "action": "panik",
+    "where": "pantai"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Dua belas Desember seribu sembilan ratus sembilan puluh dua, gempa magnitudo tujuh koma delapan mengguncang laut utara Flores.",
+   "scene": "peta",
+   "params": {
+    "region": "papua_nusa"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "12 Desember 1992",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 13.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "7.8 Mw",
+     "sub": "magnitudo gempa",
+     "at": 10.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Pusat Gempa Laut F",
+      "lon": 121.93,
+      "lat": -8.48,
+      "at": 14.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 121.93,
+      "lat": -8.48,
+      "at": 15.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "12 DES 1992"
+   }
+  },
+  {
+   "key": "eskalasi",
+   "text": "Hanya dalam dua hingga lima menit, longsoran bawah laut terjadi dan memicu gelombang raksasa.",
+   "scene": "laut",
+   "params": {
+    "vessel": "perahu",
+    "time": "siang",
+    "weather": "badai",
+    "hazard": "tsunami"
+   },
+   "focus": "cakrawala",
+   "motion": "push",
+   "label": "Laut Flores",
+   "mood": "tegang",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 11.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 - 5 Menit",
+     "sub": "waktu gelombang tiba",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "nelayan",
+    "count": 2,
+    "action": "panik",
+    "where": "dek"
+   }
+  },
+  {
+   "key": "fenomena",
+   "text": "Gelombang ini terbelah mengelilingi Pulau Babi, lalu bertabrakan tepat di pemukiman warga bagian selatan.",
+   "scene": "peta",
+   "params": {
+    "region": "papua_nusa"
+   },
+   "focus": "pin1",
+   "motion": "orbit",
+   "label": "Teluk Maumere",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras"
+   ],
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Pulau Babi",
+      "lon": 122.5186,
+      "lat": -8.4214,
+      "at": 5.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "dampak_pulau",
+   "text": "Dalam hitungan menit, hampir separuh dari seribu lima ratus penghuni pulau itu meninggal dunia.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "siang",
+    "weather": "badai",
+    "state": "banjir",
+    "era": "lama"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "Pulau Babi, NTT",
+   "mood": "sedih",
+   "sfx": [
+    "air_deras",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 11.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "700+ Jiwa",
+     "sub": "korban tewas di pulau",
+     "at": 11.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "lari",
+    "where": "bukit"
+   }
+  },
+  {
+   "key": "penjelasan_sai",
+   "text": "Lalu, kenapa air bisa memutar? Dasar laut yang dangkal membelokkan gelombang seperti cahaya menembus kaca.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Gempa Dangkal",
+      "icon": "gempa"
+     },
+     {
+      "title": "Pembelokan Air",
+      "icon": "panah"
+     },
+     {
+      "title": "Tabrakan Ombak",
+      "icon": "air"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "total_korban",
+   "text": "Bencana ini merenggut lebih dari dua ribu jiwa di seluruh kawasan pesisir utara Flores.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "> 2.000",
+      "sub": "total korban Flores"
+     },
+     {
+      "value": "700+",
+      "sub": "korban Pulau Babi"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 5.0
+    },
+    {
+     "type": "redup",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "relokasi",
+   "text": "Pemerintah memindahkan seluruh penyintas yang tersisa ke daratan utama Pulau Flores.",
+   "scene": "peta",
+   "params": {
+    "region": "papua_nusa"
+   },
+   "focus": "pin1",
+   "motion": "push",
+   "label": "Relokasi ke Nangahale",
+   "mood": "tenang",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Pulau Babi",
+      "lon": 122.5186,
+      "lat": -8.4214,
+      "at": 3.0
+     },
+     {
+      "name": "Desa Nangahale",
+      "lon": 122.4533,
+      "lat": -8.5621,
+      "at": 9.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Sejak hari itu, tempat tersebut ditinggalkan selamanya karena laut pernah melingkar dan membelah diri.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "sore",
+    "weather": "cerah",
+    "state": "normal",
+    "era": "modern"
+   },
+   "focus": "pantai",
+   "motion": "pull",
+   "label": "Pulau Babi Saat Ini",
+   "mood": "misteri",
+   "sfx": [
+    "angin",
+    "laut"
+   ],
+   "events": [],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Saat tsunami mengepung Pulau Babi dari dua arah berlawanan sekaligus pada 1992. 🌊 #arsipbumi #sejarahindonesia #tsunamiflores #sains #edukasi",
+  "instagram": "Sebuah pulau tidak disapu air dari satu arah, melainkan dikepung tsunami dari dua sisi berlawanan.\n\nPada 12 Desember 1992, gempa 7.8 Mw memicu longsoran bawah laut di Flores. Di Pulau Babi, gelombang membelah diri dan bertabrakan di pemukiman warga.\n\nSimpan dan bagikan cerita sejarah sains bumi ini! #arsipbumi",
+  "youtube_title": "Tsunami yang Mengepung Pulau dari Dua Arah #shorts",
+  "youtube_description": "Kisah nyata tsunami Flores 1992 yang mengepung Pulau Babi dari dua arah berlawanan akibat refraksi gelombang laut. Peristiwa ini merenggut ribuan nyawa dan membuat pulau tersebut dikosongkan permanen. Ilustrasi peristiwa nyata. Sumber: USGS & BMKG #arsipbumi #sejarah #sains"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "PULAU YANG|DIKEPUNG|TSUNAMI",
+  "hl": 2,
+  "sub": "Flores · 1992"
+ },
+ "sources": [
+  "https://earthquake.usgs.gov/earthquakes/eventpage/usp0005jkg/executive",
+  "https://www.ngdc.noaa.gov/hazel/hazard-service/hazards/tsunami/event-detail/1545",
+  "https://www.nature.com/articles/365738a0",
+  "https://link.springer.com/article/10.1007/BF00874383",
+  "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/95GL02113",
+  "https://www.eeri.org/site/images/eeri_newsletter/1993_pdf/Flores_Indonesia_EERI_Report.pdf",
+  "https://bnpb.go.id/berita/kilas-balik-tsunami-flores-1992"
+ ],
+ "facts": [
+  {
+   "claim": "Gempa bumi tektonik magnitudo 7,8 Mw mengguncang lepas pantai utara Flores pada 12 Desember 1992.",
+   "sources": [
+    "https://earthquake.usgs.gov/earthquakes/eventpage/usp0005jkg/executive",
+    "https://www.ngdc.noaa.gov/hazel/hazard-service/hazards/tsunami/event-detail/1545"
+   ]
+  },
+  {
+   "claim": "Tsunami tiba hanya dalam 2 hingga 5 menit pasca-gempa dipicu oleh longsoran bawah laut.",
+   "sources": [
+    "https://www.nature.com/articles/365738a0",
+    "https://link.springer.com/article/10.1007/BF00874383"
+   ]
+  },
+  {
+   "claim": "Gelombang tsunami membelah dan mengepung Pulau Babi dari dua arah berlawanan (wrap-around effect).",
+   "sources": [
+    "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/95GL02113",
+    "https://www.eeri.org/site/images/eeri_newsletter/1993_pdf/Flores_Indonesia_EERI_Report.pdf"
+   ]
+  },
+  {
+   "claim": "Hampir separuh penduduk Pulau Babi (700 dari 1.500 jiwa) tewas dan pulau ini dikosongkan permanen.",
+   "sources": [
+    "https://www.dpri.kyoto-u.ac.jp/en/",
+    "https://bnpb.go.id/berita/kilas-balik-tsunami-flores-1992"
+   ]
+  },
+  {
+   "claim": "Total korban jiwa di seluruh Flores mencapai lebih dari 2.000 jiwa.",
+   "sources": [
+    "https://www.ngdc.noaa.gov/hazel/hazard-service/hazards/earthquakes/event-detail/5536",
+    "https://www.bmkg.go.id/"
+   ]
+  }
+ ],
+ "omitted": [
+  "pergeseran garis pantai 50 meter (hanya 1 sumber)",
+  "angka spesifik korban 2.500 jiwa (dipakai frasa umum lebih dari dua ribu jiwa)"
+ ]
+}

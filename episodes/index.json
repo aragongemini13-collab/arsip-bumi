@@ -54,6 +54,15 @@
    "updated": "2026-12-04 04:22:23",
    "voice_used": "tts",
    "catatan": "Topik sama dengan Ep.06 (Kelud 1919). Tidak dirender/diunggah."
+  },
+  "7": {
+   "status": "menunggu_suara",
+   "title": "Tragedi Pulau Babi dan Gelombang yang Mengepung dari Dua Arah",
+   "topic": "Tsunami Flores 1992 dan Pulau Babi",
+   "words": 132,
+   "voice_mode": "drive",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/2",
+   "updated": "2026-12-04 07:09:46"
   }
  }
 }
