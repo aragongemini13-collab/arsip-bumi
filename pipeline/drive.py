@@ -1,26 +1,42 @@
-"""Google Drive (REST v3). Auth: OAuth refresh token (recommended, uses your own Drive quota)
-or a service account (needs a Shared Drive, or a folder shared with it, for uploads)."""
-import json, os, time, mimetypes, requests
+"""Google Drive, same scheme as the dimasNarik repo (same secret names):
+  - DRIVE_WEBHOOK_URL (Apps Script web app) is tried first for uploads: POST {fileName, mimeType, folderId, base64} -> {ok, viewUrl}
+  - Drive API with OAuth (GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET / GOOGLE_REFRESH_TOKEN) if set,
+    else the service account (GOOGLE_SERVICE_ACCOUNT_JSON) for listing, downloading, folders (and uploads into a Shared Drive).
+  - DRIVE_FOLDER_ID = root folder for Arsip Bumi (share it with the service account as Editor).
+Old GDRIVE_* names still work."""
+import base64, json, os, time, mimetypes, requests
 from common import log
+
+def env(*names):
+    for n in names:
+        v = os.environ.get(n, '').strip()
+        if v: return v
+    return ''
+CID = lambda: env('GOOGLE_CLIENT_ID', 'GDRIVE_CLIENT_ID')
+CSEC = lambda: env('GOOGLE_CLIENT_SECRET', 'GDRIVE_CLIENT_SECRET')
+RTOK = lambda: env('GOOGLE_REFRESH_TOKEN', 'GDRIVE_REFRESH_TOKEN')
+SAJ = lambda: env('GOOGLE_SERVICE_ACCOUNT_JSON', 'GDRIVE_SERVICE_ACCOUNT')
+HOOK = lambda: env('DRIVE_WEBHOOK_URL')
 
 API = 'https://www.googleapis.com/drive/v3'
 UP = 'https://www.googleapis.com/upload/drive/v3'
 _tok = {'v': None, 'exp': 0}
 COMMON = {'supportsAllDrives': 'true'}
 
+def oauth(): return bool(CID() and CSEC() and RTOK())
 def enabled():
-    return bool(os.environ.get('GDRIVE_REFRESH_TOKEN') or os.environ.get('GDRIVE_SERVICE_ACCOUNT'))
+    return bool(oauth() or SAJ())
 
 def token():
     if _tok['v'] and time.time() < _tok['exp'] - 60: return _tok['v']
-    if os.environ.get('GDRIVE_REFRESH_TOKEN'):
-        r = requests.post('https://oauth2.googleapis.com/token', data={'client_id': os.environ['GDRIVE_CLIENT_ID'], 'client_secret': os.environ['GDRIVE_CLIENT_SECRET'], 'refresh_token': os.environ['GDRIVE_REFRESH_TOKEN'], 'grant_type': 'refresh_token'}, timeout=60)
+    if oauth():
+        r = requests.post('https://oauth2.googleapis.com/token', data={'client_id': CID(), 'client_secret': CSEC(), 'refresh_token': RTOK(), 'grant_type': 'refresh_token'}, timeout=60)
         if r.status_code != 200: raise SystemExit(f'Drive OAuth gagal: {r.text[:300]}')
         j = r.json(); _tok['v'] = j['access_token']; _tok['exp'] = time.time() + j.get('expires_in', 3000)
     else:
         from google.oauth2 import service_account
         from google.auth.transport.requests import Request
-        info = json.loads(os.environ['GDRIVE_SERVICE_ACCOUNT'])
+        info = json.loads(SAJ())
         c = service_account.Credentials.from_service_account_info(info, scopes=['https://www.googleapis.com/auth/drive'])
         c.refresh(Request()); _tok['v'] = c.token; _tok['exp'] = time.time() + 3000
     return _tok['v']
@@ -48,8 +64,21 @@ def find_folder_by_prefix(prefix, parent):
         if f['name'].startswith(prefix): return f['id']
     return None
 
+def upload_webhook(path, parent, name, mime):
+    try:
+        r = requests.post(HOOK(), json={'fileName': name, 'mimeType': mime, 'folderId': parent, 'base64': base64.b64encode(open(path, 'rb').read()).decode()}, timeout=900)
+        try: j = r.json()
+        except Exception: log(f'webhook membalas bukan JSON (HTTP {r.status_code}); cek Web App "Who has access: Anyone" & URL /exec'); return None
+        if j.get('ok') and j.get('viewUrl'): log('upload via webhook:', name); return j['viewUrl']
+        log('webhook gagal:', str(j)[:200])
+    except Exception as e: log('webhook error:', e)
+    return None
+
 def upload(path, parent, name=None, mime=None):
     name = name or os.path.basename(path); mime = mime or mimetypes.guess_type(path)[0] or 'application/octet-stream'
+    if HOOK():
+        url = upload_webhook(path, parent, name, mime)
+        if url: return url
     existing = [f for f in list_files(parent) if f['name'] == name]
     size = os.path.getsize(path)
     meta = {'name': name} if existing else {'name': name, 'parents': [parent]}
@@ -71,7 +100,7 @@ def download(file_id, path):
 
 def root():
     """root folder: GDRIVE_FOLDER_ID secret, else 'Arsip Bumi' in My Drive"""
-    fid = os.environ.get('GDRIVE_FOLDER_ID', '').strip()
+    fid = env('DRIVE_FOLDER_ID', 'GDRIVE_FOLDER_ID')
     if fid: return fid
     return folder('Arsip Bumi', 'root')
 

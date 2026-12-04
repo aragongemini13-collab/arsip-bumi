@@ -21,7 +21,16 @@ Hasil per episode: `Arsip_Bumi_EpNN_Judul.mp4`, `..._thumbnail.png`, `captions.m
    - `GEMINI_API_KEY`: satu-satunya secret yang **wajib**. Ambil di aistudio.google.com › Get API key.
 3. Selesai. Google Drive **tidak wajib**: tanpa Drive, semua lewat GitHub (lihat bagian 3).
 
-**Opsional: Google Drive** (kalau mau naskah & video juga masuk Drive): isi `GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN`, dan `GDRIVE_FOLDER_ID` (cara membuatnya di bagian 2). Alternatifnya `GDRIVE_SERVICE_ACCOUNT` dengan folder di Shared Drive.
+**Opsional: Google Drive.** Skema dan nama secret-nya sama dengan repo dimasNarik, jadi isi dengan nilai yang sama:
+
+| Secret | Isi |
+|---|---|
+| `GOOGLE_SERVICE_ACCOUNT_JSON` | Seluruh isi file JSON service account. Folder `DRIVE_FOLDER_ID` harus di-share ke email service account sebagai Editor |
+| `DRIVE_WEBHOOK_URL` | URL Web App Apps Script (`.../exec`) untuk upload. Dicoba lebih dulu, sama seperti di dimasNarik |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN` | OAuth Drive. Kalau diisi, dipakai untuk semua akses Drive |
+| `DRIVE_FOLDER_ID` | ID folder Drive khusus Arsip Bumi. Setiap episode dibuatkan subfolder `EpNNN - Judul` di dalamnya |
+
+Minimal isi salah satu: **service account + webhook**, atau **OAuth**. Kalau tidak ada yang diisi, pipeline tetap jalan lewat GitHub saja (Issue + Releases).
 
 **Opsional: Variables** (tab sebelah Secrets):
 
@@ -36,10 +45,11 @@ Kalau memakai TTS ElevenLabs, tambahkan secret `ELEVENLABS_API_KEY` dan `ELEVENL
 
 ## 2. (Opsional) Membuat akses Google Drive
 
+Kalau secret di repo dimasNarik masih Anda simpan, cukup salin nilainya. Kalau mau membuat OAuth baru:
 1. console.cloud.google.com › APIs & Services › aktifkan **Google Drive API**.
-2. OAuth consent screen: External, tambahkan email Anda sebagai test user, lalu **Publish app** (kalau tidak, token kedaluwarsa tiap 7 hari).
-3. Credentials › OAuth client ID tipe **Desktop app**: menghasilkan Client ID dan Client Secret.
-4. Di komputer: `python3 pipeline/drive_token.py CLIENT_ID CLIENT_SECRET` untuk mendapatkan refresh token.
+2. OAuth consent screen: External, tambahkan email Anda sebagai test user, lalu **Publish app**.
+3. Credentials › OAuth client ID tipe **Web application**, dengan redirect URI `https://developers.google.com/oauthplayground`.
+4. Buka developers.google.com/oauthplayground › ⚙️ › *Use your own OAuth credentials* › scope `https://www.googleapis.com/auth/drive` › Authorize › Exchange, lalu salin refresh token.
 
 ## 3. Pemakaian sehari-hari
 
