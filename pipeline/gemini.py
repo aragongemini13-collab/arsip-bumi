@@ -9,7 +9,8 @@ def _key():
     return k
 
 _discovered = None
-FALLBACK_TEXT_MODELS = ['gemini-2.5-pro', 'gemini-2.5-flash']   # sama seperti repo dimasNarik
+EMERGENCY = ['gemini-2.5-flash']   # hanya dipakai kalau daftar model tidak bisa diambil sama sekali
+_bad, _good = set(), []
 EXCLUDED = re.compile(r'(embedding|tts|image|imagen|veo|audio|live|aqa|bisection|robotics|computer-use|customtools)', re.I)
 
 def score(mid):
@@ -34,16 +35,13 @@ def discover():
     _discovered = found; return found
 
 def models():
-    """sama seperti getPrioritizedProModels di dimasNarik:
-    variable GEMINI_MODEL diisi -> pakai model itu saja (plus cadangan non-Pro bila model itu bukan Pro);
-    kosong -> semua model gemini yang tersedia, diurutkan Pro dulu, plus cadangan."""
+    """otomatis dari model terbesar ke terkecil: ultra -> pro -> flash -> flash-lite (versi terbaru & stabil dulu).
+    Tidak ada daftar tetap: semua diambil dari akun API key. Model yang gagal/kuota habis dilewati di panggilan berikutnya.
+    Variable GEMINI_MODEL (opsional) hanya untuk memaksa satu model tertentu."""
     gm = os.environ.get('GEMINI_MODEL', '').strip()
-    if gm:
-        lst = [gm] + [m for m in FALLBACK_TEXT_MODELS if '-pro' not in m or '-pro' in gm]
-    else:
-        lst = discover() + FALLBACK_TEXT_MODELS
-    out = []; [out.append(m) for m in lst if m not in out]
-    return out
+    lst = [gm] if gm else (discover() or EMERGENCY)
+    out = []; [out.append(m) for m in _good + lst if m not in out and m not in _bad]
+    return out or lst
 
 def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=None, max_tokens=16384):
     """returns (text, grounding_sources). tries each model, then discovered models."""
@@ -62,12 +60,12 @@ def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=N
                     if r.status_code == 429:
                         last = f'{m}: 429 kuota'
                         quota_gone = 'exceeded your current quota' in r.text or 'limit: 0' in r.text or 'PerDay' in r.text
-                        if quota_gone or attempt >= 1: log(f'{m}: kuota habis / tidak tersedia, pindah model'); break
+                        if quota_gone or attempt >= 1: log(f'{m}: kuota habis / tidak tersedia, pindah model'); _bad.add(m); break
                         log(f'{m}: rate limit, tunggu 35 detik'); time.sleep(35); continue
                     if r.status_code in (500, 502, 503, 504):
                         last = f'{m}: {r.status_code} {r.text[:200]}'; log('retry', last); time.sleep(15 * (attempt + 1)); continue
                     if r.status_code != 200:
-                        last = f'{m}: {r.status_code} {r.text[:300]}'; log('model gagal', last); break
+                        last = f'{m}: {r.status_code} {r.text[:300]}'; log('model gagal', last); _bad.add(m); break
                     j = r.json(); cands = j.get('candidates') or []
                     if not cands: last = f'{m}: kosong {str(j)[:200]}'; log(last); break
                     parts = cands[0].get('content', {}).get('parts', [])
@@ -76,6 +74,7 @@ def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=N
                     gm = cands[0].get('groundingMetadata') or {}
                     src = [{'title': c.get('web', {}).get('title', ''), 'uri': c.get('web', {}).get('uri', '')} for c in gm.get('groundingChunks', []) if c.get('web')]
                     log(f'gemini ok: {m} ({len(text)} chars, {len(src)} sumber)')
+                    if m not in _good: _good.insert(0, m)
                     return text, src
                 except requests.RequestException as e:
                     last = f'{m}: {e}'; log('network', last); time.sleep(10)

@@ -39,7 +39,7 @@ Minimal isi salah satu: **service account + webhook**, atau **OAuth**. Kalau tid
 | `VOICE_MODE` | `drive` (Anda upload MP3) / `tts` (otomatis penuh) | `drive` |
 | `TTS_PROVIDER` | `edge` (gratis) / `gemini` / `elevenlabs` | `edge` |
 | `TTS_VOICE` | mis. `id-ID-ArdiNeural`, `id-ID-GadisNeural` (edge) atau `Charon`, `Puck` (gemini) | `id-ID-ArdiNeural` |
-| `GEMINI_MODEL` | sama seperti dimasNarik: isi `gemini-2.5-flash` kalau API key tidak punya kuota Pro (disarankan untuk akun gratis) | kosong = cari otomatis, Pro dulu |
+| `GEMINI_MODEL` | tidak perlu diisi. Hanya untuk memaksa satu model tertentu | kosong = otomatis dari model terbesar ke terkecil |
 
 Kalau memakai TTS ElevenLabs, tambahkan secret `ELEVENLABS_API_KEY` dan `ELEVENLABS_VOICE_ID`.
 
@@ -85,7 +85,7 @@ Data aneh dari Gemini tidak akan membuat render gagal: semua isian diperiksa ula
 ## 5. Supaya stabil bertahun-tahun
 
 - Semua versi dikunci: Node 22 LTS, Python 3.12, Remotion 4.0.242, three.js 0.169, dan paket Python (`requirements.txt`), plus `package-lock.json`.
-- Nama model Gemini sering berganti. Logikanya sama dengan dimasNarik: kalau `GEMINI_MODEL` diisi, model itu yang dipakai; kalau kosong, pipeline **mencari sendiri model Gemini terbaru** di akun Anda (Pro dulu, lalu Flash), dan model yang kuotanya habis langsung dilewati.
+- Nama model Gemini sering berganti. Tidak ada daftar model tetap: pipeline mengambil semua model Gemini yang tersedia di API key Anda, lalu mencoba **dari yang terbesar ke terkecil** (Ultra → Pro → Flash → Flash-Lite, versi terbaru dulu). Model yang kuotanya habis langsung dilewati, dan model yang berhasil dipakai lagi untuk langkah berikutnya.
 - TTS punya cadangan otomatis: jika provider pilihan gagal, pipeline mencoba `edge`, lalu `gemini`.
 - Render memakai Chrome bawaan runner. Kalau suatu saat tidak ada, Remotion mengunduh sendiri.
 - Kalau GitHub mengganti image runner, ubah `ubuntu-24.04` di `.github/workflows/*.yml` ke versi yang tersedia.
@@ -104,6 +104,6 @@ python3 pipeline/video.py local --ep 5 --voice tts     # semua tahap di satu mes
 
 Buka tab **Actions**, klik run yang merah, lalu baca baris terakhir log:
 - `GEMINI_API_KEY belum diisi`, `Drive OAuth gagal`: cek Secrets.
-- `429` / `RESOURCE_EXHAUSTED`: kuota Gemini habis. Tunggu reset harian, atau isi `GEMINI_MODEL=gemini-2.5-flash`.
+- `429` / `RESOURCE_EXHAUSTED`: semua model di API key kehabisan kuota. Tunggu reset harian, atau aktifkan billing di AI Studio.
 - `Tidak ada episode yang siap`: belum ada MP3 di folder episode. Ini normal.
 - Pause tidak ditemukan saat timing suara: kalimat yang direkam berbeda dengan `SHOTS.txt`. Samakan teksnya, lalu jalankan ulang *2. Video*.
