@@ -50,8 +50,14 @@ if not topic:
         topic = line; break
 log(f'Episode {n}: topik = {topic or "(Gemini memilih)"}')
 
+def need_search(stage):
+    """Naskah hanya dibuat kalau riset & cek fakta memakai Google Search. Tanpa search, fakta/angka sering salah."""
+    if gemini.NOSEARCH and os.environ.get('ALLOW_NOSEARCH') != 'true':
+        print(f"::warning::Google Search tidak tersedia saat {stage} (kuota habis). Naskah TIDAK dibuat supaya fakta tidak ngawur; dicoba lagi di jadwal berikutnya.")
+        log(f'Berhenti: {stage} tanpa Google Search ({", ".join(sorted(gemini.NOSEARCH))}).'); gh_output(made='false'); sys.exit(0)
 # 1) research with Google Search grounding
 research, gsrc = gemini.generate(research_prompt(topic, used), search=True, temperature=0.4)
+need_search('riset')
 if not topic:
     m = re.search(r'TOPIK:\s*(.+)', research); topic = (m.group(1).strip() if m else 'Kisah nyata Arsip Bumi')[:150]
     if is_dup(topic): raise SystemExit(f'Gemini memilih topik yang sudah ada ({is_dup(topic)}). Jalankan ulang atau tambah topik baru di config/topics.txt.')
@@ -71,6 +77,7 @@ ep['topic'] = topic
 fc_notes = []; fixed = set()
 try:
     fc_txt, fc_src = gemini.generate(factcheck_prompt(ep), search=True, temperature=0.1)
+    need_search('cek fakta')
     fc = gemini.parse_json(fc_txt)
     for it in (fc.get('issues') or [])[:6]:
         s = next((x for x in ep['shots'] if x['key'] == it.get('key')), None)

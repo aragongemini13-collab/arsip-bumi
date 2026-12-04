@@ -2,11 +2,13 @@ name: "1. Naskah (riset, naskah, rencana adegan)"
 on:
   schedule:
     - cron: '0 20 * * *'        # setiap hari 03:00 WIB (hanya membuat naskah jika stok naskah < scripts_ahead)
+    - cron: '30 9 * * *'        # 16:30 WIB, setelah kuota Gemini/Google Search reset (00:00 waktu Pasifik); cadangan kalau jam 03.00 gagal
   workflow_dispatch:
     inputs:
       topic: {description: 'Topik (kosongkan = ambil dari config/topics.txt)', required: false, default: ''}
       ep: {description: 'Nomor episode (kosongkan = otomatis)', required: false, default: ''}
       force: {description: 'Buat walau stok naskah sudah cukup', type: boolean, default: true}
+      tanpa_search: {description: 'Tetap buat walau Google Search habis (fakta WAJIB dicek manual)', type: boolean, default: false}
 permissions:
   contents: write
   issues: write
@@ -47,6 +49,7 @@ jobs:
           IN_TOPIC: ${{ inputs.topic }}
           IN_EP: ${{ inputs.ep }}
           IN_FORCE: ${{ inputs.force }}
+          ALLOW_NOSEARCH: ${{ inputs.tanpa_search }}
         run: python3 pipeline/naskah.py
       - name: Simpan ke repo
         run: |

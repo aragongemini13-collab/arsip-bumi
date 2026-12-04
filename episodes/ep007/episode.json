@@ -5,7 +5,7 @@
  "shots": [
   {
    "key": "hook",
-   "text": "Sebuah pulau tidak disapu air dari satu arah, melainkan dikepung gelombang raksasa dari dua sisi berwaranan.",
+   "text": "Sebuah pulau tidak disapu air dari satu arah, melainkan dikepung gelombang raksasa dari dua sisi berlawanan.",
    "scene": "desa_pesisir",
    "params": {
     "time": "siang",
@@ -316,7 +316,7 @@
   "tiktok": "Saat tsunami mengepung Pulau Babi dari dua arah berlawanan sekaligus pada 1992. 🌊 #arsipbumi #sejarahindonesia #tsunamiflores #sains #edukasi",
   "instagram": "Sebuah pulau tidak disapu air dari satu arah, melainkan dikepung tsunami dari dua sisi berlawanan.\n\nPada 12 Desember 1992, gempa 7.8 Mw memicu longsoran bawah laut di Flores. Di Pulau Babi, gelombang membelah diri dan bertabrakan di pemukiman warga.\n\nSimpan dan bagikan cerita sejarah sains bumi ini! #arsipbumi",
   "youtube_title": "Tsunami yang Mengepung Pulau dari Dua Arah #shorts",
-  "youtube_description": "Kisah nyata tsunami Flores 1992 yang mengepung Pulau Babi dari dua arah berlawanan akibat refraksi gelombang laut. Peristiwa ini merenggut ribuan nyawa dan membuat pulau tersebut dikosongkan permanen. Ilustrasi peristiwa nyata. Sumber: USGS & BMKG #arsipbumi #sejarah #sains"
+  "youtube_description": "Kisah nyata tsunami Flores 1992 yang mengepung Pulau Babi dari dua arah berlawanan akibat refraksi gelombang laut. Gempa dan tsunami ini menewaskan lebih dari dua ribu orang di Flores, ratusan di antaranya warga Pulau Babi. Ilustrasi peristiwa nyata. Sumber: USGS & BMKG #arsipbumi #sejarah #sains"
  },
  "thumbnail": {
   "shot": "hook",
@@ -356,7 +356,7 @@
    ]
   },
   {
-   "claim": "Hampir separuh penduduk Pulau Babi (700 dari 1.500 jiwa) tewas dan pulau ini dikosongkan permanen.",
+   "claim": "Dari 1.093 penduduk Pulau Babi, korban tewas tercatat antara 263 (survei lapangan Tsuji dkk. 1995) dan sekitar 700 (NOAA/USGS). Catatan: narasi menyebut 'hampir separuh dari 1.500'; angka penduduk 1.500 tidak didukung sumber. Klaim pulau ditinggalkan selamanya belum terverifikasi.",
    "sources": [
     "https://www.dpri.kyoto-u.ac.jp/en/",
     "https://bnpb.go.id/berita/kilas-balik-tsunami-flores-1992"

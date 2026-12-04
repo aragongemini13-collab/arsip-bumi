@@ -13,4 +13,4 @@ Simpan dan bagikan cerita sejarah sains bumi ini! #arsipbumi
 ## YouTube Shorts
 Judul: Tsunami yang Mengepung Pulau dari Dua Arah #shorts
 
-Kisah nyata tsunami Flores 1992 yang mengepung Pulau Babi dari dua arah berlawanan akibat refraksi gelombang laut. Peristiwa ini merenggut ribuan nyawa dan membuat pulau tersebut dikosongkan permanen. Ilustrasi peristiwa nyata. Sumber: USGS & BMKG #arsipbumi #sejarah #sains
+Kisah nyata tsunami Flores 1992 yang mengepung Pulau Babi dari dua arah berlawanan akibat refraksi gelombang laut. Gempa dan tsunami ini menewaskan lebih dari dua ribu orang di Flores, ratusan di antaranya warga Pulau Babi. Ilustrasi peristiwa nyata. Sumber: USGS & BMKG #arsipbumi #sejarah #sains

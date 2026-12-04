@@ -105,6 +105,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:   # video arsip (episodes/*/video.mp4) tidak diunduh supaya cepat
+          ref: main   # termasuk commit 'mulai render' dari job prepare
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
