@@ -11,6 +11,19 @@ def _key():
 _discovered = None
 EMERGENCY = ['gemini-2.5-flash']   # hanya dipakai kalau daftar model tidak bisa diambil sama sekali
 _bad, _good = set(), []
+NOSEARCH = set()   # models that answered only without Google Search (quota for search exhausted)
+
+def _quota_detail(r):
+    """short reason from a 429: which quota metric / limit"""
+    try:
+        err = r.json().get('error', {}); out = []
+        for d in err.get('details', []):
+            for v in d.get('violations', []) or []:
+                out.append(f"{v.get('quotaMetric', '').split('/')[-1]} {v.get('quotaId', '')} limit={v.get('quotaValue', '?')}")
+            if d.get('retryDelay'): out.append('retry ' + d['retryDelay'])
+        return '; '.join(out)[:300] or err.get('message', '')[:160]
+    except Exception:
+        return r.text[:160]
 EXCLUDED = re.compile(r'(embedding|tts|image|imagen|veo|audio|live|aqa|bisection|robotics|computer-use|customtools)', re.I)
 
 def score(mid):
@@ -58,10 +71,21 @@ def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=N
                 try:
                     r = requests.post(f'{API}/models/{m}:generateContent', params={'key': _key()}, json=body, timeout=600)
                     if r.status_code == 429:
-                        last = f'{m}: 429 kuota'
-                        quota_gone = 'exceeded your current quota' in r.text or 'limit: 0' in r.text or 'PerDay' in r.text
-                        if quota_gone or attempt >= 1: log(f'{m}: kuota habis / tidak tersedia, pindah model'); _bad.add(m); break
-                        log(f'{m}: rate limit, tunggu 35 detik'); time.sleep(35); continue
+                        detail = _quota_detail(r)
+                        last = f'{m}: 429 {detail}'
+                        if 'tools' in body and not body.get('_nosearch'):
+                            # kuota pencarian Google habis? coba model yang sama tanpa Google Search
+                            log(f'{m}: 429 dengan Google Search ({detail}); coba tanpa pencarian')
+                            b2 = {k: v for k, v in body.items() if k != 'tools'}
+                            r2 = requests.post(f'{API}/models/{m}:generateContent', params={'key': _key()}, json=b2, timeout=600)
+                            if r2.status_code == 200:
+                                r = r2; NOSEARCH.add(m)
+                            else:
+                                log(f'{m}: tanpa pencarian juga {r2.status_code} {_quota_detail(r2)}'); _bad.add(m); break
+                        else:
+                            quota_gone = 'exceeded your current quota' in r.text or 'limit: 0' in r.text or 'PerDay' in r.text
+                            if quota_gone or attempt >= 1: log(f'{m}: kuota habis ({detail}), pindah model'); _bad.add(m); break
+                            log(f'{m}: rate limit, tunggu 35 detik'); time.sleep(35); continue
                     if r.status_code in (500, 502, 503, 504):
                         last = f'{m}: {r.status_code} {r.text[:200]}'; log('retry', last); time.sleep(15 * (attempt + 1)); continue
                     if r.status_code != 200:

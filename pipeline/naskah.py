@@ -73,6 +73,7 @@ for f in ep.get('facts', []):
     md.append(f"- {f.get('claim', '')} — {', '.join(f.get('sources', []))}" if isinstance(f, dict) else f'- {f}')
 md += ['', '## Sengaja tidak dipakai'] + [f'- {x}' for x in ep.get('omitted', [])]
 md += ['', '## Cek fakta otomatis'] + (fc_notes or ['- tidak ada masalah ditemukan'])
+if gemini.NOSEARCH: md += ['', '## PERHATIAN', f'- Kuota Google Search habis, jadi riset/cek fakta dibuat TANPA pencarian web (model: {", ".join(sorted(gemini.NOSEARCH))}). Periksa fakta & angka secara manual sebelum merekam suara.']
 if problems: md += ['', '## Catatan validasi'] + [f'- {p}' for p in problems]
 md += ['', '## Sumber (dari pencarian Google)'] + [f"- [{s['title'] or s['uri']}]({s['uri']})" for s in {x['uri']: x for x in gsrc}.values()][:25]
 open(os.path.join(d, 'script.md'), 'w').write('\n'.join(md) + '\n')
