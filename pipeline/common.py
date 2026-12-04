@@ -36,3 +36,17 @@ def gh_output(**kv):
         log(f'output {k}={v}')
         if p:
             with open(p, 'a') as f: f.write(f'{k}={v}\n')
+
+def gh_available():
+    return bool(os.environ.get('GITHUB_ACTIONS') and os.environ.get('GH_TOKEN'))
+def gh(*args, check=False, input=None):
+    """run GitHub CLI; returns stdout ('' on failure unless check)"""
+    if not gh_available(): return ''
+    r = subprocess.run(['gh', *args], capture_output=True, text=True, input=input)
+    if r.returncode != 0:
+        log('gh gagal:', ' '.join(args[:3]), r.stderr[:300])
+        if check: raise SystemExit('gh gagal')
+        return ''
+    return r.stdout.strip()
+def repo_url():
+    return f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{os.environ.get('GITHUB_REPOSITORY', '')}"

@@ -4,64 +4,58 @@ Video 60 detik kisah nyata sejarah & bencana untuk TikTok, Reels, dan Shorts, di
 
 ```
 config/topics.txt ──► [1. Naskah]  Gemini + Google Search: riset → naskah → rencana adegan → cek fakta
-                         │          hasil: folder Drive "Ep005 - Judul" berisi Naskah_ElevenLabs.txt, script.md, captions.md
+                         │          hasil: Issue "Ep.05 naskah siap" + episodes/ep005/ (naskah, fakta, caption)
                          ▼
-        Anda upload MP3 ElevenLabs ke folder itu   (atau mode TTS: tidak perlu apa-apa)
+        Anda upload MP3 ElevenLabs ke episodes/ep005/   (atau mode TTS: tidak perlu apa-apa)
                          ▼
                       [2. Video]  timing suara → musik & efek suara → render 3D paralel (8 runner)
-                                  → gabung → thumbnail → upload ke folder Drive yang sama
+                                  → gabung → thumbnail → GitHub Release (dan Drive bila diaktifkan)
 ```
 
-Isi folder Drive per episode setelah selesai: `Arsip_Bumi_EpNN_Judul.mp4`, `..._thumbnail.png`, `captions.md`, `contact_sheet.jpg`, `script.md` (fakta + sumber), `Naskah_ElevenLabs.txt`.
+Hasil per episode: `Arsip_Bumi_EpNN_Judul.mp4`, `..._thumbnail.png`, `captions.md`, `contact_sheet.jpg` di tab **Releases**, plus `script.md` (fakta + sumber) di folder `episodes/epNNN`. Google Drive opsional.
 
 ## 1. Pasang (sekali saja)
 
-1. **Buat repo GitHub baru** (mis. `arsip-bumi`), lalu masukkan seluruh isi zip ini. Folder `.github` wajib ikut, jadi pakai GitHub Desktop atau `git push`, karena upload lewat web kadang melewatkan folder berawalan titik.
-   - Repo **public**: menit Actions gratis tanpa batas.
-   - Repo **private**: 2.000 menit gratis per bulan. Satu episode memakai sekitar 90–120 menit (8 runner paralel), jadi cukup untuk ±15–20 episode per bulan.
-2. **Settings › Actions › General › Workflow permissions** pilih **Read and write permissions**.
-3. **Settings › Secrets and variables › Actions › Secrets**, tambahkan:
+1. **Settings › Actions › General › Workflow permissions** pilih **Read and write permissions**, lalu Save.
+2. **Settings › Secrets and variables › Actions › New repository secret**:
+   - `GEMINI_API_KEY`: satu-satunya secret yang **wajib**. Ambil di aistudio.google.com › Get API key.
+3. Selesai. Google Drive **tidak wajib**: tanpa Drive, semua lewat GitHub (lihat bagian 3).
 
-| Secret | Isi |
-|---|---|
-| `GEMINI_API_KEY` | API key Gemini (aistudio.google.com), boleh sama dengan Dimas Narik |
-| `GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN` | Akses Google Drive milik Anda (lihat bagian 2) |
-| `GDRIVE_FOLDER_ID` | ID folder Drive "Arsip Bumi" (bagian akhir URL folder). Kosongkan untuk dibuat otomatis |
-| `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID` | Opsional, hanya jika memakai TTS ElevenLabs |
+**Opsional: Google Drive** (kalau mau naskah & video juga masuk Drive): isi `GDRIVE_CLIENT_ID`, `GDRIVE_CLIENT_SECRET`, `GDRIVE_REFRESH_TOKEN`, dan `GDRIVE_FOLDER_ID` (cara membuatnya di bagian 2). Alternatifnya `GDRIVE_SERVICE_ACCOUNT` dengan folder di Shared Drive.
 
-   Alternatif Drive: `GDRIVE_SERVICE_ACCOUNT` (isi JSON service account). Service account tidak punya kuota sendiri, jadi folder tujuannya harus ada di Shared Drive.
-
-4. **Variables** (opsional, tab sebelah Secrets):
+**Opsional: Variables** (tab sebelah Secrets):
 
 | Variable | Pilihan | Bawaan |
 |---|---|---|
-| `VOICE_MODE` | `drive` (MP3 dari Anda) / `tts` (otomatis penuh) | `drive` |
+| `VOICE_MODE` | `drive` (Anda upload MP3) / `tts` (otomatis penuh) | `drive` |
 | `TTS_PROVIDER` | `edge` (gratis) / `gemini` / `elevenlabs` | `edge` |
 | `TTS_VOICE` | mis. `id-ID-ArdiNeural`, `id-ID-GadisNeural` (edge) atau `Charon`, `Puck` (gemini) | `id-ID-ArdiNeural` |
 | `GEMINI_MODEL` | paksa model tertentu, mis. `gemini-2.5-flash` saat kuota Pro habis | kosong (otomatis) |
 
-## 2. Membuat GDRIVE_REFRESH_TOKEN
+Kalau memakai TTS ElevenLabs, tambahkan secret `ELEVENLABS_API_KEY` dan `ELEVENLABS_VOICE_ID`.
 
-Kalau pipeline Dimas Narik sudah memakai OAuth Drive, Anda bisa memakai client ID, secret, dan refresh token yang sama. Kalau belum:
+## 2. (Opsional) Membuat akses Google Drive
 
-1. Google Cloud Console › APIs & Services › aktifkan **Google Drive API**.
-2. Buat **OAuth client ID** tipe **Desktop app**.
-3. OAuth consent screen: tambahkan email Anda sebagai test user, lalu **Publish app**. Kalau tidak di-publish, token kedaluwarsa setiap 7 hari.
-4. Di komputer: `python3 pipeline/drive_token.py CLIENT_ID CLIENT_SECRET`, lalu ikuti petunjuknya.
+1. console.cloud.google.com › APIs & Services › aktifkan **Google Drive API**.
+2. OAuth consent screen: External, tambahkan email Anda sebagai test user, lalu **Publish app** (kalau tidak, token kedaluwarsa tiap 7 hari).
+3. Credentials › OAuth client ID tipe **Desktop app**: menghasilkan Client ID dan Client Secret.
+4. Di komputer: `python3 pipeline/drive_token.py CLIENT_ID CLIENT_SECRET` untuk mendapatkan refresh token.
 
 ## 3. Pemakaian sehari-hari
 
-- **Otomatis.** Workflow *1. Naskah* jalan setiap hari pukul 03.00 WIB. Naskah baru hanya dibuat kalau stok naskah yang menunggu suara kurang dari 2 (`scripts_ahead` di `config/channel.json`).
-- **Upload suara.** Buka folder Drive episode, tempel `Naskah_ElevenLabs.txt` ke ElevenLabs, lalu upload MP3-nya ke folder yang sama. Tidak perlu diganti nama.
-- **Video.** Workflow *2. Video* mengecek setiap 2 jam. Begitu MP3 ditemukan, video langsung dibuat (±20–30 menit), lalu hasilnya muncul di folder yang sama.
-- **Manual.** Buka tab **Actions**, pilih workflow, lalu **Run workflow**:
-  - *1. Naskah*: isi topik tertentu atau nomor episode.
-  - *2. Video*: pilih episode dan sumber suara (`drive` / `tts`).
-- **Cek fakta sebelum merekam suara.** Baca `script.md` di Drive (fakta, sumber, catatan cek fakta otomatis). Kalau ada yang salah, edit `episodes/epNNN/episode.json` dan `SHOTS.txt` di repo (teks harus sama dengan yang Anda rekam), atau jalankan ulang *1. Naskah* dengan nomor episode yang sama.
-- **Topik.** Atur di `config/topics.txt` (130 ide tersedia). Kalau habis, Gemini memilih topik baru sendiri dan tidak mengulang topik lama.
+1. **Naskah otomatis.** Workflow *1. Naskah* jalan tiap hari pukul 03.00 WIB, dan hanya membuat naskah kalau stok naskah yang menunggu suara < 2. Setiap naskah baru muncul sebagai **Issue** di tab Issues (notifikasi masuk ke email/aplikasi GitHub). Isinya teks siap tempel ke ElevenLabs, plus link fakta, sumber, dan caption.
+2. **Upload suara.** Dari HP atau komputer, buka repo › folder `episodes/epNNN` › **Add file › Upload files** › tarik MP3-nya › **Commit changes**. Link uploadnya juga ada di Issue. (Kalau Drive aktif, upload ke folder Drive episode juga bisa.)
+3. **Video otomatis.** Begitu MP3 masuk, workflow *2. Video* langsung jalan (±20–30 menit). Hasilnya:
+   - tab **Releases** › `Ep.NN: Judul` berisi MP4, thumbnail PNG, `captions.md`, contact sheet;
+   - Issue episode diberi komentar link video lalu ditutup.
+4. **Otomatis penuh tanpa rekam suara:** isi variable `VOICE_MODE` = `tts`.
+5. **Manual.** Tab **Actions** › pilih workflow › **Run workflow**. Di *1. Naskah* bisa mengisi topik atau nomor episode; di *2. Video* bisa memilih episode dan sumber suara.
 
-Status setiap episode tercatat di `episodes/index.json`:
-`menunggu_suara` → `dirender` → `selesai` (mode TTS: `siap_video` → `dirender` → `selesai`).
+**Cek fakta sebelum merekam suara:** baca `script.md` (fakta, sumber, catatan cek fakta otomatis). Kalau ada yang salah, edit `episodes/epNNN/episode.json` dan `SHOTS.txt` di repo (teks harus sama persis dengan yang direkam), atau jalankan ulang *1. Naskah* dengan nomor episode yang sama.
+
+**Topik** diatur di `config/topics.txt` (130 ide). Kalau habis, Gemini memilih topik baru sendiri tanpa mengulang topik lama.
+
+Status setiap episode tercatat di `episodes/index.json`: `menunggu_suara` → `dirender` → `selesai`.
 
 ## 4. Cara kerja visual
 
@@ -101,5 +95,5 @@ python3 pipeline/video.py local --ep 5 --voice tts     # semua tahap di satu mes
 Buka tab **Actions**, klik run yang merah, lalu baca baris terakhir log:
 - `GEMINI_API_KEY belum diisi`, `Drive OAuth gagal`: cek Secrets.
 - `429` / `RESOURCE_EXHAUSTED`: kuota Gemini habis. Tunggu reset harian, atau isi `GEMINI_MODEL=gemini-2.5-flash`.
-- `Tidak ada episode yang siap`: belum ada MP3 di folder Drive episode. Ini normal.
+- `Tidak ada episode yang siap`: belum ada MP3 di folder episode. Ini normal.
 - Pause tidak ditemukan saat timing suara: kalimat yang direkam berbeda dengan `SHOTS.txt`. Samakan teksnya, lalu jalankan ulang *2. Video*.

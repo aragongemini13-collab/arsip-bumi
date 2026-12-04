@@ -6,7 +6,7 @@
   python3 pipeline/video.py local --ep N [--voice tts]               (semua tahap berurutan di satu mesin)"""
 import argparse, glob, json, os, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import ROOT, ENGINE, WORK, cfg, log, run, ep_path, load_index, set_status, epname, safe_name, gh_output
+from common import ROOT, ENGINE, WORK, cfg, log, run, ep_path, load_index, set_status, epname, safe_name, gh_output, gh, gh_available, repo_url
 import drive
 
 AUDIO_EXT = ('.mp3', '.wav', '.m4a', '.ogg', '.aac', '.flac')
@@ -30,9 +30,9 @@ def pick_episode(want, voice):
             if files:
                 files.sort(key=lambda f: f['modifiedTime'], reverse=True); return n, 'drive', files[0]
             log(f'Ep {n}: belum ada MP3 di folder Drive')
-        elif want:
-            local = [p for p in glob.glob(ep_path(n, '*')) if p.lower().endswith(AUDIO_EXT)]
-            if local: return n, 'local', local[0]
+        local = sorted([p for p in glob.glob(ep_path(n, '*')) if p.lower().endswith(AUDIO_EXT)], key=os.path.getmtime, reverse=True)
+        if local and (mode in ('drive', 'local')): return n, 'local', local[0]
+        if not local: log(f'Ep {n}: belum ada file suara (MP3) di episodes/{epname(n)}/' + (' atau folder Drive' if drive.enabled() else ''))
     return None, None, None
 
 def prepare(a):
@@ -113,6 +113,16 @@ def finish(a):
     os.makedirs(os.path.join(ROOT, 'out'), exist_ok=True)
     for f in [out, thumb, os.path.join(W, 'contact_sheet.jpg')]:
         if f and os.path.exists(f): shutil.copy(f, os.path.join(ROOT, 'out'))
+    if gh_available():
+        tag = f'ep{n:03d}'
+        files = [f for f in [out, thumb, os.path.join(W, 'captions.md'), os.path.join(W, 'contact_sheet.jpg')] if f and os.path.exists(f)]
+        cap = open(os.path.join(W, 'captions.md')).read()
+        gh('release', 'delete', tag, '--yes', '--cleanup-tag')
+        rel = gh('release', 'create', tag, *files, '--title', f"Ep.{n:02d}: {ep['title']}", '--notes', f"Video, thumbnail, dan caption Ep.{n:02d}. Unduh di bagian Assets.\n\n{cap}")
+        if rel:
+            info['release'] = rel; log('Release:', rel)
+            iss = e.get('issue')
+            if iss: gh('issue', 'comment', iss, '--body', f"Video selesai: {rel}"); gh('issue', 'close', iss)
     set_status(n, **info); log('SELESAI:', out)
 
 if __name__ == '__main__':

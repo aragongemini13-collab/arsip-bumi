@@ -3,7 +3,7 @@
 usage: python3 pipeline/naskah.py [--ep N] [--topic "..."] [--force]"""
 import argparse, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import ROOT, EPDIR, cfg, log, ep_path, load_index, save_index, set_status, safe_name, gh_output
+from common import ROOT, EPDIR, cfg, log, ep_path, load_index, save_index, set_status, safe_name, gh_output, gh, gh_available, repo_url
 import gemini, drive
 from prompts import research_prompt, compose_prompt, factcheck_prompt
 from validate import clean_episode, words
@@ -85,6 +85,26 @@ if drive.enabled():
     fid = drive.folder(f"Ep{n:03d} - {safe_name(ep['title'])}", drive.root())
     for f in ('Naskah_ElevenLabs.txt', 'script.md', 'captions.md'): drive.upload(os.path.join(d, f), fid)
     info['drive_folder'] = fid; log('Folder Drive:', drive.link(fid))
+# GitHub Issue = notifikasi naskah siap (email / aplikasi GitHub)
+if gh_available():
+    folder = f"episodes/ep{n:03d}"
+    how = ('Upload MP3 ElevenLabs ke folder Google Drive episode ini.' if info.get('drive_folder') else
+           f"Upload MP3 ke repo: buka {repo_url()}/upload/main/{folder} lalu tarik file MP3-nya, klik Commit changes. Video dibuat otomatis.")
+    if mode == 'tts': how = 'Mode TTS aktif: video dibuat otomatis tanpa perlu upload suara.'
+    body = f"""## Naskah Ep.{n:02d} siap: {ep['title']}
+
+**Langkah berikutnya:** {how}
+
+### Teks untuk ElevenLabs (salin semua)
+```
+{chr(10).join(s['text'] for s in ep['shots'])}
+```
+
+{total} kata, {len(ep['shots'])} shot. Fakta, sumber, dan hasil cek fakta: [{folder}/script.md]({repo_url()}/blob/main/{folder}/script.md)
+Caption: [{folder}/captions.md]({repo_url()}/blob/main/{folder}/captions.md)
+"""
+    url = gh('issue', 'create', '--title', f"Ep.{n:02d}: {ep['title']} (naskah siap)", '--body', body)
+    if url: info['issue'] = url; log('Issue:', url)
 set_status(n, **info)
 log(f'SELESAI tahap naskah Ep.{n}: {ep["title"]} ({total} kata, {len(ep["shots"])} shot) → status {st}')
 gh_output(made='true', ep=str(n), status=st)
