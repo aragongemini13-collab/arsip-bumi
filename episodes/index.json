@@ -21,13 +21,14 @@
    "topic": "British Airways 9 Galunggung 1982"
   },
   "9": {
-   "status": "menunggu_suara",
+   "status": "dirender",
    "title": "Tsunami Air Mendidih dari Puncak Gunung",
    "topic": "Letusan Gunung Kelud 1919 dan terowongan pembuang air danau kawah",
    "words": 163,
    "voice_mode": "drive",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/1",
-   "updated": "2026-12-04 04:15:10"
+   "updated": "2026-12-04 04:22:23",
+   "voice_used": "tts"
   }
  }
 }
