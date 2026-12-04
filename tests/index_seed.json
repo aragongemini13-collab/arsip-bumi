@@ -1,0 +1,24 @@
+{
+ "episodes": {
+  "1": {
+   "status": "selesai",
+   "title": "Krakatau 1883",
+   "topic": "Krakatau 1883"
+  },
+  "2": {
+   "status": "selesai",
+   "title": "Tambora 1815",
+   "topic": "Tambora 1815 tahun tanpa musim panas"
+  },
+  "3": {
+   "status": "selesai",
+   "title": "Smong",
+   "topic": "Smong Simeulue 1907 2004"
+  },
+  "4": {
+   "status": "selesai",
+   "title": "Malam Empat Mesin Mati di Atas Jawa",
+   "topic": "British Airways 9 Galunggung 1982"
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "times": ["pagi", "siang", "sore", "malam"],
+  "weathers": ["cerah", "mendung", "hujan", "badai", "salju"],
+  "motions": ["push", "pull", "orbit", "pan", "rise", "drop", "static", "travel"],
+  "moods": ["tenang", "misteri", "tegang", "bencana", "sedih", "harapan", "kagum", "hangat"],
+  "sfx": ["laut", "angin", "hujan", "petir", "gemuruh", "ledakan", "api", "keramaian", "jangkrik", "burung", "mesin", "alarm", "lonceng", "langkah", "air_deras", "salju", "kapal", "kereta_kuda", "mesin_ketik", "sirene", "pesawat"],
+  "people_types": {
+    "warga": "warga Nusantara masa kini/sederhana (peci, hijab, kaos)",
+    "warga_lama": "warga Nusantara abad 18-20 (peci, kain, kebaya)",
+    "eropa_lama": "orang Eropa/Amerika abad 18-19 (topi tinggi, jas)",
+    "modern": "orang kota modern",
+    "turis": "turis di pantai",
+    "pelajar": "anak sekolah",
+    "ilmuwan": "ilmuwan/peneliti berkacamata",
+    "kru": "pilot/awak kapal berseragam",
+    "nelayan": "nelayan",
+    "pekerja": "pekerja/buruh dengan helm",
+    "pejabat": "pejabat/bangsawan berjas"
+  },
+  "people_actions": ["diam", "bicara", "menunjuk", "panik", "lari", "sorak", "bernyanyi", "menatap"],
+  "global_events": {
+    "guncang": "kamera berguncang (gempa/ledakan)",
+    "kilat": "layar berkilat putih",
+    "redup": "layar meredup (duka/korban)"
+  },
+  "regions": {
+    "dunia": [-170, 190, -58, 78],
+    "indonesia": [94, 142, -12, 7],
+    "sumatra": [94, 109, -7, 6.5],
+    "jawa_bali": [104, 117, -9.5, -5],
+    "sulawesi_maluku": [118, 132, -9, 3],
+    "papua_nusa": [114, 142, -11, 1],
+    "asia_tenggara": [92, 128, -12, 22],
+    "samudra_hindia": [40, 125, -38, 25],
+    "asia_timur": [100, 150, 18, 50],
+    "asia_selatan": [60, 98, 5, 36],
+    "timur_tengah": [25, 65, 10, 42],
+    "eropa": [-12, 40, 34, 66],
+    "afrika": [-20, 55, -36, 38],
+    "amerika_utara": [-130, -60, 15, 60],
+    "amerika_selatan": [-85, -32, -56, 14],
+    "australia": [110, 158, -45, -8],
+    "pasifik": [120, 290, -45, 45],
+    "atlantik": [-85, 20, -10, 62],
+    "kutub_utara": [-180, 180, 55, 85]
+  },
+  "scenes": {
+    "peta": {
+      "desc": "Peta meja bergaya kertas. Untuk lokasi, rute, sebaran gelombang/abu, angka geografis. Isi shot.map dengan pins/routes/rings/plumes/areas (lon/lat).",
+      "params": {"region": ["indonesia", "dunia", "sumatra", "jawa_bali", "sulawesi_maluku", "papua_nusa", "asia_tenggara", "samudra_hindia", "asia_timur", "asia_selatan", "timur_tengah", "eropa", "afrika", "amerika_utara", "amerika_selatan", "australia", "pasifik", "atlantik", "kutub_utara"]},
+      "focus": ["luas", "pin1", "pin2", "pin3", "kalender"],
+      "events": ["pin", "rute", "gelombang", "asap", "sorot"],
+      "people": false
+    },
+    "gunung": {
+      "desc": "Gunung api dengan desa di kaki dan laut. Tahap letusan bisa berubah lewat event.",
+      "params": {"stage": ["tenang", "berasap", "meletus", "awan_panas"], "time": ["siang", "pagi", "sore", "malam"], "setting": ["pulau_laut", "daratan"]},
+      "focus": ["luas", "kawah", "desa", "laut", "langit"],
+      "events": ["meletus", "awan_panas", "abu_turun", "gempa"],
+      "people": true
+    },
+    "desa_pesisir": {
+      "desc": "Kampung pesisir tropis: rumah panggung, perahu, pantai, bukit di belakang.",
+      "params": {"time": ["siang", "pagi", "sore", "malam"], "weather": ["cerah", "mendung", "hujan", "badai"], "state": ["normal", "surut", "gelombang_jauh", "banjir", "kumpul_api"], "era": ["modern", "lama"]},
+      "focus": ["luas", "rumah", "pantai", "bukit", "laut", "api"],
+      "events": ["surut", "gelombang", "gempa", "lari"],
+      "people": true
+    },
+    "laut": {
+      "desc": "Laut lepas dengan kapal. Bisa badai, gelombang tsunami, atau gunung meletus di kejauhan.",
+      "params": {"vessel": ["kapal_layar", "kapal_uap", "perahu", "kapal_modern", "armada"], "time": ["siang", "pagi", "sore", "malam"], "weather": ["cerah", "mendung", "hujan", "badai"], "hazard": ["none", "tsunami", "gunung_jauh", "es"]},
+      "focus": ["luas", "kapal", "dek", "cakrawala"],
+      "events": ["gelombang", "petir", "meletus_jauh", "tenggelam"],
+      "people": true
+    },
+    "kota_lama": {
+      "desc": "Kota tua abad 17-20: gaya kolonial (Batavia), Eropa, atau Asia. Kereta kuda, lampu gas.",
+      "params": {"style": ["kolonial", "eropa", "asia"], "time": ["siang", "pagi", "sore", "malam"], "weather": ["cerah", "mendung", "hujan", "salju"], "state": ["normal", "gempa", "banjir", "kebakaran", "asap"]},
+      "focus": ["luas", "jalan", "gedung", "alun"],
+      "events": ["gempa", "api", "banjir", "lampu_mati"],
+      "people": true
+    },
+    "kota_modern": {
+      "desc": "Kota modern: gedung tinggi, jalan, mobil.",
+      "params": {"time": ["siang", "pagi", "sore", "malam"], "weather": ["cerah", "mendung", "hujan", "badai", "salju"], "state": ["normal", "gempa", "banjir", "asap", "padam"]},
+      "focus": ["luas", "jalan", "gedung", "atap"],
+      "events": ["gempa", "banjir", "lampu_mati", "sirene"],
+      "people": true
+    },
+    "ruang": {
+      "desc": "Ruangan dalam. Tulisan papan/poster dari params.board.",
+      "params": {"variant": ["kelas", "kantor", "lab", "rumah", "ruang_kontrol", "museum", "perpustakaan", "ruang_sidang"], "time": ["siang", "malam"], "board": "teks pendek <= 24 huruf"},
+      "focus": ["luas", "meja", "papan", "orang"],
+      "events": ["gempa", "lampu_mati", "alarm"],
+      "people": true
+    },
+    "langit": {
+      "desc": "Langit dengan objek: pesawat, meteor, komet, gerhana, aurora, satelit, balon udara.",
+      "params": {"object": ["pesawat", "meteor", "komet", "gerhana", "aurora", "satelit", "balon"], "time": ["malam", "siang", "sore", "pagi"]},
+      "focus": ["luas", "objek", "bawah"],
+      "events": ["mesin_mati", "jatuh", "ledakan", "nyala"],
+      "people": false
+    },
+    "pesawat_dalam": {
+      "desc": "Interior pesawat: kokpit (panel 4 mesin) atau kabin penumpang.",
+      "params": {"variant": ["kokpit", "kabin"]},
+      "focus": ["luas", "panel", "kaca", "penumpang"],
+      "events": ["mesin_mati", "alarm", "asap", "cahaya_aneh"],
+      "people": true
+    },
+    "bandara": {
+      "desc": "Bandara dengan landasan, terminal, menara.",
+      "params": {"time": ["malam", "siang", "sore", "pagi"], "action": ["mendarat", "lepas_landas", "parkir"]},
+      "focus": ["luas", "landasan", "terminal"],
+      "events": ["mendarat", "sorak"],
+      "people": true
+    },
+    "hutan": {
+      "desc": "Hutan tropis dengan sungai.",
+      "params": {"time": ["siang", "pagi", "sore", "malam"], "state": ["normal", "kebakaran", "asap", "longsor", "banjir"]},
+      "focus": ["luas", "pohon", "sungai"],
+      "events": ["api", "longsor", "banjir"],
+      "people": true
+    },
+    "gurun": {
+      "desc": "Gurun pasir dengan bukit pasir, piramida, oasis, atau reruntuhan kuno.",
+      "params": {"feature": ["bukit_pasir", "piramida", "oasis", "reruntuhan"], "time": ["siang", "sore", "pagi", "malam"]},
+      "focus": ["luas", "objek"],
+      "events": ["badai_pasir"],
+      "people": true
+    },
+    "salju": {
+      "desc": "Daerah bersalju: desa, pegunungan, atau kutub. Cocok untuk musim dingin ekstrem.",
+      "params": {"setting": ["desa", "gunung", "kutub"], "time": ["siang", "pagi", "sore", "malam"]},
+      "focus": ["luas", "rumah", "ladang"],
+      "events": ["badai_salju"],
+      "people": true
+    },
+    "sawah": {
+      "desc": "Sawah/ladang dan desa petani. Bisa subur, kering, gagal panen, atau banjir.",
+      "params": {"state": ["subur", "kering", "gagal_panen", "banjir"], "time": ["siang", "pagi", "sore", "malam"], "weather": ["cerah", "mendung", "hujan"]},
+      "focus": ["luas", "petani", "desa"],
+      "events": ["hujan", "kering", "banjir"],
+      "people": true
+    },
+    "pelabuhan": {
+      "desc": "Pelabuhan dengan dermaga, gudang, kapal.",
+      "params": {"era": ["lama", "modern"], "time": ["siang", "pagi", "sore", "malam"], "weather": ["cerah", "mendung", "hujan"], "state": ["normal", "tsunami", "api"]},
+      "focus": ["luas", "dermaga", "kapal", "gudang"],
+      "events": ["gelombang", "api"],
+      "people": true
+    },
+    "papan": {
+      "desc": "Papan bergambar 1-3 panel untuk menjelaskan sebab-akibat/pesan. Isi params.panels [{title, icon}].",
+      "params": {"panels": "list 1-3 {title <= 16 huruf, icon}", "time": ["siang", "malam"]},
+      "icons": ["gempa", "laut_surut", "bukit", "rumah", "api", "air", "angin", "pesawat", "kapal", "orang", "uang", "kalender", "termometer", "salju", "matahari", "gunung", "buku", "radio", "obat", "panah"],
+      "focus": ["luas", "panel1", "panel2", "panel3"],
+      "events": ["panel"],
+      "people": true
+    },
+    "garis_waktu": {
+      "desc": "Garis waktu di tepi pantai/jalan dengan tiang tahun. params.years: 2-5 tahun/teks pendek.",
+      "params": {"years": "list 2-5 teks pendek (mis. 1907, 2004)", "time": ["sore", "siang", "pagi", "malam"]},
+      "focus": ["awal", "tengah", "akhir"],
+      "events": ["tahun"],
+      "people": true
+    },
+    "angka": {
+      "desc": "Panggung infografis: angka besar yang menghitung naik. params.items: 1-3 {value angka, sub teks}.",
+      "params": {"items": "list 1-3 {value, sub}", "theme": ["gelap", "terang"]},
+      "focus": ["luas", "angka1", "angka2", "angka3"],
+      "events": ["hitung"],
+      "people": false
+    }
+  }
+}

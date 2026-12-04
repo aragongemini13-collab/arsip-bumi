@@ -1,0 +1,39 @@
+name: "1. Naskah (riset, naskah, rencana adegan)"
+on:
+  schedule:
+    - cron: '0 20 * * *'        # setiap hari 03:00 WIB (hanya membuat naskah jika stok naskah < scripts_ahead)
+  workflow_dispatch:
+    inputs:
+      topic: {description: 'Topik (kosongkan = ambil dari config/topics.txt)', required: false, default: ''}
+      ep: {description: 'Nomor episode (kosongkan = otomatis)', required: false, default: ''}
+      force: {description: 'Buat walau stok naskah sudah cukup', type: boolean, default: true}
+permissions:
+  contents: write
+concurrency: {group: naskah, cancel-in-progress: false}
+jobs:
+  naskah:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      VOICE_MODE: ${{ vars.VOICE_MODE }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+      GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+      GDRIVE_SERVICE_ACCOUNT: ${{ secrets.GDRIVE_SERVICE_ACCOUNT }}
+      GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - run: pip install -q -r requirements.txt
+      - name: Buat naskah
+        env:
+          IN_TOPIC: ${{ inputs.topic }}
+          IN_EP: ${{ inputs.ep }}
+          IN_FORCE: ${{ inputs.force }}
+        run: python3 pipeline/naskah.py
+      - name: Simpan ke repo
+        run: |
+          bash pipeline/commit.sh "naskah: episode baru"

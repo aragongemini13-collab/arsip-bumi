@@ -1,0 +1,27 @@
+name: setup-arsip-bumi
+description: Node, Python, ffmpeg, fonts, npm + pip dependencies (pinned for long-term stability)
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+        cache: npm
+        cache-dependency-path: engine/package-lock.json
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+    - name: System packages + fonts
+      shell: bash
+      run: |
+        sudo apt-get update -qq
+        echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
+        sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-noto-color-emoji > /dev/null
+        sudo apt-get install -y -qq ttf-mscorefonts-installer > /dev/null || echo "mscorefonts gagal, pakai fallback"
+        mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
+    - name: npm + pip
+      shell: bash
+      run: |
+        (cd engine && npm ci --no-audit --no-fund)
+        pip install -q -r requirements.txt

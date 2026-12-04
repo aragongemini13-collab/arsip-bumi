@@ -1,0 +1,21 @@
+{
+  "channel": "Arsip Bumi",
+  "handle": "@arsipbumi",
+  "language": "id",
+  "voice_mode": "drive",
+  "tts_provider": "edge",
+  "edge_voice": "id-ID-ArdiNeural",
+  "edge_rate": "+0%",
+  "gemini_tts_voice": "Charon",
+  "elevenlabs_voice_id": "",
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "scripts_ahead": 2,
+  "words_min": 130,
+  "words_max": 165,
+  "shots_min": 9,
+  "shots_max": 12,
+  "wpm": 150,
+  "render_chunks": 8,
+  "drive_root_name": "Arsip Bumi",
+  "gemini_models": ["gemini-2.5-pro", "gemini-pro-latest", "gemini-2.5-flash", "gemini-flash-latest"]
+}

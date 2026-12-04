@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""TAHAP 1: riset + naskah + rencana adegan (Gemini), simpan ke episodes/epNNN dan Drive.
+usage: python3 pipeline/naskah.py [--ep N] [--topic "..."] [--force]"""
+import argparse, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import ROOT, EPDIR, cfg, log, ep_path, load_index, save_index, set_status, safe_name, gh_output
+import gemini, drive
+from prompts import research_prompt, compose_prompt, factcheck_prompt
+from validate import clean_episode, words
+
+ap = argparse.ArgumentParser(); ap.add_argument('--ep', type=int); ap.add_argument('--topic', default=''); ap.add_argument('--force', action='store_true')
+a = ap.parse_args()
+if not a.topic: a.topic = os.environ.get('IN_TOPIC', '') or ''
+if not a.ep and (os.environ.get('IN_EP') or '').strip().isdigit(): a.ep = int(os.environ['IN_EP'])
+if not a.force and os.environ.get('IN_FORCE') == 'true': a.force = True
+ix = load_index(); eps = ix['episodes']
+waiting = [k for k, v in eps.items() if v.get('status') in ('menunggu_suara', 'siap_video')]
+if not a.force and not a.ep and len(waiting) >= int(cfg('scripts_ahead', 2)):
+    log(f'Sudah ada {len(waiting)} naskah menunggu ({", ".join(waiting)}); tidak membuat baru.'); gh_output(made='false'); sys.exit(0)
+n = a.ep or max([int(k) for k in eps] + [int(cfg('first_episode', 5)) - 1]) + 1
+used = [v.get('topic', '') for v in eps.values() if v.get('topic')] + [v.get('title', '') for v in eps.values() if v.get('title')]
+topic = a.topic.strip()
+if not topic:
+    norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())[:30]
+    usedn = {norm(u) for u in used}
+    for line in open(os.path.join(ROOT, 'config', 'topics.txt'), encoding='utf-8'):
+        line = line.strip()
+        if line and not line.startswith('#') and norm(line) not in usedn: topic = line; break
+log(f'Episode {n}: topik = {topic or "(Gemini memilih)"}')
+
+# 1) research with Google Search grounding
+research, gsrc = gemini.generate(research_prompt(topic, used), search=True, temperature=0.4)
+if not topic:
+    m = re.search(r'TOPIK:\s*(.+)', research); topic = (m.group(1).strip() if m else 'Kisah nyata Arsip Bumi')[:150]
+# 2) compose episode json (retry with feedback)
+ep, problems, fb = None, [], ''
+for attempt in range(3):
+    txt, _ = gemini.generate(compose_prompt(n, topic, research, fb), json_mode=True, temperature=0.8)
+    try: raw = gemini.parse_json(txt)
+    except Exception as e: fb = f'JSON tidak valid: {e}'; log(fb); continue
+    try: ep, problems = clean_episode(raw, n)
+    except Exception as e: fb = f'struktur salah: {e}'; log(fb); continue
+    if not problems: break
+    fb = '\n'.join(problems); log('masalah naskah:', fb)
+if ep is None: raise SystemExit('Gagal membuat naskah valid')
+ep['topic'] = topic
+# 3) fact check with search; apply corrected sentences
+fc_notes = []
+try:
+    fc_txt, fc_src = gemini.generate(factcheck_prompt(ep), search=True, temperature=0.1)
+    fc = gemini.parse_json(fc_txt)
+    for it in (fc.get('issues') or [])[:6]:
+        s = next((x for x in ep['shots'] if x['key'] == it.get('key')), None)
+        fx = str(it.get('fixed_text') or '').strip()
+        fc_notes.append(f"- [{it.get('key')}] {it.get('problem')}" + (f" → diganti: {fx}" if fx else ''))
+        if s and fx and not re.search(r'\d', fx):
+            nw = len(words(fx)); s['text'] = fx
+            for e in s['events'] + s['signs']: e['at'] = min(e['at'], nw)
+    gsrc += fc_src
+except Exception as e: fc_notes.append(f'- cek fakta otomatis gagal: {e}')
+ep, problems = clean_episode(ep, n)
+
+# ---------------------------------------------------------------- write files
+d = ep_path(n); os.makedirs(d, exist_ok=True)
+json.dump(ep, open(os.path.join(d, 'episode.json'), 'w'), indent=1, ensure_ascii=False)
+open(os.path.join(d, 'SHOTS.txt'), 'w').write('\n'.join(f"{s['key']} | {s['text']}" for s in ep['shots']) + '\n')
+open(os.path.join(d, 'Naskah_ElevenLabs.txt'), 'w').write('\n\n'.join(s['text'] for s in ep['shots']) + '\n')
+total = sum(len(words(s['text'])) for s in ep['shots'])
+md = [f"# Ep.{n:02d}: {ep['title']}", '', f"Topik: {topic}  ", f"Jumlah kata: {total} (±{round(total / cfg('wpm', 150) * 60)} detik)", '', '| # | Narasi | Adegan |', '|---|---|---|']
+for i, s in enumerate(ep['shots'], 1): md.append(f"| {i} | {s['text']} | {s['scene']} ({', '.join(str(v) for v in s['params'].values() if isinstance(v, str))}) |")
+md += ['', '## Fakta & sumber']
+for f in ep.get('facts', []):
+    md.append(f"- {f.get('claim', '')} — {', '.join(f.get('sources', []))}" if isinstance(f, dict) else f'- {f}')
+md += ['', '## Sengaja tidak dipakai'] + [f'- {x}' for x in ep.get('omitted', [])]
+md += ['', '## Cek fakta otomatis'] + (fc_notes or ['- tidak ada masalah ditemukan'])
+if problems: md += ['', '## Catatan validasi'] + [f'- {p}' for p in problems]
+md += ['', '## Sumber (dari pencarian Google)'] + [f"- [{s['title'] or s['uri']}]({s['uri']})" for s in {x['uri']: x for x in gsrc}.values()][:25]
+open(os.path.join(d, 'script.md'), 'w').write('\n'.join(md) + '\n')
+c = ep['captions']
+open(os.path.join(d, 'captions.md'), 'w').write(f"# Caption Ep.{n:02d}: {ep['title']}\n\n## TikTok\n{c['tiktok']}\n\n## Instagram Reels\n{c['instagram']}\n\n## YouTube Shorts\nJudul: {c['youtube_title']}\n\n{c['youtube_description']}\n")
+mode = os.environ.get('VOICE_MODE') or cfg('voice_mode', 'drive')
+st = 'siap_video' if mode == 'tts' else 'menunggu_suara'
+info = {'status': st, 'title': ep['title'], 'topic': topic, 'words': total, 'voice_mode': mode}
+if drive.enabled():
+    fid = drive.folder(f"Ep{n:03d} - {safe_name(ep['title'])}", drive.root())
+    for f in ('Naskah_ElevenLabs.txt', 'script.md', 'captions.md'): drive.upload(os.path.join(d, f), fid)
+    info['drive_folder'] = fid; log('Folder Drive:', drive.link(fid))
+set_status(n, **info)
+log(f'SELESAI tahap naskah Ep.{n}: {ep["title"]} ({total} kata, {len(ep["shots"])} shot) → status {st}')
+gh_output(made='true', ep=str(n), status=st)
