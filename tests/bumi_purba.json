@@ -1,0 +1,154 @@
+{
+ "ep": 0,
+ "title": "Uji bumi purba",
+ "shots": [
+  {
+   "key": "b1",
+   "text": "Empat koma enam miliar tahun lalu, Matahari muda dikelilingi piringan debu dan gas.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "events": [
+    {
+     "type": "nyala",
+     "at": 3
+    }
+   ],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b2",
+   "text": "Butiran debu saling menempel, menjadi batu, lalu bongkahan sebesar gunung.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula"
+   },
+   "focus": "dekat",
+   "motion": "push",
+   "events": [],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b3",
+   "text": "Bongkahan itu terus bertabrakan dan menyatu membentuk Bumi yang membara.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "akresi"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "events": [],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b4",
+   "text": "Lalu sebuah planet seukuran Mars bernama Theia menghantam Bumi muda.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "theia"
+   },
+   "focus": "objek",
+   "motion": "push",
+   "events": [
+    {
+     "type": "tabrakan",
+     "at": 7
+    }
+   ],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b5",
+   "text": "Serpihannya mengorbit dan menyatu menjadi Bulan.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "theia"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "events": [],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b6",
+   "text": "Permukaan Bumi masih berupa lautan magma yang dihujani meteor.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "hadean"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "events": [
+    {
+     "type": "meteor",
+     "at": 2
+    }
+   ],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b7",
+   "text": "Hujan turun selama ribuan tahun, mendinginkan kerak dan mengisi samudra pertama.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "hadean"
+   },
+   "focus": "dekat",
+   "motion": "pan",
+   "events": [
+    {
+     "type": "hujan",
+     "at": 1
+    }
+   ],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b8",
+   "text": "Di perairan dangkal, kehidupan pertama mulai membentuk stromatolit.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "samudra"
+   },
+   "focus": "dekat",
+   "motion": "push",
+   "events": [
+    {
+     "type": "kehidupan",
+     "at": 2
+    }
+   ],
+   "mood": "kagum",
+   "sfx": []
+  },
+  {
+   "key": "b9",
+   "text": "Dua ratus juta tahun lalu, semua daratan menyatu dalam superbenua Pangaea.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "pangea",
+    "state": "pangea"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "events": [
+    {
+     "type": "pecah",
+     "at": 3
+    }
+   ],
+   "mood": "kagum",
+   "sfx": []
+  }
+ ]
+}

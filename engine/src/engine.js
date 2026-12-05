@@ -149,7 +149,7 @@ function buildAll() {
 
   // global events
   const SHAKE = [], FLASH = [], DIM = [];
-  const SHAKERS = {dampak: [0.16, 2.6], runtuh: [0.07, 1.6], meriam: [0.04, 0.6], raungan: [0.03, 1.0], tornado: [0.03, 2.0], guncang: [0.08, 1.4], gempa: [0.1, 2.0], meletus: [0.08, 1.6], ledakan: [0.1, 1.2], mendarat: [0.1, 0.7], awan_panas: [0.05, 1.5], longsor: [0.06, 1.4], meletus_jauh: [0.03, 1.2], mesin_mati: [0.04, 1.0], jatuh: [0.06, 1.0]};
+  const SHAKERS = {tabrakan: [0.05, 2.0], meteor: [0.06, 1.2], dampak: [0.16, 2.6], runtuh: [0.07, 1.6], meriam: [0.04, 0.6], raungan: [0.03, 1.0], tornado: [0.03, 2.0], guncang: [0.08, 1.4], gempa: [0.1, 2.0], meletus: [0.08, 1.6], ledakan: [0.1, 1.2], mendarat: [0.1, 0.7], awan_panas: [0.05, 1.5], longsor: [0.06, 1.4], meletus_jauh: [0.03, 1.2], mesin_mati: [0.04, 1.0], jatuh: [0.06, 1.0]};
   for (const k of KEYS) for (const e of SHOTCFG[k].events) {
     const et = wordT(k, e.at ?? 0);
     if (SHAKERS[e.type]) SHAKE.push({t: et, amp: SHAKERS[e.type][0], dur: SHAKERS[e.type][1]});

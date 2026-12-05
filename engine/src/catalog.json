@@ -1021,6 +1021,39 @@
     "petir"
    ],
    "people": true
+  },
+  "bumi_purba": {
+   "desc": "Pembentukan Bumi per tahap. tahap: nebula (piringan debu & gas di sekitar Matahari muda), akresi (batuan bertabrakan membentuk planet), theia (tumbukan raksasa Theia yang melahirkan Bulan), hadean (permukaan lautan magma, hujan meteor), samudra (hujan berabad-abad, samudra pertama, pulau gunung api, stromatolit), pangea (bola Bumi; state pangea = superbenua, sekarang = benua masa kini; event pecah = benua bergeser).",
+   "params": {
+    "tahap": [
+     "nebula",
+     "akresi",
+     "theia",
+     "hadean",
+     "samudra",
+     "pangea"
+    ],
+    "state": [
+     "pangea",
+     "sekarang"
+    ]
+   },
+   "focus": [
+    "luas",
+    "dekat",
+    "objek",
+    "langit"
+   ],
+   "events": [
+    "nyala",
+    "tabrakan",
+    "meteor",
+    "letusan",
+    "hujan",
+    "kehidupan",
+    "pecah"
+   ],
+   "people": false
   }
  }
 }

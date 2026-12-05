@@ -21,6 +21,7 @@ export const LIGHTS = {
   kiamat: {...base, sun: '#ff9a5a', si: 1.3, sky: '#c9704a', gnd: '#3a2a22', hi: 1.1, fog: '#7a3a2a', near: 40, far: 260, top: '#3a1a1a', hor: '#d9643a', sunOn: 0, far: 520},
   gua: {sun: '#ffd0a0', si: 1.1, sky: '#c9a080', gnd: '#4a3020', hi: 1.35, fog: '#1a120e', near: 30, far: 120, sunOff: [3, 8, 4], shadow: 12, top: '#1a120e', hor: '#2a1c14', sunOn: 0},
   debu: {...base, sun: '#e0b080', si: 1.2, sky: '#c9a070', gnd: '#7a5a3a', hi: 1.2, fog: '#b08a5a', near: 20, far: 160, top: '#8a6a4a', hor: '#c9a070', sunOn: 0},
+  angkasa: {sun: '#fff4e0', si: 2.2, sky: '#3a4060', gnd: '#05060a', hi: 0.35, fog: '#000000', near: 2000, far: 6000, sunOff: [-60, 20, 40], shadow: 20, top: '#020308', hor: '#070a16', sunOn: 0},
   sepia: {...base, sun: '#ffd9a0', si: 2.0, sky: '#e8cfa0', gnd: '#8a6a46', hi: 1.1, fog: '#d9c39a', near: 50, far: 300, top: '#b08a5a', hor: '#efd9b0', sunOn: 0},
 };
 // pick an outdoor preset from time + weather

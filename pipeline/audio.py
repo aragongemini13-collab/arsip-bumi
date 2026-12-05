@@ -195,6 +195,12 @@ for k in KEYS:
         elif ty == 'berburu': cheer(et, 0.04)
         elif ty == 'tornado': amb('angin', et, b, 0.08); amb('gemuruh', et, b, 0.04)
         elif ty == 'lukisan': pass
+        elif ty == 'tabrakan': boom(et, 0.2, 4.5, 25); amb('gemuruh', et + 0.4, min(b + 2, et + 6), 0.07)
+        elif ty == 'meteor': [whoosh(et + d - 0.7, 0.05, 0.8, 300, 4000) or boom(et + d, 0.09, 1.6, 50) for d in (0, 0.6, 1.2, 1.8, 2.4)]
+        elif ty == 'hujan': amb('hujan', et, b, 0.07)
+        elif ty == 'nyala': whoosh(et, 0.06, 3.0, 100, 1200)
+        elif ty == 'pecah': amb('gemuruh', et, min(b, et + 6), 0.05)
+        elif ty == 'kehidupan': pass
         elif ty == 'cahaya_aneh': [place(sfx, hp(bp(noise(0.03), 3000, 6000), 3000) * np.exp(-np.arange(int(0.03 * SR)) / SR * 120), et + rng.random() * (b - et), 0.05 * rng.random()) for _ in range(60)]
 # ---------------------------------------------------------------- mix with automatic balance
 def norm_rms(x, db): m = np.sqrt(np.mean(x[np.abs(x) > 1e-4] ** 2)) + 1e-9; return x * (10 ** (db / 20) / m)

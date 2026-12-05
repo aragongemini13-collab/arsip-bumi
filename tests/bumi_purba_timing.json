@@ -1,0 +1,68 @@
+{
+ "shots": [
+  {
+   "key": "b1",
+   "text": "Empat koma enam miliar tahun lalu, Matahari muda dikelilingi piringan debu dan gas.",
+   "start": 0.3,
+   "end": 3.9,
+   "words": 13
+  },
+  {
+   "key": "b2",
+   "text": "Butiran debu saling menempel, menjadi batu, lalu bongkahan sebesar gunung.",
+   "start": 4.3,
+   "end": 7.9,
+   "words": 10
+  },
+  {
+   "key": "b3",
+   "text": "Bongkahan itu terus bertabrakan dan menyatu membentuk Bumi yang membara.",
+   "start": 8.3,
+   "end": 11.9,
+   "words": 10
+  },
+  {
+   "key": "b4",
+   "text": "Lalu sebuah planet seukuran Mars bernama Theia menghantam Bumi muda.",
+   "start": 12.3,
+   "end": 15.9,
+   "words": 10
+  },
+  {
+   "key": "b5",
+   "text": "Serpihannya mengorbit dan menyatu menjadi Bulan.",
+   "start": 16.3,
+   "end": 19.9,
+   "words": 6
+  },
+  {
+   "key": "b6",
+   "text": "Permukaan Bumi masih berupa lautan magma yang dihujani meteor.",
+   "start": 20.3,
+   "end": 23.9,
+   "words": 9
+  },
+  {
+   "key": "b7",
+   "text": "Hujan turun selama ribuan tahun, mendinginkan kerak dan mengisi samudra pertama.",
+   "start": 24.3,
+   "end": 27.9,
+   "words": 11
+  },
+  {
+   "key": "b8",
+   "text": "Di perairan dangkal, kehidupan pertama mulai membentuk stromatolit.",
+   "start": 28.3,
+   "end": 31.9,
+   "words": 8
+  },
+  {
+   "key": "b9",
+   "text": "Dua ratus juta tahun lalu, semua daratan menyatu dalam superbenua Pangaea.",
+   "start": 32.3,
+   "end": 35.9,
+   "words": 11
+  }
+ ],
+ "duration": 36.8
+}

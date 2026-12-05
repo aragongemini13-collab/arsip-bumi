@@ -22,4 +22,5 @@ import * as gua from './gua.js';
 import * as medan_perang from './medan_perang.js';
 import * as situs_kuno from './situs_kuno.js';
 import * as padang from './padang.js';
-export const SCENES = {peta, gunung, desa_pesisir, laut, kota_lama, kota_modern, ruang, langit, pesawat_dalam, bandara, hutan, gurun, salju, sawah, pelabuhan, papan, garis_waktu, angka, prasejarah, zaman_es, gua, medan_perang, situs_kuno, padang};
+import * as bumi_purba from './bumi_purba.js';
+export const SCENES = {peta, gunung, desa_pesisir, laut, kota_lama, kota_modern, ruang, langit, pesawat_dalam, bandara, hutan, gurun, salju, sawah, pelabuhan, papan, garis_waktu, angka, prasejarah, zaman_es, gua, medan_perang, situs_kuno, padang, bumi_purba};
