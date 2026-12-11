@@ -68,14 +68,16 @@
    "video": "Arsip_Bumi_Ep07_Tragedi_Pulau_Babi_dan_Gelombang_yang_Me.mp4"
   },
   "10": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Bumi Padat yang Berubah Menjadi Bubur Cair di Petobo",
    "topic": "Gempa dan tsunami Palu 2018: likuefaksi Petobo",
    "words": 156,
    "voice_mode": "drive",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/3",
-   "updated": "2026-12-11 02:58:41",
-   "voice_used": "local"
+   "updated": "2026-12-11 03:18:24",
+   "voice_used": "local",
+   "video": "Arsip_Bumi_Ep10_Bumi_Padat_yang_Berubah_Menjadi_Bubur_Ca.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep010"
   }
  }
 }
