@@ -1,0 +1,412 @@
+{
+ "ep": 10,
+ "title": "Bumi Padat yang Berubah Menjadi Bubur Cair di Petobo",
+ "topic": "Gempa dan tsunami Palu 2018: likuefaksi Petobo",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Tanah padat beraspal mendadak mencair menjadi bubur dan menelan satu kelurahan dalam hitungan menit.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "sore",
+    "weather": "cerah",
+    "state": "gempa"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "Petobo, Palu",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 3,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Pada dua puluh delapan September dua ribu delapan belas, gempa berkekuatan magnitudo tujuh koma lima mengguncang Palu, Sulawesi Tengah.",
+   "scene": "peta",
+   "params": {
+    "region": "sulawesi_maluku"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "28 September 2018",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 10.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "M 7.5",
+     "sub": "magnitudo gempa",
+     "at": 11.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Episentrum Gempa",
+      "lon": 119.84,
+      "lat": -0.178,
+      "at": 11.0
+     },
+     {
+      "name": "Kota Palu",
+      "lon": 119.8525,
+      "lat": -0.8872,
+      "at": 17.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 119.84,
+      "lat": -0.178,
+      "at": 12.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "28 SEP 2018"
+   }
+  },
+  {
+   "key": "eskalasi_waktu",
+   "text": "Tepat pukul lima sore, getaran dangkal sesar Palu-Koro meremukkan kota dan memicu gelombang tsunami di teluk.",
+   "scene": "pelabuhan",
+   "params": {
+    "era": "modern",
+    "time": "sore",
+    "weather": "cerah",
+    "state": "tsunami"
+   },
+   "focus": "dermaga",
+   "motion": "pull",
+   "label": "Pesisir Teluk Palu",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 12.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "17.02 WITA",
+     "sub": "gempa utama",
+     "at": 2.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "lari",
+    "where": "dermaga"
+   }
+  },
+  {
+   "key": "pembalikan",
+   "text": "Tapi bencana paling mengerikan justru terjadi di daratan Petobo yang jauh dari hempasan ombak pantai.",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "sore",
+    "weather": "cerah"
+   },
+   "focus": "rumah",
+   "motion": "push",
+   "label": "Kelurahan Petobo",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 1.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "panik",
+    "where": "rumah"
+   }
+  },
+  {
+   "key": "lumpur_muncul",
+   "text": "Lumpur hitam mendidih menyembur dari bawah tanah, merobek jalanan, lalu menyeret pemukiman warga secara masif.",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "sore",
+    "weather": "cerah"
+   },
+   "focus": "luas",
+   "motion": "travel",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "air_deras"
+   ],
+   "focus2": "ladang",
+   "travel_at": 7.0,
+   "events": [
+    {
+     "type": "guncang",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "lari",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "skala_gerak",
+   "text": "Hanya dalam tiga puluh menit, sekitar seratus delapan puluh hektare daratan hanyut sejauh satu kilometer.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "180 ha",
+      "sub": "daratan hanyut"
+     },
+     {
+      "value": "1 km",
+      "sub": "jarak geser"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 7.0
+    },
+    {
+     "type": "hitung",
+     "at": 12.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "dampak_korban",
+   "text": "Lebih dari dua ribu bangunan tenggelam dan ribuan warga tertimbun dalam musibah kelam ini.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": ">2.000",
+      "sub": "rumah tertimbun"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 3.0
+    },
+    {
+     "type": "redup",
+     "at": 8.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "sains_analogi",
+   "text": "Fenomena ini bernama likuefaksi. Seperti pasir basah di pantai saat dihentak kaki, air tanah terdorong ke atas.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Pasir Pantai",
+      "icon": "air"
+     },
+     {
+      "title": "Hentakan Kaki",
+      "icon": "panah"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel1",
+   "motion": "push",
+   "label": "",
+   "mood": "tenang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "panel1"
+   }
+  },
+  {
+   "key": "sains_mekanism",
+   "text": "Guncangan dahsyat melenyapkan ikatan antarbutir pasir, mengubah lapisan tanah padat menjadi cairan yang mengalir deras.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Guncangan Gempa",
+      "icon": "gempa"
+     },
+     {
+      "title": "Tanah Mencair",
+      "icon": "air"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel2",
+   "motion": "travel",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "focus2": "panel1",
+   "travel_at": 5.0,
+   "events": [
+    {
+     "type": "panel",
+     "at": 7.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "bicara",
+    "where": "panel2"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Di lereng satu derajat yang nyaris datar sempurna, tanah padat itu mengalir layaknya lautan.",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "sore",
+    "weather": "cerah"
+   },
+   "focus": "ladang",
+   "motion": "pull",
+   "label": "Kemiringan 1 Derajat",
+   "mood": "kagum",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "1°",
+     "sub": "kemiringan lereng",
+     "at": 3.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Bumi padat di Petobo mencair dan hanyut satu kilometer dalam hitungan menit akibat likuefaksi masif. #arsipbumi #palu #petobo #likuefaksi #gempa #sains",
+  "instagram": "Tanah padat beraspal mendadak mencair menjadi bubur dan menelan satu kelurahan dalam hitungan menit.\n\nPada 28 September 2018, gempa magnitudo 7,5 di Palu memicu likuefaksi aliran masif di Petobo. Di lereng landai yang hanya miring satu derajat, sekitar 180 hektare daratan hanyut menyeret ribuan rumah.\n\nSimpan dan bagikan arsip sains bumi ini ke temanmu!\n\n#arsipbumi #likuefaksi #petobo #palu2018 #bencanaalam #sejarahindonesia",
+  "youtube_title": "Saat Tanah Padat Berubah Menjadi Bubur Cair di Petobo #shorts",
+  "youtube_description": "Peristiwa likuefaksi masif di Petobo, Palu pada 28 September 2018 membuktikan tanah padat bisa mencair dan mengalir di kemiringan lereng hanya satu derajat.\n\nIlustrasi peristiwa nyata. Sumber: Nature Geoscience (Bradley et al., 2019), BMKG, BNPB, dan USGS.\n\n#arsipbumi #likuefaksi #palu"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "TANAH MENCAIR|TELAN SATU KOTA|PETOBO 2018",
+  "hl": 1,
+  "sub": "Palu · 28 September 2018"
+ },
+ "sources": [
+  "https://earthquake.usgs.gov/earthquakes/eventpage/us1000h3p4/executive",
+  "https://www.nature.com/articles/s41561-019-0443-4",
+  "https://bnpb.go.id",
+  "https://www.bmkg.go.id",
+  "https://magma.esdm.go.id"
+ ],
+ "facts": [
+  {
+   "claim": "Gempa utama bermagnitudo 7,5 mengguncang Palu pada 28 September 2018 pukul 17.02 WITA.",
+   "sources": [
+    "https://earthquake.usgs.gov/earthquakes/eventpage/us1000h3p4/executive",
+    "https://www.bmkg.go.id"
+   ]
+  },
+  {
+   "claim": "Likuefaksi di Petobo mencakup area sekitar 180 hektare dan bergeser sejauh 800 meter hingga lebih dari 1 kilometer.",
+   "sources": [
+    "https://www.nature.com/articles/s41561-019-0443-4",
+    "https://www.brin.go.id"
+   ]
+  },
+  {
+   "claim": "Aliran likuefaksi masif terjadi pada kemiringan lereng yang sangat landai yaitu antara satu hingga dua koma lima derajat.",
+   "sources": [
+    "https://www.nature.com/articles/s41561-019-0443-4",
+    "https://magma.esdm.go.id"
+   ]
+  },
+  {
+   "claim": "Lebih dari dua ribu bangunan rusak berat atau tertimbun lumpur di kawasan Petobo.",
+   "sources": [
+    "https://bnpb.go.id",
+    "https://www.antaranews.com"
+   ]
+  }
+ ],
+ "omitted": [
+  "perkiraan korban jiwa khusus Petobo yang sempat simpang siur di awal: dihindari angka spekulatif, hanya menyebut ribuan warga dan rumah tertimbun",
+  "isu mistis dan perdebatan kelalaian proyek irigasi: dihindari total demi fokus pada penjelasan ilmiah likuefaksi"
+ ]
+}
