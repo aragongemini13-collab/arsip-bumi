@@ -119,7 +119,13 @@
    "updated": "2026-12-11 03:18:24",
    "voice_used": "local",
    "video": "Arsip_Bumi_Ep10_Bumi_Padat_yang_Berubah_Menjadi_Bubur_Ca.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep010"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep010",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   }
  }
 }
