@@ -5,6 +5,14 @@ from common import CATALOG, cfg, slug
 NUM_WORDS = re.compile(r'\d')
 def words(t): return [w for w in re.split(r'\s+', t.strip()) if w]
 
+def _cut(t, n):
+    """shorten at a word boundary (never mid-word)"""
+    t = t.strip()
+    if len(t) <= n: return t
+    t = t[:n + 1].rsplit(' ', 1)[0]
+    return t.rstrip(' ·,-')
+
+
 def clean_episode(ep, n):
     problems = []
     out = {'ep': int(n), 'title': str(ep.get('title') or f'Episode {n}')[:80], 'topic': str(ep.get('topic') or '')[:160]}
@@ -65,7 +73,7 @@ def clean_episode(ep, n):
     th = ep.get('thumbnail') or {}
     tk = th.get('shot') if th.get('shot') in [c['key'] for c in clean] else clean[0]['key']
     lines = str(th.get('title') or out['title']).upper().split('|')[:3]
-    out['thumbnail'] = {'shot': tk, 'title': '|'.join(l.strip()[:16] for l in lines if l.strip()), 'hl': int(th.get('hl') or len(lines)) if str(th.get('hl') or '').isdigit() else len(lines), 'sub': str(th.get('sub') or '')[:28]}
+    out['thumbnail'] = {'shot': tk, 'title': '|'.join(l.strip()[:16] for l in lines if l.strip()), 'hl': int(th.get('hl') or len(lines)) if str(th.get('hl') or '').isdigit() else len(lines), 'sub': _cut(str(th.get('sub') or ''), 40)}
     out['sources'] = [s for s in (ep.get('sources') or []) if isinstance(s, (str, dict))][:20]
     out['facts'] = [f for f in (ep.get('facts') or []) if isinstance(f, (str, dict))][:30]
     out['omitted'] = [str(x) for x in (ep.get('omitted') or [])][:10]
