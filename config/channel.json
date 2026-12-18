@@ -4,7 +4,7 @@
   "language": "id",
   "voice_mode": "tts",
   "tts_provider": "edge",
-  "edge_voice": "id-ID-GadisNeural",
+  "edge_voice": "id-ID-ArdiNeural",
   "edge_rate": "+0%",
   "gemini_tts_voice": "Charon",
   "elevenlabs_voice_id": "",
