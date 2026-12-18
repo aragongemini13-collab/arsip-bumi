@@ -56,6 +56,10 @@ def models():
     out = []; [out.append(m) for m in _good + lst if m not in out and m not in _bad]
     return out or lst
 
+class SearchUnavailable(Exception):
+    pass
+
+
 def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=None, max_tokens=16384):
     """returns (text, grounding_sources). tries each model, then discovered models."""
     body = {'contents': [{'role': 'user', 'parts': [{'text': prompt}]}], 'generationConfig': {'temperature': temperature, 'maxOutputTokens': max_tokens}}
@@ -73,15 +77,11 @@ def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=N
                     if r.status_code == 429:
                         detail = _quota_detail(r)
                         last = f'{m}: 429 {detail}'
-                        if 'tools' in body and not body.get('_nosearch'):
-                            # kuota pencarian Google habis? coba model yang sama tanpa Google Search
-                            log(f'{m}: 429 dengan Google Search ({detail}); coba tanpa pencarian')
-                            b2 = {k: v for k, v in body.items() if k != 'tools'}
-                            r2 = requests.post(f'{API}/models/{m}:generateContent', params={'key': _key()}, json=b2, timeout=600)
-                            if r2.status_code == 200:
-                                r = r2; NOSEARCH.add(m)
-                            else:
-                                log(f'{m}: tanpa pencarian juga {r2.status_code} {_quota_detail(r2)}'); _bad.add(m); break
+                        if 'tools' in body:
+                            # Google Search grounding has its own (small) free quota: try the next model WITH search first;
+                            # the caller falls back to Wikipedia sources when no model can search (SearchUnavailable)
+                            log(f'{m}: 429 dengan Google Search ({detail}); coba model berikutnya dengan pencarian')
+                            NOSEARCH.add(m); break
                         else:
                             quota_gone = 'exceeded your current quota' in r.text or 'limit: 0' in r.text or 'PerDay' in r.text
                             if quota_gone or attempt >= 1: log(f'{m}: kuota habis ({detail}), pindah model'); _bad.add(m); break
@@ -102,6 +102,8 @@ def generate(prompt, *, search=False, json_mode=False, temperature=0.7, system=N
                     return text, src
                 except requests.RequestException as e:
                     last = f'{m}: {e}'; log('network', last); time.sleep(10)
+    if search and NOSEARCH and set(tried) <= (NOSEARCH | _bad):
+        raise SearchUnavailable(f'Google Search tidak tersedia di semua model ({", ".join(sorted(NOSEARCH))})')
     raise SystemExit(f'Semua model Gemini gagal (dicoba: {", ".join(tried)}). Terakhir: {last}. Jika semua 429: kuota harian API key habis / tidak ada kuota gratis; tunggu reset (sekitar 14.00-15.00 WIB) atau aktifkan billing di aistudio.google.com.')
 
 def parse_json(text):

@@ -50,14 +50,28 @@ if not topic:
         topic = line; break
 log(f'Episode {n}: topik = {topic or "(Gemini memilih)"}')
 
-def need_search(stage):
-    """Naskah hanya dibuat kalau riset & cek fakta memakai Google Search. Tanpa search, fakta/angka sering salah."""
-    if gemini.NOSEARCH and os.environ.get('ALLOW_NOSEARCH') != 'true':
-        print(f"::warning::Google Search tidak tersedia saat {stage} (kuota habis). Naskah TIDAK dibuat supaya fakta tidak ngawur; dicoba lagi di jadwal berikutnya.")
-        log(f'Berhenti: {stage} tanpa Google Search ({", ".join(sorted(gemini.NOSEARCH))}).'); gh_output(made='false'); sys.exit(0)
-# 1) research with Google Search grounding
-research, gsrc = gemini.generate(research_prompt(topic, used), search=True, temperature=0.4)
-need_search('riset')
+WIKI = []   # Wikipedia pages used when Google Search is out of quota
+def grounded(prompt, stage, **kw):
+    """Gemini with Google Search; if no model can search (free-tier quota), answer from Wikipedia extracts instead.
+    Without any source at all the script is NOT written (facts would be unreliable)."""
+    try:
+        return gemini.generate(prompt, search=True, **kw)
+    except gemini.SearchUnavailable as e:
+        log(f'{e}. {stage}: pakai Wikipedia sebagai sumber.')
+    if not WIKI:
+        import wiki
+        WIKI.extend(wiki.research(topic or (used[-1] if used else 'sejarah bencana Indonesia')))
+        log('Wikipedia:', ', '.join(u for _, u, _ in WIKI) or '(tidak ada)')
+    if not WIKI and os.environ.get('ALLOW_NOSEARCH') != 'true':
+        print(f"::warning::Google Search habis dan Wikipedia tidak memberi sumber saat {stage}. Naskah TIDAK dibuat; dicoba lagi di jadwal berikutnya.")
+        gh_output(made='false'); sys.exit(0)
+    import wiki
+    extra = ('\n\nGoogle Search tidak tersedia. Gunakan HANYA fakta yang tertulis di SUMBER berikut (Wikipedia). '
+             'Fakta/angka yang tidak ada di sumber jangan dipakai.\n\n' + wiki.as_prompt(WIKI)) if WIKI else ''
+    txt, _ = gemini.generate(prompt + extra, search=False, **kw)
+    return txt, [{'title': t, 'uri': u} for t, u, _ in WIKI]
+# 1) research with Google Search grounding (fallback: Wikipedia)
+research, gsrc = grounded(research_prompt(topic, used), 'riset', temperature=0.4)
 if not topic:
     m = re.search(r'TOPIK:\s*(.+)', research); topic = (m.group(1).strip() if m else 'Kisah nyata Arsip Bumi')[:150]
     if is_dup(topic): raise SystemExit(f'Gemini memilih topik yang sudah ada ({is_dup(topic)}). Jalankan ulang atau tambah topik baru di config/topics.txt.')
@@ -76,8 +90,7 @@ ep['topic'] = topic
 # 3) fact check with search; apply corrected sentences
 fc_notes = []; fixed = set()
 try:
-    fc_txt, fc_src = gemini.generate(factcheck_prompt(ep), search=True, temperature=0.1)
-    need_search('cek fakta')
+    fc_txt, fc_src = grounded(factcheck_prompt(ep), 'cek fakta', temperature=0.1)
     fc = gemini.parse_json(fc_txt)
     for it in (fc.get('issues') or [])[:6]:
         s = next((x for x in ep['shots'] if x['key'] == it.get('key')), None)
@@ -105,9 +118,10 @@ for f in ep.get('facts', []):
     md.append(f"- {f.get('claim', '')} — {', '.join(f.get('sources', []))}" if isinstance(f, dict) else f'- {f}')
 md += ['', '## Sengaja tidak dipakai'] + [f'- {x}' for x in ep.get('omitted', [])]
 md += ['', '## Cek fakta otomatis'] + (fc_notes or ['- tidak ada masalah ditemukan'])
-if gemini.NOSEARCH: md += ['', '## PERHATIAN', f'- Kuota Google Search habis, jadi riset/cek fakta dibuat TANPA pencarian web (model: {", ".join(sorted(gemini.NOSEARCH))}). Periksa fakta & angka secara manual sebelum merekam suara.']
+if WIKI: md += ['', '## Catatan sumber', '- Kuota Google Search habis, jadi riset & cek fakta memakai artikel Wikipedia berikut. Tetap cek angka penting sebelum merekam suara.']
+elif gemini.NOSEARCH: md += ['', '## PERHATIAN', f'- Riset/cek fakta dibuat TANPA pencarian web (model: {", ".join(sorted(gemini.NOSEARCH))}). Periksa fakta & angka secara manual sebelum merekam suara.']
 if problems: md += ['', '## Catatan validasi'] + [f'- {p}' for p in problems]
-md += ['', '## Sumber (dari pencarian Google)'] + [f"- [{s['title'] or s['uri']}]({s['uri']})" for s in {x['uri']: x for x in gsrc}.values()][:25]
+md += ['', '## Sumber (Wikipedia)' if WIKI else '## Sumber (dari pencarian Google)'] + [f"- [{s['title'] or s['uri']}]({s['uri']})" for s in {x['uri']: x for x in gsrc}.values()][:25]
 open(os.path.join(d, 'script.md'), 'w').write('\n'.join(md) + '\n')
 c = ep['captions']
 open(os.path.join(d, 'captions.md'), 'w').write(f"# Caption Ep.{n:02d}: {ep['title']}\n\n## TikTok\n{c['tiktok']}\n\n## Instagram Reels\n{c['instagram']}\n\n## YouTube Shorts\nJudul: {c['youtube_title']}\n\n{c['youtube_description']}\n")
