@@ -128,13 +128,14 @@
    }
   },
   "11": {
-   "status": "siap_video",
+   "status": "dirender",
    "title": "Jejak Kawah Dinosaurus di Sumur Minyak",
    "topic": "Asteroid Chicxulub 66 juta tahun lalu dan punahnya dinosaurus",
    "words": 147,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/6",
-   "updated": "2026-12-18 05:20:23"
+   "updated": "2026-12-18 05:34:20",
+   "voice_used": "tts"
   }
  }
 }
