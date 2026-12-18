@@ -160,14 +160,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep012"
   },
   "13": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Ketika Danau Toba Menggelapkan Seluruh Bumi",
    "topic": "Danau Toba: letusan supervulkan 74.000 tahun lalu",
    "words": 146,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/9",
-   "updated": "2026-12-18 11:01:49",
-   "voice_used": "tts"
+   "updated": "2026-12-18 11:17:11",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep13_Ketika_Danau_Toba_Menggelapkan_Seluruh_B.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep013"
   }
  }
 }
