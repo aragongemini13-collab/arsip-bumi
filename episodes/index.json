@@ -146,6 +146,15 @@
      "youtube": "published https://www.youtube.com/watch?v=2tWF6PZWUNg"
     }
    }
+  },
+  "12": {
+   "status": "siap_video",
+   "title": "Amukan Terbesar Merapi dan Sang Juru Kunci",
+   "topic": "Letusan Merapi 2010 dan Mbah Maridjan (tanpa menyalahkan siapa pun)",
+   "words": 165,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/8",
+   "updated": "2026-12-18 08:31:28"
   }
  }
 }

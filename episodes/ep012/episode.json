@@ -1,0 +1,385 @@
+{
+ "ep": 12,
+ "title": "Amukan Terbesar Merapi dan Sang Juru Kunci",
+ "topic": "Letusan Merapi 2010 dan Mbah Maridjan (tanpa menyalahkan siapa pun)",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Pada Oktober dua ribu sepuluh, jarum seismograf di pos pemantau bergetar liar hingga tintanya melompat keluar batas kertas.",
+   "scene": "ruang",
+   "params": {
+    "variant": "ruang_kontrol",
+    "time": "siang",
+    "board": "STATUS MERAPI"
+   },
+   "focus": "meja",
+   "motion": "push",
+   "label": "Pos Pemantau Merapi, Oktober 2010",
+   "mood": "misteri",
+   "sfx": [
+    "alarm",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 2,
+    "action": "panik",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Gunung Merapi di Yogyakarta mulai bergolak hebat dan mengancam belasan ribu warga di lerengnya.",
+   "scene": "gunung",
+   "params": {
+    "stage": "berasap",
+    "time": "pagi",
+    "setting": "daratan"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Lereng Gunung Merapi",
+   "mood": "tegang",
+   "sfx": [
+    "angin",
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "menatap",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "gempa_vulkanik",
+   "text": "Akhir pekan itu, tercatat lonjakan sekitar lima ratus gempa vulkanik saat magma merayap naik mendekati kawah.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "±500",
+      "sub": "gempa vulkanik"
+     },
+     {
+      "value": "1 km",
+      "sub": "kedalaman magma"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "angka1",
+   "motion": "push",
+   "label": "23-24 Oktober 2010",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "status_awas",
+   "text": "Tanggal dua puluh lima Oktober, status bahaya dinaikkan ke level tertinggi dengan perintah evakuasi radius sepuluh kilometer.",
+   "scene": "ruang",
+   "params": {
+    "variant": "ruang_kontrol",
+    "time": "siang",
+    "board": "STATUS LEVEL 4 AWAS"
+   },
+   "focus": "papan",
+   "motion": "static",
+   "label": "25 Oktober 2010",
+   "mood": "tegang",
+   "sfx": [
+    "alarm",
+    "sirene"
+   ],
+   "events": [
+    {
+     "type": "alarm",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LEVEL 4 AWAS",
+     "sub": "radius 10 km",
+     "at": 8.0
+    }
+   ],
+   "people": {
+    "type": "pejabat",
+    "count": 2,
+    "action": "menunjuk",
+    "where": "papan"
+   }
+  },
+  {
+   "key": "letusan_perdan",
+   "text": "Tapi esok sorenya, kawah meledak dahsyat dan memuntahkan awan panas ke sektor selatan.",
+   "scene": "gunung",
+   "params": {
+    "stage": "awan_panas",
+    "time": "sore",
+    "setting": "daratan"
+   },
+   "focus": "kawah",
+   "motion": "push",
+   "label": "26 Oktober 2010 · 17.02 WIB",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan",
+    "gemuruh",
+    "api"
+   ],
+   "events": [
+    {
+     "type": "awan_panas",
+     "at": 8.0
+    },
+    {
+     "type": "guncang",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "lari",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "mbah_maridjan",
+   "text": "Hari pertama itu merenggut delapan belas jiwa, termasuk sang juru kunci Merapi, Mbah Maridjan, yang tetap bertahan di desanya.",
+   "scene": "gunung",
+   "params": {
+    "stage": "awan_panas",
+    "time": "malam",
+    "setting": "daratan"
+   },
+   "focus": "desa",
+   "motion": "pull",
+   "label": "Kinahrejo, 26 Oktober 2010",
+   "mood": "sedih",
+   "sfx": [
+    "angin",
+    "api"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 4.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "18 JIWA",
+     "sub": "hari pertama",
+     "at": 5.0
+    }
+   ],
+   "people": {
+    "type": "warga_lama",
+    "count": 1,
+    "action": "diam",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "bandara_abu",
+   "text": "Letusan terus berlanjut hingga abu tebal membubung enam kilometer dan menutup bandara sejauh tiga puluh kilometer.",
+   "scene": "bandara",
+   "params": {
+    "time": "pagi",
+    "action": "parkir"
+   },
+   "focus": "landasan",
+   "motion": "rise",
+   "label": "Bandara Adisutjipto, Yogyakarta",
+   "mood": "tegang",
+   "sfx": [
+    "angin",
+    "sirene"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANDARA DITUTUP",
+     "sub": "hujan abu 30 km",
+     "at": 10.0
+    }
+   ],
+   "people": {
+    "type": "modern",
+    "count": 2,
+    "action": "menatap",
+    "where": "terminal"
+   }
+  },
+  {
+   "key": "sains_letusan",
+   "text": "Seperti botol soda raksasa yang terus dikocok, tekanan magma Merapi dua ribu sepuluh melepaskan energi terbesar dalam kurun waktu satu abad.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "siang",
+    "setting": "daratan"
+   },
+   "focus": "langit",
+   "motion": "push",
+   "label": "Erupsi Terbesar Sejak 1872",
+   "mood": "kagum",
+   "sfx": [
+    "gemuruh",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "meletus",
+     "at": 10.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SEJAK 1872",
+     "sub": "letusan terbesar",
+     "at": 17.0
+    }
+   ]
+  },
+  {
+   "key": "pengungsi",
+   "text": "Bencana dahsyat ini akhirnya memaksa lebih dari tiga ratus ribu warga mengungsi demi keselamatan bersama.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": ">300.000",
+      "sub": "warga mengungsi"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "angka1",
+   "motion": "pull",
+   "label": "Dampak Erupsi 2010",
+   "mood": "harapan",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "twist",
+   "text": "Terkadang benteng tradisi dan kalkulasi sains sama-sama terbungkam oleh kedahsyatan bumi yang tak terduga.",
+   "scene": "gunung",
+   "params": {
+    "stage": "berasap",
+    "time": "sore",
+    "setting": "daratan"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 1,
+    "action": "menatap",
+    "where": "desa"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Ketika amukan Merapi 2010 melampaui segala perhitungan dan tradisi. #arsipbumi #merapi #sejarahindonesia #bencanaalam #sains #yogyakarta",
+  "instagram": "Oktober 2010, seismograf Merapi mencatat gempa yang melompat keluar batas skala. Letusan eksplosif terbesar sejak 1872 ini menjadi pengingat abadi tentang kedahsyatan bumi. Simpan dan bagikan cerita ini! #arsipbumi #merapi #mbahmaridjan #gunungmerapi #sejarah #sainsbumi",
+  "youtube_title": "Saat Amukan Merapi Membungkam Sains dan Tradisi #shorts",
+  "youtube_description": "Kisah nyata letusan dahsyat Gunung Merapi tahun 2010 dan hari-hari kritis yang mengguncang lereng Yogyakarta. Ilustrasi peristiwa nyata. Sumber: Arsip Vulkanologi Merapi 2010. #arsipbumi #merapi #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "AMUKAN MERAPI|BUNGKAM TRADISI|DAN SAINS",
+  "hl": 1,
+  "sub": "Merapi · 2010"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
+  "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi",
+  "https://en.wikipedia.org/wiki/Mount_Merapi"
+ ],
+ "facts": [
+  {
+   "claim": "Status Merapi dinaikkan ke Level 4 (Awas) pada 25 Oktober 2010 dengan zona evakuasi radius 10 kilometer",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
+    "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi"
+   ]
+  },
+  {
+   "claim": "Lonjakan sekitar 500 gempa vulkanik terjadi pada 23-24 Oktober 2010 saat magma naik hingga 1 kilometer di bawah permukaan",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
+    "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi"
+   ]
+  },
+  {
+   "claim": "Letusan eksplosif pertama terjadi pada 26 Oktober 2010 pukul 17.02 WIB dan menewaskan 18 orang termasuk Mbah Maridjan",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
+    "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi"
+   ]
+  },
+  {
+   "claim": "Sebaran abu vulkanik sejauh 30 kilometer menutup Bandara Adisutjipto Yogyakarta dan kolom letusan mencapai ketinggian lebih dari 6 kilometer",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
+    "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi"
+   ]
+  },
+  {
+   "claim": "Erupsi Merapi 2010 dinyatakan sebagai yang terbesar sejak letusan tahun 1872 dan menyebabkan lebih dari 300.000 warga mengungsi",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
+    "https://en.wikipedia.org/wiki/Mount_Merapi"
+   ]
+  }
+ ],
+ "omitted": [
+  "taksiran kerugian material lima triliun rupiah (hanya ada di 1 sumber)",
+  "penurunan ketinggian puncak 38 meter (hanya ada di 1 sumber)",
+  "angka spesifik korban total 353 vs 386 dihindari narasi langsung, difokuskan pada angka pengungsi dan korban hari pertama yang konsisten di semua sumber"
+ ]
+}
