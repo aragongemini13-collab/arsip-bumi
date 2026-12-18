@@ -54,10 +54,11 @@ WIKI = []   # Wikipedia pages used when Google Search is out of quota
 def grounded(prompt, stage, **kw):
     """Gemini with Google Search; if no model can search (free-tier quota), answer from Wikipedia extracts instead.
     Without any source at all the script is NOT written (facts would be unreliable)."""
-    try:
-        return gemini.generate(prompt, search=True, **kw)
-    except gemini.SearchUnavailable as e:
-        log(f'{e}. {stage}: pakai Wikipedia sebagai sumber.')
+    if not WIKI:   # once search is known to be out of quota in this run, go straight to Wikipedia
+        try:
+            return gemini.generate(prompt, search=True, **kw)
+        except gemini.SearchUnavailable as e:
+            log(f'{e}. {stage}: pakai Wikipedia sebagai sumber.')
     if not WIKI:
         import wiki
         WIKI.extend(wiki.research(topic or (used[-1] if used else 'sejarah bencana Indonesia')))
