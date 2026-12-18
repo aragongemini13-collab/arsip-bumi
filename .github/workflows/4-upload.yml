@@ -1,0 +1,73 @@
+name: "4. Upload Otomatis (TikTok, Instagram, YouTube)"
+# Setiap hari: ambil episode tertua yang sudah selesai tapi belum diposting, tunggu sampai 12:00 WIB, lalu posting.
+# Skema sama dengan Dimas Narik. Tujuan yang secret-nya kosong dilewati:
+#  - Zernio   : posting PUBLIK ke TikTok / Instagram / YouTube yang dihubungkan di zernio.com (secret ZERNIO_API_KEY)
+#  - Telegram : video + caption dikirim ke HP-mu (secret TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
+#  - Instagram: Reels langsung via Meta (secret IG_USER_ID, IG_ACCESS_TOKEN), hanya kalau IG tidak lewat Zernio
+# Jam posting bisa diganti lewat variable JAM_POSTING (mis. 19:00).
+on:
+  schedule:
+    - cron: '20 4 * * *'   # 11:20 WIB; job menunggu sampai jam posting (antisipasi jadwal GitHub yang suka telat)
+  workflow_dispatch:
+    inputs:
+      ep: {description: 'Nomor episode (kosong = antrian berikutnya). Isi "cek" untuk hanya mengecek API key Zernio', required: false, default: ''}
+      sekarang: {description: 'Posting sekarang, jangan tunggu jam posting', type: boolean, default: true}
+      ulang: {description: 'Posting ulang walau episode sudah pernah diposting', type: boolean, default: false}
+      telegram: {description: 'Kirim ke Telegram', type: boolean, default: true}
+      zernio: {description: 'Posting ke TikTok/IG/YouTube via Zernio', type: boolean, default: true}
+      instagram: {description: 'Posting ke Instagram Reels via Meta (kalau IG tidak lewat Zernio)', type: boolean, default: true}
+permissions:
+  contents: write
+  issues: write
+concurrency: {group: upload, cancel-in-progress: false}
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:   # video arsip tidak diunduh
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episodes/*/video.mp4
+      - name: Posting
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST }}
+          JAM_POSTING: ${{ vars.JAM_POSTING }}
+          IN_EP: ${{ inputs.ep }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+          IN_NOW: ${{ inputs.sekarang }}
+          IN_AGAIN: ${{ inputs.ulang }}
+          NO_TG: ${{ github.event_name == 'workflow_dispatch' && !inputs.telegram }}
+          NO_ZR: ${{ github.event_name == 'workflow_dispatch' && !inputs.zernio }}
+          NO_IG: ${{ github.event_name == 'workflow_dispatch' && !inputs.instagram }}
+        run: |
+          if [ "$IN_EP" = "cek" ]; then python3 pipeline/upload.py --cek; exit; fi
+          args=()
+          [ -n "$IN_EP" ] && args+=(--ep "$IN_EP")
+          [ "$MANUAL" = "true" ] && [ "$IN_NOW" = "true" ] && args+=(--sekarang)
+          [ "$IN_AGAIN" = "true" ] && args+=(--ulang)
+          [ "$NO_TG" = "true" ] && args+=(--tanpa-telegram)
+          [ "$NO_ZR" = "true" ] && args+=(--tanpa-zernio)
+          [ "$NO_IG" = "true" ] && args+=(--tanpa-instagram)
+          python3 pipeline/upload.py "${args[@]}"
+      - name: Catat episode yang sudah diposting
+        if: always()
+        run: bash pipeline/commit.sh "upload - catat episode yang diposting"
+      - name: Buat issue kalau gagal
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Upload GAGAL ($(date -u +%F))" \
+            --body "Upload otomatis gagal: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Penyebab umum: akun TikTok/IG/YouTube perlu dihubungkan ulang di zernio.com, API key Zernio dicabut, token Instagram kedaluwarsa (60 hari), atau bot Telegram belum di-/start. Setelah diperbaiki, jalankan workflow '4. Upload Otomatis' (isi nomor episode yang gagal)."

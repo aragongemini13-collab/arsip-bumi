@@ -6,7 +6,13 @@
    "topic": "Krakatau 1883",
    "files": "episodes/ep001",
    "video": "episodes/ep001/video.mp4",
-   "dibuat": "manual (chat Claude)"
+   "dibuat": "manual (chat Claude)",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "2": {
    "status": "selesai",
@@ -14,7 +20,13 @@
    "topic": "Tambora 1815 tahun tanpa musim panas",
    "files": "episodes/ep002",
    "video": "episodes/ep002/video.mp4",
-   "dibuat": "manual (chat Claude)"
+   "dibuat": "manual (chat Claude)",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "3": {
    "status": "selesai",
@@ -22,7 +34,13 @@
    "topic": "Smong Simeulue 1907 2004",
    "files": "episodes/ep003",
    "video": "episodes/ep003/video.mp4",
-   "dibuat": "manual (chat Claude)"
+   "dibuat": "manual (chat Claude)",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "4": {
    "status": "selesai",
@@ -30,19 +48,37 @@
    "topic": "British Airways 9 Galunggung 1982",
    "files": "episodes/ep004",
    "video": "episodes/ep004/video.mp4",
-   "dibuat": "manual (chat Claude)"
+   "dibuat": "manual (chat Claude)",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "5": {
    "status": "selesai",
    "title": "Danau yang Membunuh dalam Semalam",
    "topic": "Bencana Danau Nyos 1986",
-   "dibuat": "manual (chat Claude lain), file belum di repo"
+   "dibuat": "manual (chat Claude lain), file belum di repo",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "6": {
    "status": "selesai",
    "title": "Gunung Berapi yang Danaunya Dikuras Lewat Terowongan",
    "topic": "Gunung Kelud 1919 danau kawah dan terowongan",
-   "dibuat": "manual (chat Claude lain), file belum di repo"
+   "dibuat": "manual (chat Claude lain), file belum di repo",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "9": {
    "status": "duplikat",
@@ -65,7 +101,13 @@
    "updated": "2026-12-04 11:14:29",
    "voice_used": "local",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep007",
-   "video": "Arsip_Bumi_Ep07_Tragedi_Pulau_Babi_dan_Gelombang_yang_Me.mp4"
+   "video": "Arsip_Bumi_Ep07_Tragedi_Pulau_Babi_dan_Gelombang_yang_Me.mp4",
+   "diposting": {
+    "waktu": "sebelum upload otomatis",
+    "platform": {
+     "manual": "diposting sendiri"
+    }
+   }
   },
   "10": {
    "status": "selesai",

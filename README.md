@@ -75,6 +75,17 @@ Status setiap episode tercatat di `episodes/index.json`: `menunggu_suara` → `d
 ### Pustaka adegan (v2)
 Selain adegan bencana & sejarah Nusantara, tersedia: **prasejarah** (dinosaurus per era, asteroid & dampaknya), **zaman_es** (mamut, manusia purba), **gua** (api unggun, lukisan gua), **medan_perang** (kuno, abad pertengahan, mesiu, Perang Dunia, Nusantara; latar padang/benteng/pantai), **situs_kuno** (piramida, Borobudur, candi Hindu, kuil Yunani, Stonehenge, Colosseum, kota kuno + gunung api), **padang** (tornado, badai debu, kekeringan, banjir). Tokoh baru: manusia_purba, prajurit_kuno, ksatria, prajurit_nusantara, tentara, tentara_lama; aksi serbu & bertarung; musik epik & purba. Uji visual: `tests/ancient_scenes.json`.
 
+### Upload otomatis ke TikTok, Instagram, YouTube (workflow 4)
+Setiap hari workflow **4. Upload Otomatis** mengambil episode tertua yang sudah selesai tapi belum diposting, menunggu sampai **12:00 WIB** (ubah lewat variable `JAM_POSTING`), lalu memposting. Episode yang sudah diposting dicatat di `episodes/index.json` (field `diposting`), jadi tidak terposting dua kali. Skemanya sama dengan Dimas Narik; tujuan yang secret-nya kosong dilewati:
+
+| Tujuan | Secret | Catatan |
+| --- | --- | --- |
+| TikTok, Instagram, YouTube via Zernio | `ZERNIO_API_KEY` | Hubungkan akun di zernio.com. Langsung publik (app Zernio sudah lolos audit TikTok). Cek key: Run workflow, isi ep = `cek`. |
+| Telegram (video + caption ke HP) | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Cadangan upload manual + laporan link yang sudah tayang. |
+| Instagram Reels langsung via Meta | `IG_USER_ID`, `IG_ACCESS_TOKEN` | Hanya dipakai kalau IG tidak lewat Zernio. Token berlaku 60 hari. |
+
+Posting manual: Actions → 4. Upload Otomatis → Run workflow (isi nomor episode, atau kosong untuk antrian berikutnya). Kalau gagal, muncul Issue berisi penyebab umum dan cara mengulang.
+
 ## 4. Cara kerja visual
 
 Gemini tidak menulis kode. Ia memilih adegan dari **pustaka 18 adegan 3D** (`engine/src/catalog.json`) lalu mengisi parameternya:
