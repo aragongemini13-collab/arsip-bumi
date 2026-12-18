@@ -71,9 +71,11 @@ for i, (l, sz) in enumerate(zip(lines, sizes)):
     d.text((x, y), l, font=f, fill=col, stroke_width=max(8, sz // 11), stroke_fill=TINTA)
     y += int(sz * 1.12)
 if a.sub:
-    f = font('DMSerifDisplay-Regular.ttf', 64); lw = d.textlength(a.sub, font=f)
+    fs = 64; f = font('DMSerifDisplay-Regular.ttf', fs); lw = d.textlength(a.sub, font=f)
+    while lw > W - 160 and fs > 36:   # long subtitles shrink to fit inside the pill
+        fs -= 2; f = font('DMSerifDisplay-Regular.ttf', fs); lw = d.textlength(a.sub, font=f)
     d.rounded_rectangle([(W - lw) / 2 - 30, y + 18, (W + lw) / 2 + 30, y + 112], radius=16, fill=LAVA)
-    d.text(((W - lw) / 2, y + 22), a.sub, font=f, fill=KERTAS)
+    d.text(((W - lw) / 2, y + 22 + (64 - fs) * 0.6), a.sub, font=f, fill=KERTAS)
 
 # handle at the bottom
 f = font('ArchivoBlack-Regular.ttf', 34); h = '@arsipbumi.id'; lw = d.textlength(h, font=f)
