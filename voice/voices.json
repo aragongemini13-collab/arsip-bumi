@@ -1,0 +1,20 @@
+{
+  "_catatan": "Master database suara Arsip Bumi. 'aktif' = id suara yang dipakai pipeline. Ganti 'aktif' untuk berganti suara; isi null untuk mematikan kloning.",
+  "aktif": "narator-arsip-bumi",
+  "voices": [
+    {
+      "id": "narator-arsip-bumi",
+      "nama": "Narator Arsip Bumi",
+      "jenis": "laki-laki",
+      "sumber": "ElevenLabs Voice Design (suara buatan AI)",
+      "metode": "OpenVoice V2 (gratis, timbre saja)",
+      "dasar_tts": "id-ID-ArdiNeural",
+      "referensi": "library/narator-arsip-bumi/referensi.mp3",
+      "sampel": "library/narator-arsip-bumi/sampel_klon.mp3",
+      "durasi_referensi_detik": 9.9,
+      "dibuat": "2026-12-18",
+      "status": "aktif",
+      "catatan": "Referensi 10 detik; mirip warna suara, intonasi tetap gaya Ardi. Referensi 20-30 detik akan lebih mirip."
+    }
+  ]
+}

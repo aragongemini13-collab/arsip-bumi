@@ -9,7 +9,9 @@ def script_text(ep):
     return '\n\n'.join(s['text'] for s in ep['shots'])
 
 def edge(text, out_mp3):
-    voice = os.environ.get('TTS_VOICE') or cfg('edge_voice', 'id-ID-ArdiNeural')
+    import clone_voice
+    av = clone_voice.active() if clone_voice.reference() else None
+    voice = os.environ.get('TTS_VOICE') or (av or {}).get('dasar_tts') or cfg('edge_voice', 'id-ID-ArdiNeural')
     run(['edge-tts', '--voice', voice, f"--rate={cfg('edge_rate', '+0%')}", '--text', text, '--write-media', out_mp3])
     return out_mp3
 

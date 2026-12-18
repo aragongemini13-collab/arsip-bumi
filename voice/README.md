@@ -1,13 +1,30 @@
-# Suara referensi untuk kloning (OpenVoice, gratis)
+# Master database suara Arsip Bumi
 
-Upload rekaman **suaramu sendiri** (atau suara orang yang sudah mengizinkan) ke folder ini dengan nama
-`referensi.mp3` (boleh juga `.wav` / `.m4a`):
+Semua suara narator disimpan di sini. Pipeline memakai suara yang tercatat sebagai `"aktif"` di
+[`voices.json`](voices.json): narasi dibuat dengan TTS dasar (`dasar_tts`), lalu warna suaranya
+dikloning ke `referensi` memakai OpenVoice V2 (gratis, jalan di GitHub Actions).
 
-- 20–30 detik, bicara seperti narator Arsip Bumi (bercerita, tempo sedang)
-- ruangan tenang, tanpa musik, tanpa gema; rekaman HP sudah cukup
+```
+voice/
+├── voices.json                      ← daftar suara + suara aktif
+└── library/
+    └── narator-arsip-bumi/
+        ├── referensi.mp3            ← rekaman acuan (10–30 detik)
+        └── sampel_klon.mp3          ← contoh hasil klon
+```
 
-Setelah diupload, workflow **5. Uji Suara Kloning** otomatis membuat sampel di Releases → `uji-suara`.
-Kalau cocok, semua episode berikutnya otomatis memakai suara ini (mode TTS). Untuk mematikan: hapus file ini
-atau set `"voice_clone": "mati"` di config/channel.json.
+## Suara yang tersedia
 
-Jangan memakai suara orang lain tanpa izin (termasuk suara ElevenLabs/MiniMax).
+| id | jenis | sumber | dasar TTS | status |
+|---|---|---|---|---|
+| `narator-arsip-bumi` | laki-laki | ElevenLabs Voice Design (suara buatan AI) | id-ID-ArdiNeural | aktif |
+
+## Menambah suara baru
+1. Buat folder `library/<id-suara>/` dan upload `referensi.mp3` (20–30 detik, bergaya narasi, tanpa musik).
+2. Tambahkan entri di `voices.json` (salin entri yang ada, ganti `id`, `referensi`, `dasar_tts`:
+   `id-ID-ArdiNeural` untuk suara laki-laki, `id-ID-GadisNeural` untuk perempuan).
+3. Ganti `"aktif"` ke id baru → workflow **5. Uji Suara Kloning** otomatis membuat sampel di Releases → `uji-suara`.
+
+Mematikan kloning: isi `"aktif": null` (atau `"voice_clone": "mati"` di config/channel.json).
+
+Hanya pakai suaramu sendiri, suara buatan AI (mis. Voice Design), atau suara orang yang sudah memberi izin langsung.

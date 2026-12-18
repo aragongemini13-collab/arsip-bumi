@@ -17,10 +17,29 @@ FILES = ['fp16/config.json', 'fp16/converter.onnx', 'fp16/pipeline.py', 'fp16/re
 CACHE = os.path.join(os.path.expanduser('~'), '.cache', 'openvoice', REV)
 
 
+def library():
+    """voice/voices.json (master database suara), or {}"""
+    import json
+    f = os.path.join(ROOT, 'voice', 'voices.json')
+    return json.load(open(f)) if os.path.exists(f) else {}
+
+
+def active():
+    """the active voice entry from voice/voices.json, or None"""
+    db = library(); vid = os.environ.get('VOICE_ID_AKTIF') or db.get('aktif')
+    return next((v for v in db.get('voices', []) if v.get('id') == vid), None) if vid else None
+
+
 def reference():
-    """the reference voice file in the repo (voice/referensi.*), or None"""
+    """the reference file of the active voice (voice/voices.json), else voice/referensi.*, or None"""
     if str(cfg('voice_clone', 'otomatis')).lower() in ('mati', 'off', 'false', 'tidak'):
         return None
+    v = active()
+    if v and v.get('referensi'):
+        f = os.path.join(ROOT, 'voice', v['referensi'])
+        if os.path.exists(f):
+            return f
+        log('referensi suara aktif tidak ditemukan:', f)
     for ext in ('wav', 'mp3', 'm4a', 'ogg', 'flac'):
         hits = glob.glob(os.path.join(ROOT, 'voice', f'referensi.{ext}'))
         if hits:

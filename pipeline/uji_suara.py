@@ -13,7 +13,7 @@ out = os.path.join(ROOT, 'out', 'uji_suara'); os.makedirs(out, exist_ok=True)
 base = tts.edge(text, os.path.join(out, '1_tts_biasa.mp3'))
 ref = clone_voice.reference()
 if not ref:
-    log('voice/referensi.* belum ada: pakai suara contoh (edge-tts id-ID-GadisNeural) sebagai referensi DEMO')
+    log('belum ada suara aktif (voice/voices.json) atau voice/referensi.*: pakai suara contoh (edge-tts id-ID-GadisNeural) sebagai referensi DEMO')
     ref = os.path.join(out, '0_referensi_demo.mp3')
     subprocess.run(['edge-tts', '--voice', 'id-ID-GadisNeural', '--text', 'Halo, ini contoh suara referensi untuk menguji kloning suara Arsip Bumi. Rekam suaramu sendiri sekitar dua puluh sampai tiga puluh detik.', '--write-media', ref], check=True)
 wav = clone_voice.clone(base, os.path.join(out, '2_suara_klon.wav'), ref)
