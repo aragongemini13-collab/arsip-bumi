@@ -76,7 +76,7 @@ if a.sub:
     d.text(((W - lw) / 2, y + 22), a.sub, font=f, fill=KERTAS)
 
 # handle at the bottom
-f = font('ArchivoBlack-Regular.ttf', 34); h = '@arsipbumi'; lw = d.textlength(h, font=f)
+f = font('ArchivoBlack-Regular.ttf', 34); h = '@arsipbumi.id'; lw = d.textlength(h, font=f)
 d.ellipse([(W - lw) / 2 - 70, 1808, (W - lw) / 2 - 22, 1856], fill=EMAS, outline=KERTAS, width=4)
 d.text(((W - lw) / 2 - 6, 1812), h, font=f, fill=KERTAS, stroke_width=3, stroke_fill=TINTA)
 os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)

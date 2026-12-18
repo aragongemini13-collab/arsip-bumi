@@ -148,7 +148,7 @@ const EndCard = ({t}) => {
       </svg>
       <div style={{fontFamily: '"DM Serif Display", Georgia, serif', fontSize: 84, color: '#351f22', lineHeight: 1}}>Arsip Bumi</div>
       <div style={{fontFamily: '"Archivo Black", "Arial Black", sans-serif', fontSize: 24, letterSpacing: 5, color: '#2f5d62'}}>KISAH NYATA DARI BUMI</div>
-      <div style={{marginTop: 10, background: '#351f22', color: '#f6ecd6', borderRadius: 999, padding: '14px 32px', fontFamily: '"Archivo Black", "Arial Black", sans-serif', fontSize: 32}}>Ikuti @arsipbumi</div>
+      <div style={{marginTop: 10, background: '#351f22', color: '#f6ecd6', borderRadius: 999, padding: '14px 32px', fontFamily: '"Archivo Black", "Arial Black", sans-serif', fontSize: 32}}>Ikuti @arsipbumi.id</div>
     </AbsoluteFill>
   );
 };
