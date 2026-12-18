@@ -137,7 +137,15 @@
    "updated": "2026-12-18 06:38:10",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep11_Jejak_Kawah_Dinosaurus_di_Sumur_Minyak.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep011"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep011",
+   "diposting": {
+    "waktu": "2026-12-18 13:51 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=2tWF6PZWUNg"
+    }
+   }
   }
  }
 }
