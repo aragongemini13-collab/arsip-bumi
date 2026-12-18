@@ -148,14 +148,16 @@
    }
   },
   "12": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Amukan Terbesar Merapi dan Sang Juru Kunci",
    "topic": "Letusan Merapi 2010 dan Mbah Maridjan (tanpa menyalahkan siapa pun)",
    "words": 165,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/8",
-   "updated": "2026-12-18 08:34:52",
-   "voice_used": "tts"
+   "updated": "2026-12-18 08:49:02",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep12_Amukan_Terbesar_Merapi_dan_Sang_Juru_Kun.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep012"
   }
  }
 }
