@@ -1,0 +1,345 @@
+{
+ "ep": 11,
+ "title": "Jejak Kawah Dinosaurus di Sumur Minyak",
+ "topic": "Asteroid Chicxulub 66 juta tahun lalu dan punahnya dinosaurus",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Kawah raksasa penyebab musnahnya dinosaurus ternyata terbongkar oleh para pencari minyak bumi.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "siang",
+    "state": "normal",
+    "kawanan": "campuran"
+   },
+   "focus": "dino",
+   "motion": "push",
+   "label": "Bumi Purba, 66 Juta Tahun Lalu",
+   "mood": "purba",
+   "sfx": [
+    "raungan",
+    "burung"
+   ],
+   "events": [],
+   "signs": []
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Enam puluh enam juta tahun lalu, sebuah batu luar angkasa meluncur deras ke Bumi.",
+   "scene": "langit",
+   "params": {
+    "object": "meteor",
+    "time": "siang"
+   },
+   "focus": "objek",
+   "motion": "drop",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "angin",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "jatuh",
+     "at": 14.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 KM",
+     "sub": "lebar asteroid",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "tumbukan",
+   "text": "Batu itu menghantam Semenanjung Yucatán di Meksiko dengan letupan raksasa.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "siang",
+    "state": "setelah",
+    "kawanan": "campuran"
+   },
+   "focus": "langit",
+   "motion": "pull",
+   "label": "Semenanjung Yucatán, Meksiko",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan",
+    "api"
+   ],
+   "events": [
+    {
+     "type": "dampak",
+     "at": 2.0
+    },
+    {
+     "type": "guncang",
+     "at": 9.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "angka_punah",
+   "text": "Tujuh puluh lima persen spesies punah, dan penguasa daratan ratusan juta tahun musnah seketika.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "75%",
+      "sub": "spesies punah"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 0
+    },
+    {
+     "type": "redup",
+     "at": 5.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "misteri_kawah",
+   "text": "Tapi selama puluhan tahun, para ilmuwan kebingungan mencari lubang raksasa bekas tabrakan dahsyat itu.",
+   "scene": "ruang",
+   "params": {
+    "variant": "lab",
+    "time": "siang",
+    "board": "Batas K-Pg"
+   },
+   "focus": "meja",
+   "motion": "pan",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 2,
+    "action": "menunjuk",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "peta_survei",
+   "text": "Lalu pada tahun sembilan belas tujuh puluh delapan, geofisikawan Glen Penfield memetakan Teluk Meksiko untuk mencari minyak.",
+   "scene": "peta",
+   "params": {
+    "region": "amerika_utara"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "Teluk Meksiko, 1978",
+   "mood": "tenang",
+   "sfx": [
+    "laut"
+   ],
+   "events": [
+    {
+     "type": "pin",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Chicxulub",
+      "lon": -89.5,
+      "lat": 21.3,
+      "at": 14.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": [],
+    "date": "1978"
+   }
+  },
+  {
+   "key": "peta_anomali",
+   "text": "Dia menemukan lingkaran aneh berdiameter seratus delapan puluh kilometer yang tersembunyi jauh di bawah laut.",
+   "scene": "peta",
+   "params": {
+    "region": "amerika_utara"
+   },
+   "focus": "pin1",
+   "motion": "pull",
+   "label": "",
+   "mood": "kagum",
+   "sfx": [],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 4.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "180 KM",
+     "sub": "lebar kawah",
+     "at": 4.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Chicxulub",
+      "lon": -89.5,
+      "lat": 21.3,
+      "at": 2.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": -89.5,
+      "lat": 21.3,
+      "at": 4.0
+     }
+    ],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "uji_sampel",
+   "text": "Uji batuan dari sumur pengeboran lama akhirnya membuktikan adanya materi akibat hantaman luar angkasa.",
+   "scene": "ruang",
+   "params": {
+    "variant": "lab",
+    "time": "siang",
+    "board": "Batas K-Pg"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "harapan",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 2,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "penjelasan_sai",
+   "text": "Bekas luka bumi itu terkubur sekitar satu kilometer, layaknya mangkuk raksasa yang tertutup lapisan batuan sedimen selama jutaan tahun.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Kawah Chicxulub",
+      "icon": "gunung"
+     },
+     {
+      "title": "Terkubur Sedimen",
+      "icon": "bukit"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "",
+   "mood": "tenang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 9.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "twist",
+   "text": "Tanpa tabrakan maut ini, dinosaurus mungkin masih berkuasa dan manusia tidak akan pernah ada.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "siang",
+    "state": "normal",
+    "kawanan": "campuran"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "purba",
+   "sfx": [
+    "raungan"
+   ],
+   "events": [],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Pencari minyak bumi justru menemukan jejak kepunahan dinosaurus. #arsipbumi #sains #sejarah #dinosaurus #asteroid",
+  "instagram": "Bukan pemburu fosil, penemu kawah Chicxulub yang memusnahkan dinosaurus adalah pekerja survei minyak. Sebuah tabrakan purba yang mengubah takdir seluruh kehidupan Bumi. Simpan dan bagikan ke temanmu! #arsipbumi #faktaunik #sainsbumi #sejarahbumi #dinosaurus",
+  "youtube_title": "Lubang Kiamat Dinosaurus di Sumur Minyak #shorts",
+  "youtube_description": "Enam puluh enam juta tahun lalu asteroid menabrak Bumi dan memusnahkan dinosaurus, namun kawahnya baru terungkap dari survei minyak bumi. Ilustrasi peristiwa nyata. Sumber: Kawah Chicxulub dan Kepunahan K-Pg."
+ },
+ "thumbnail": {
+  "shot": "tumbukan",
+  "title": "JEJAK KIAMAT|DINOSAURUS DI|SUMUR MINYAK",
+  "hl": 3,
+  "sub": "Chicxulub · 66 Juta Tahun La"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Dinosaurus",
+  "https://id.wikipedia.org/wiki/Chicxulub_(asteroid)",
+  "https://id.wikipedia.org/wiki/Kawah_Chicxulub",
+  "https://en.wikipedia.org/wiki/Chicxulub_crater"
+ ],
+ "facts": [
+  {
+   "claim": "Asteroid menabrak Semenanjung Yucatán sekitar 66 juta tahun lalu dan memusnahkan sekitar 75% spesies termasuk dinosaurus non-burung",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Dinosaurus",
+    "https://id.wikipedia.org/wiki/Chicxulub_(asteroid)",
+    "https://en.wikipedia.org/wiki/Chicxulub_crater"
+   ]
+  },
+  {
+   "claim": "Struktur Kawah Chicxulub berdiameter sekitar 180 hingga 200 kilometer",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Kawah_Chicxulub",
+    "https://en.wikipedia.org/wiki/Chicxulub_crater"
+   ]
+  },
+  {
+   "claim": "Struktur kawah pertama kali ditemukan oleh geofisikawan Glen Penfield saat survei minyak bumi untuk Pemex pada akhir 1970-an",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Kawah_Chicxulub",
+    "https://en.wikipedia.org/wiki/Chicxulub_crater"
+   ]
+  }
+ ],
+ "omitted": [
+  "perkiraan skala gempa magnitudo ekstrem karena perbedaan angka antar sumber",
+  "daya ledak setara lima miliar bom atom karena hanya didukung satu sumber"
+ ]
+}
