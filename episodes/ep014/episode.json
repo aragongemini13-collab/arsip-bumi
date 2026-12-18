@@ -1,0 +1,339 @@
+{
+ "ep": 14,
+ "title": "Perangkap Kanal Batavia 1918",
+ "topic": "Banjir besar Batavia 1918",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sebuah kota kanal modern tenggelam lumpuh oleh airnya sendiri. Saluran air yang dibanggakan justru menjadi perangkap raksasa.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "kolonial",
+    "time": "siang",
+    "weather": "hujan",
+    "state": "banjir"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "hujan",
+    "air_deras"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga_lama",
+    "count": 3,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Tahun sembilan belas delapan belas, Batavia dihantam banjir besar yang menenggelamkan seluruh pusat kota.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "kolonial",
+    "time": "siang",
+    "weather": "hujan",
+    "state": "banjir"
+   },
+   "focus": "gedung",
+   "motion": "pull",
+   "label": "Batavia, 1918",
+   "mood": "bencana",
+   "sfx": [
+    "hujan",
+    "petir"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "1918",
+     "sub": "Banjir Batavia",
+     "at": 2.0
+    }
+   ],
+   "people": {
+    "type": "warga_lama",
+    "count": 2,
+    "action": "menatap",
+    "where": "gedung"
+   }
+  },
+  {
+   "key": "kanal_lama",
+   "text": "Mundur ke tahun seribu enam ratus sembilan belas, Belanda sengaja membelokkan Sungai Ciliwung menjadi kanal-kanal sempit layaknya di Eropa.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "kolonial",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "Batavia, 1619",
+   "mood": "tenang",
+   "sfx": [
+    "keramaian",
+    "kereta_kuda"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "1619",
+     "sub": "Kanal Batavia",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "eropa_lama",
+    "count": 3,
+    "action": "menunjuk",
+    "where": "luas"
+   },
+   "tone": "sepia"
+  },
+  {
+   "key": "gempa_salak",
+   "text": "Namun pada lima Januari seribu enam ratus sembilan puluh sembilan, gempa kuat mengguncang Gunung Salak.",
+   "scene": "gunung",
+   "params": {
+    "stage": "berasap",
+    "time": "siang",
+    "setting": "daratan"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Gunung Salak, 5 Januari 1699",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gempa",
+     "at": 10.0
+    },
+    {
+     "type": "guncang",
+     "at": 12.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1699",
+     "sub": "Gempa & Longsor",
+     "at": 5.0
+    }
+   ],
+   "tone": "sepia"
+  },
+  {
+   "key": "debris",
+   "text": "Longsor besar membendung hulu sungai, lalu melepaskan jutaan ton endapan lumpur pekat langsung ke Batavia.",
+   "scene": "hutan",
+   "params": {
+    "time": "siang",
+    "state": "longsor"
+   },
+   "focus": "sungai",
+   "motion": "travel",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "air_deras"
+   ],
+   "focus2": "pohon",
+   "travel_at": 7.0,
+   "events": [
+    {
+     "type": "longsor",
+     "at": 0
+    },
+    {
+     "type": "banjir",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "tone": "sepia"
+  },
+  {
+   "key": "sedimentasi",
+   "text": "Lumpur tebal itu mengendap selama dua ratus tahun lebih, mengubah kanal kota menjadi saluran dangkal yang mampet.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Endapan Debris",
+      "icon": "gunung"
+     },
+     {
+      "title": "Kanal Tersumbat",
+      "icon": "air"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "panel",
+     "at": 5.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "puncak_1918",
+   "text": "Lalu pada tahun sembilan belas delapan belas, luapan air hulu tak lagi tertampung dan menenggelamkan Batavia.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "kolonial",
+    "time": "siang",
+    "weather": "hujan",
+    "state": "banjir"
+   },
+   "focus": "luas",
+   "motion": "drop",
+   "label": "Batavia, 1918",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "hujan"
+   ],
+   "events": [
+    {
+     "type": "banjir",
+     "at": 11.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga_lama",
+    "count": 4,
+    "action": "lari",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "solusi_kanal",
+   "text": "Untuk menyelamatkan kota, pada tahun sembilan belas dua puluh dua kanal banjir raksasa dibangun menuju Muara Angke.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "travel",
+   "label": "Kanal Banjir Barat, 1922",
+   "mood": "harapan",
+   "sfx": [
+    "air_deras"
+   ],
+   "focus2": "pin2",
+   "travel_at": 14.0,
+   "events": [
+    {
+     "type": "rute",
+     "at": 10.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1922",
+     "sub": "Kanal Banjir Barat",
+     "at": 6.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Pintu Air Manggara",
+      "lon": 106.8502,
+      "lat": -6.2099,
+      "at": 9.0
+     },
+     {
+      "name": "Muara Angke",
+      "lon": 106.7728,
+      "lat": -6.1083,
+      "at": 16.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": [],
+    "date": "1922"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Manusia membangun kanal untuk menjinakkan air, tetapi lupa merekalah yang pertama kali mengurungnya.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "kolonial",
+    "time": "sore",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Ketika kanal kota justru jadi jebakan air sendiri ratusan tahun kemudian. #arsipbumi #sejarah #ciliwung #batavia #banjir #sainsbumi",
+  "instagram": "Kanal kota yang dibanggakan justru menenggelamkan Batavia pada 1918. Ternyata akarnya berasal dari gempa dahsyat Gunung Salak tahun 1699 yang memicu sedimentasi lumpur tebal berabad-abad. Simpan dan bagikan jika kamu baru tahu rahasia ini! #arsipbumi #sejarahjakarta #batavia #ciliwung #geologi #edukasi",
+  "youtube_title": "Rahasia Tenggelamnya Batavia 1918 #shorts",
+  "youtube_description": "Banjir besar Batavia tahun 1918 memaksa pembangunan Kanal Banjir Barat setelah kanal kota tersumbat ratusan tahun. Ilustrasi peristiwa nyata. Sumber: Arsip Sejarah Ciliwung dan Katalog Gempa Batavia 1699. #arsipbumi #sejarah #shorts"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "KOTA KANAL|TENGGELAM|OLEH DENDAM",
+  "hl": 2,
+  "sub": "Batavia · 1918"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ciliwung",
+  "https://id.wikipedia.org/wiki/Jalur_kereta_api_lintas_Jakarta",
+  "https://id.wikipedia.org/wiki/Gempa_bumi_Batavia_1699"
+ ],
+ "facts": [
+  {
+   "claim": "Banjir besar 1918 mendorong pembangunan Kanal Banjir pada tahun 1922 untuk mengalihkan debit Sungai Ciliwung ke barat menuju Muara Angke.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ciliwung",
+    "https://id.wikipedia.org/wiki/Jalur_kereta_api_lintas_Jakarta"
+   ]
+  },
+  {
+   "claim": "Gempa 5 Januari 1699 memicu longsor Gunung Salak yang membawa banjir lumpur debris dan menyumbat kanal Batavia selama berabad-abad.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Batavia_1699",
+    "https://en.wikipedia.org/wiki/Ciliwung"
+   ]
+  }
+ ],
+ "omitted": [
+  "perdebatan magnitudo pasti gempa 1699 (7,4 hingga 8,2 Mw) dihindari demi fokus alur banjir",
+  "penemuan batu padrao 1918 dihilangkan karena hanya memiliki satu sumber dalam catatan riset"
+ ]
+}
