@@ -43,6 +43,9 @@ jobs:
           ZERNIO_PLATFORMS: ${{ vars.ZERNIO_PLATFORMS }}
           TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO: ${{ vars.EMAIL_TO }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST }}
           JAM_POSTING: ${{ vars.JAM_POSTING }}
@@ -73,4 +76,4 @@ jobs:
         run: |
           gh issue create --repo "${{ github.repository }}" \
             --title "Upload GAGAL ($(date -u +%F))" \
-            --body "Upload otomatis gagal: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Penyebab umum: akun TikTok/IG/YouTube perlu dihubungkan ulang di zernio.com, API key Zernio dicabut, token Instagram kedaluwarsa (60 hari), atau bot Telegram belum di-/start. Setelah diperbaiki, jalankan workflow '4. Upload Otomatis' (isi nomor episode yang gagal)."
+            --body "@${{ github.repository_owner }} Upload otomatis gagal: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Penyebab umum: akun TikTok/IG/YouTube perlu dihubungkan ulang di zernio.com, API key Zernio dicabut, token Instagram kedaluwarsa (60 hari), atau bot Telegram belum di-/start. Setelah diperbaiki, jalankan workflow '4. Upload Otomatis' (isi nomor episode yang gagal)."

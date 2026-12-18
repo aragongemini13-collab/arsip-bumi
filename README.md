@@ -85,6 +85,8 @@ Setiap hari workflow **4. Upload Otomatis** mengambil episode tertua yang sudah 
 | Telegram (video + caption ke HP) | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Cadangan upload manual + laporan link yang sudah tayang. |
 | Instagram Reels langsung via Meta | `IG_USER_ID`, `IG_ACCESS_TOKEN` | Hanya dipakai kalau IG tidak lewat Zernio. Token berlaku 60 hari. |
 
+**Notifikasi email:** setiap posting berhasil, workflow membuat Issue (langsung ditutup) yang me-mention pemilik repo, jadi GitHub mengirim email ke alamat akun GitHub-mu. Upload yang gagal juga me-mention kamu. Mau email dari Gmail sendiri / ke alamat lain? Isi secret `SMTP_USER` (alamat Gmail) dan `SMTP_PASS` (App Password Gmail), opsional variable `EMAIL_TO`.
+
 Posting manual: Actions → 4. Upload Otomatis → Run workflow (isi nomor episode, atau kosong untuk antrian berikutnya). Kalau gagal, muncul Issue berisi penyebab umum dan cara mengulang.
 
 ## 4. Cara kerja visual
