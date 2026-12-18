@@ -80,7 +80,8 @@ Setiap hari workflow **4. Upload Otomatis** mengambil episode tertua yang sudah 
 
 | Tujuan | Secret | Catatan |
 | --- | --- | --- |
-| TikTok, Instagram, YouTube via Zernio | `ZERNIO_API_KEY` | Hubungkan akun di zernio.com. Langsung publik (app Zernio sudah lolos audit TikTok). Cek key: Run workflow, isi ep = `cek`. |
+| TikTok + Instagram via Zernio | `ZERNIO_API_KEY` | Hubungkan akun TikTok & IG Arsip Bumi di zernio.com. Langsung publik (app Zernio sudah lolos audit TikTok). Cek key: Run workflow, isi ep = `cek`. |
+| YouTube bersama (dengan Dimas Narik) | `ZERNIO_YT_API_KEY` | Key akun Zernio terpisah yang hanya berisi 1 channel YouTube. Key yang sama dipasang di repo dimasnarik. |
 | Telegram (video + caption ke HP) | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Cadangan upload manual + laporan link yang sudah tayang. |
 | Instagram Reels langsung via Meta | `IG_USER_ID`, `IG_ACCESS_TOKEN` | Hanya dipakai kalau IG tidak lewat Zernio. Token berlaku 60 hari. |
 

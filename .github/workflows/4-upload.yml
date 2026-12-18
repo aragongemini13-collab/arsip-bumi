@@ -1,7 +1,8 @@
 name: "4. Upload Otomatis (TikTok, Instagram, YouTube)"
 # Setiap hari: ambil episode tertua yang sudah selesai tapi belum diposting, tunggu sampai 12:00 WIB, lalu posting.
 # Skema sama dengan Dimas Narik. Tujuan yang secret-nya kosong dilewati:
-#  - Zernio   : posting PUBLIK ke TikTok / Instagram / YouTube yang dihubungkan di zernio.com (secret ZERNIO_API_KEY)
+#  - Zernio   : posting PUBLIK ke TikTok / Instagram yang dihubungkan di zernio.com (secret ZERNIO_API_KEY)
+#               + YouTube bersama (dengan Dimas Narik) lewat akun Zernio terpisah (secret ZERNIO_YT_API_KEY)
 #  - Telegram : video + caption dikirim ke HP-mu (secret TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
 #  - Instagram: Reels langsung via Meta (secret IG_USER_ID, IG_ACCESS_TOKEN), hanya kalau IG tidak lewat Zernio
 # Jam posting bisa diganti lewat variable JAM_POSTING (mis. 19:00).
@@ -38,6 +39,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_YT_API_KEY: ${{ secrets.ZERNIO_YT_API_KEY }}
+          ZERNIO_PLATFORMS: ${{ vars.ZERNIO_PLATFORMS }}
           TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
