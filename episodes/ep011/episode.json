@@ -86,7 +86,7 @@
   },
   {
    "key": "angka_punah",
-   "text": "Tujuh puluh lima persen spesies punah, dan penguasa daratan ratusan juta tahun musnah seketika.",
+   "text": "Tujuh puluh lima persen spesies punah, dan penguasa daratan ratusan juta tahun musnah tak lama kemudian.",
    "scene": "angka",
    "params": {
     "items": [
@@ -277,7 +277,7 @@
   },
   {
    "key": "twist",
-   "text": "Tanpa tabrakan maut ini, dinosaurus mungkin masih berkuasa dan manusia tidak akan pernah ada.",
+   "text": "Tanpa tabrakan maut ini, dinosaurus mungkin masih berkuasa dan manusia mungkin tidak akan pernah muncul.",
    "scene": "prasejarah",
    "params": {
     "era": "kapur",

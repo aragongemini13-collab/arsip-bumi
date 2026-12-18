@@ -8,13 +8,13 @@ Jumlah kata: 145 (±58 detik)
 | 1 | Kawah raksasa penyebab musnahnya dinosaurus ternyata terbongkar oleh para pencari minyak bumi. | prasejarah (kapur, siang, normal, campuran) |
 | 2 | Jadi begini. Enam puluh enam juta tahun lalu, sebuah batu luar angkasa meluncur deras ke Bumi. | langit (meteor, siang) |
 | 3 | Batu itu menghantam Semenanjung Yucatán di Meksiko dengan letupan raksasa. | prasejarah (kapur, siang, setelah, campuran) |
-| 4 | Tujuh puluh lima persen spesies punah, dan penguasa daratan ratusan juta tahun musnah seketika. | angka (gelap) |
+| 4 | Tujuh puluh lima persen spesies punah, dan penguasa daratan ratusan juta tahun musnah tak lama kemudian. | angka (gelap) |
 | 5 | Tapi selama puluhan tahun, para ilmuwan kebingungan mencari lubang raksasa bekas tabrakan dahsyat itu. | ruang (lab, siang, Batas K-Pg) |
 | 6 | Lalu pada tahun sembilan belas tujuh puluh delapan, geofisikawan Glen Penfield memetakan Teluk Meksiko untuk mencari minyak. | peta (amerika_utara) |
 | 7 | Dia menemukan lingkaran aneh berdiameter seratus delapan puluh kilometer yang tersembunyi jauh di bawah laut. | peta (amerika_utara) |
 | 8 | Uji batuan dari sumur pengeboran lama akhirnya membuktikan adanya materi akibat hantaman luar angkasa. | ruang (lab, siang, Batas K-Pg) |
 | 9 | Bekas luka bumi itu terkubur sekitar satu kilometer, layaknya mangkuk raksasa yang tertutup lapisan batuan sedimen selama jutaan tahun. | papan (siang) |
-| 10 | Tanpa tabrakan maut ini, dinosaurus mungkin masih berkuasa dan manusia tidak akan pernah ada. | prasejarah (kapur, siang, normal, campuran) |
+| 10 | Tanpa tabrakan maut ini, dinosaurus mungkin masih berkuasa dan manusia mungkin tidak akan pernah muncul. | prasejarah (kapur, siang, normal, campuran) |
 
 ## Fakta & sumber
 - Asteroid menabrak Semenanjung Yucatán sekitar 66 juta tahun lalu dan memusnahkan sekitar 75% spesies termasuk dinosaurus non-burung — https://id.wikipedia.org/wiki/Dinosaurus, https://id.wikipedia.org/wiki/Chicxulub_(asteroid), https://en.wikipedia.org/wiki/Chicxulub_crater

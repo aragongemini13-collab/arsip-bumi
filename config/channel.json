@@ -2,7 +2,7 @@
   "channel": "Arsip Bumi",
   "handle": "@arsipbumi",
   "language": "id",
-  "voice_mode": "drive",
+  "voice_mode": "tts",
   "tts_provider": "edge",
   "edge_voice": "id-ID-ArdiNeural",
   "edge_rate": "+0%",
