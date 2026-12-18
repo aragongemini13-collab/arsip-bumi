@@ -158,6 +158,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep12_Amukan_Terbesar_Merapi_dan_Sang_Juru_Kun.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep012"
+  },
+  "13": {
+   "status": "siap_video",
+   "title": "Ketika Danau Toba Menggelapkan Seluruh Bumi",
+   "topic": "Danau Toba: letusan supervulkan 74.000 tahun lalu",
+   "words": 146,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/9",
+   "updated": "2026-12-18 10:15:10"
   }
  }
 }

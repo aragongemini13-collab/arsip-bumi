@@ -1,0 +1,426 @@
+{
+ "ep": 13,
+ "title": "Ketika Danau Toba Menggelapkan Seluruh Bumi",
+ "topic": "Danau Toba: letusan supervulkan 74.000 tahun lalu",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Danau vulkanik terbesar di dunia ini sebenarnya bukan danau biasa. Air tenangnya menenggelamkan kawah bekas letusan terdahsyat di muka Bumi.",
+   "scene": "gunung",
+   "params": {
+    "stage": "tenang",
+    "time": "siang",
+    "setting": "pulau_laut"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Danau Toba, Sumatra Utara",
+   "mood": "misteri",
+   "sfx": [
+    "angin",
+    "burung"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "turis",
+    "count": 2,
+    "action": "menatap",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "meletus",
+   "text": "Jadi begini. Tujuh puluh empat ribu tahun lalu, sebuah gunung raksasa di Sumatra Utara meledak tanpa ampun.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "siang",
+    "setting": "pulau_laut"
+   },
+   "focus": "kawah",
+   "motion": "push",
+   "label": "74.000 Tahun Lalu",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "meletus",
+     "at": 14.0
+    },
+    {
+     "type": "guncang",
+     "at": 15.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "manusia_purba",
+    "count": 3,
+    "action": "panik",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "skala",
+   "text": "Letusannya mencapai skala delapan, memuntahkan dua ribu delapan ratus kilometer kubik batu dan magma pijar.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "VEI 8",
+      "sub": "skala letusan"
+     },
+     {
+      "value": "2.800 km³",
+      "sub": "material magma"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 3.0
+    },
+    {
+     "type": "hitung",
+     "at": 6.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "VEI 8",
+     "sub": "maksimum",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "sebaran_abu",
+   "text": "Lalu, semburan abu vulkanik membubung menutupi langit Samudra Hindia hingga daratan Asia Selatan.",
+   "scene": "peta",
+   "params": {
+    "region": "samudra_hindia"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "Sebaran Abu Vulkanik",
+   "mood": "tegang",
+   "sfx": [
+    "angin",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "asap",
+     "at": 3.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "800 km³",
+     "sub": "abu vulkanik",
+     "at": 4.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Gunung Toba Purba",
+      "lon": 98.88,
+      "lat": 2.68,
+      "at": 2.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 80.0,
+      "lat": 15.0,
+      "at": 11.0
+     }
+    ],
+    "plumes": [
+     {
+      "lon": 98.88,
+      "lat": 2.68,
+      "at": 3.0,
+      "dir": 250.0
+     }
+    ],
+    "areas": []
+   }
+  },
+  {
+   "key": "aliran_awan_pa",
+   "text": "Aliran awan panasnya langsung menimbun daratan Sumatra seluas tiga puluh ribu kilometer persegi.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "Sumatra Purba",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "sorot",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "30.000 km²",
+     "sub": "tertimbun",
+     "at": 8.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Kaldera Toba",
+      "lon": 98.88,
+      "lat": 2.68,
+      "at": 5.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "suhu_turun",
+   "text": "Debu dan belerang menghalangi matahari, mereduksi suhu global hingga lima derajat Celsius.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "-3 s.d. -5 °C",
+      "sub": "suhu global"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 8.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "-5 °C",
+     "sub": "pendinginan global",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "musim_dingin",
+   "text": "Dunia seketika terjebak musim dingin vulkanik bertahun-tahun, menyerupai freezer raksasa yang membekukan kehidupan.",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "Musim Dingin Vulkanik",
+   "mood": "sedih",
+   "sfx": [
+    "salju",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "badai_salju",
+     "at": 5.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "manusia_purba",
+    "count": 2,
+    "action": "diam",
+    "where": "ladang"
+   }
+  },
+  {
+   "key": "penelitian",
+   "text": "Tahun sembilan belas tiga puluh sembilan, geolog Belanda meneliti batu apung dan mengungkap rahasia kaldera ini.",
+   "scene": "ruang",
+   "params": {
+    "variant": "museum",
+    "time": "siang",
+    "board": "VAN BEMMELEN 1939"
+   },
+   "focus": "papan",
+   "motion": "pull",
+   "label": "Riset Geologi 1939",
+   "mood": "kagum",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "papan"
+   }
+  },
+  {
+   "key": "danau_terbentu",
+   "text": "Kantung magma yang ambruk itu terisi air dan berubah menjadi danau raksasa sepanjang seratus kilometer.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "pin1",
+   "motion": "push",
+   "label": "Danau Toba",
+   "mood": "kagum",
+   "sfx": [
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "sorot",
+     "at": 13.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100 km",
+     "sub": "panjang kaldera",
+     "at": 14.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Kaldera Toba (100 ",
+      "lon": 98.88,
+      "lat": 2.68,
+      "at": 13.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 98.88,
+      "lat": 2.68,
+      "at": 14.0
+     }
+    ],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Kini ia tampak tenang, padahal dapur magmanya masih terus mendesak dari kedalaman.",
+   "scene": "gunung",
+   "params": {
+    "stage": "tenang",
+    "time": "sore",
+    "setting": "pulau_laut"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Danau Toba Hari Ini",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "menatap",
+    "where": "desa"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Danau Toba ternyata kawah bekas letusan terdahsyat yang pernah mendinginkan Bumi! 🌋🥶 #arsipbumi #danautoba #sejarahbumi #gunungapi #sains #faktanyata",
+  "instagram": "Danau Toba yang tenang menyimpan jejak bencana terbesar dalam puluhan juta tahun terakhir. Letusan 74.000 tahun lalu melontarkan ribuan kilometer kubik magma dan mengubah iklim dunia.\n\nSimpan dan bagikan cerita sains bumi ini ke temanmu!\n\n#arsipbumi #danautoba #supervolcano #sejarahindonesia #sains",
+  "youtube_title": "Ketika Danau Toba Menggelapkan Seluruh Bumi #shorts",
+  "youtube_description": "Letusan supervulkan Toba sekitar 74.000 tahun lalu memuntahkan ribuan kilometer kubik material dan memicu pendinginan iklim global. Ilustrasi peristiwa nyata. Sumber: Arsip Vulkanologi Indonesia dan Studi Geologi Toba.\n\n#arsipbumi #danautoba #supervolcano"
+ },
+ "thumbnail": {
+  "shot": "meletus",
+  "title": "DANAU TOBA|MELEDAKKAN|DUNIA",
+  "hl": 2,
+  "sub": "Sumatra · 74.000 Tahun Lalu"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gunung_Toba",
+  "https://id.wikipedia.org/wiki/Danau_Toba",
+  "https://id.wikipedia.org/wiki/Daftar_gunung_berapi_di_Indonesia"
+ ],
+ "facts": [
+  {
+   "claim": "Letusan Toba Termuda terjadi sekitar 74.000 tahun lalu dengan indeks letusan maksimum skala 8 VEI.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gunung_Toba",
+    "https://id.wikipedia.org/wiki/Danau_Toba"
+   ]
+  },
+  {
+   "claim": "Letusan memuntahkan setidaknya 2.800 km³ material dan menyebarkan 800 km³ abu vulkanik.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gunung_Toba",
+    "https://id.wikipedia.org/wiki/Danau_Toba"
+   ]
+  },
+  {
+   "claim": "Aliran piroklastik menutupi daratan Sumatra seluas 20.000 hingga 30.000 km².",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gunung_Toba",
+    "https://id.wikipedia.org/wiki/Danau_Toba"
+   ]
+  },
+  {
+   "claim": "Suhu global mengalami pendinginan rata-rata sekitar 3 hingga 5 derajat Celsius.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gunung_Toba",
+    "https://id.wikipedia.org/wiki/Danau_Toba"
+   ]
+  },
+  {
+   "claim": "Danau Toba memiliki panjang sekitar 100 km dan lebar 30 km.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gunung_Toba",
+    "https://id.wikipedia.org/wiki/Danau_Toba"
+   ]
+  }
+ ],
+ "omitted": [
+  "Kedalaman danau dihindari karena ada perbedaan angka antara 505 meter dan 530 meter antar sumber",
+  "Hipotesis kepunahan manusia mutlak (Toba catastrophe) dihindari karena masih diperdebatkan secara ilmiah"
+ ]
+}
