@@ -172,14 +172,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep013"
   },
   "14": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Perangkap Kanal Batavia 1918",
    "topic": "Banjir besar Batavia 1918",
    "words": 145,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/10",
-   "updated": "2026-12-18 20:56:17",
-   "voice_used": "tts"
+   "updated": "2026-12-18 21:11:35",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep14_Perangkap_Kanal_Batavia_1918.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep014"
   }
  }
 }
