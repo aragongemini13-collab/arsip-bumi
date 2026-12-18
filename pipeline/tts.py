@@ -1,5 +1,6 @@
 """Voice-over by TTS (fallback when no MP3 is uploaded to Drive).
-providers: edge (free, Microsoft Edge voices), gemini (Gemini TTS), elevenlabs (needs ELEVENLABS_API_KEY)."""
+providers: edge (free, Microsoft Edge voices), gemini (Gemini TTS), elevenlabs (needs ELEVENLABS_API_KEY).
+If voice/referensi.(wav|mp3|m4a) exists, the TTS is re-voiced into that voice with OpenVoice (clone_voice.py, free)."""
 import base64, os, re, subprocess, requests, wave
 from common import cfg, log, run
 
@@ -45,11 +46,21 @@ def synth(ep, out_dir, provider=None):
     provider = provider or os.environ.get('TTS_PROVIDER') or cfg('tts_provider', 'edge')
     text = script_text(ep); os.makedirs(out_dir, exist_ok=True)
     order = [provider] + [p for p in ('edge', 'gemini') if p != provider]
+    raw = None
     for p in order:
         try:
-            if p == 'edge': return edge(text, os.path.join(out_dir, 'tts.mp3'))
-            if p == 'gemini': return gemini(text, os.path.join(out_dir, 'tts.wav'))
-            if p == 'elevenlabs': return elevenlabs(text, os.path.join(out_dir, 'tts.mp3'))
+            if p == 'edge': raw = edge(text, os.path.join(out_dir, 'tts.mp3'))
+            elif p == 'gemini': raw = gemini(text, os.path.join(out_dir, 'tts.wav'))
+            elif p == 'elevenlabs': raw = elevenlabs(text, os.path.join(out_dir, 'tts.mp3'))
+            if raw: break
         except SystemExit as e: log(f'TTS {p} gagal: {e}; coba berikutnya')
         except Exception as e: log(f'TTS {p} error: {e}; coba berikutnya')
-    raise SystemExit('Semua TTS gagal')
+    if not raw: raise SystemExit('Semua TTS gagal')
+    # free voice cloning (OpenVoice): if voice/referensi.* exists, re-voice the TTS into that timbre
+    import clone_voice
+    if p != 'elevenlabs' and clone_voice.reference():
+        try:
+            return clone_voice.clone(raw, os.path.join(out_dir, 'tts_klon.wav'))
+        except Exception as e: log(f'kloning suara gagal ({e}); pakai suara TTS biasa')
+        except SystemExit as e: log(f'kloning suara dilewati ({e})')
+    return raw

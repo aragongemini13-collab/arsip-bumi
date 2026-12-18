@@ -1,0 +1,36 @@
+name: "5. Uji Suara Kloning"
+# Buat sampel suara klon (OpenVoice, gratis) dari 3 shot pertama sebuah episode, lalu taruh di Release "uji-suara".
+# Referensi = voice/referensi.wav|mp3|m4a (rekaman suaramu sendiri 20-30 detik). Belum ada -> pakai suara demo.
+on:
+  workflow_dispatch:
+    inputs:
+      ep: {description: 'Nomor episode (kosong = terbaru)', required: false, default: ''}
+  push:
+    branches: [main]
+    paths: ['voice/referensi.*']
+permissions:
+  contents: write
+jobs:
+  uji:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/episodes/*/video.mp4
+      - uses: ./.github/actions/setup
+      - name: Buat sampel
+        env:
+          IN_EP: ${{ inputs.ep }}
+        run: python3 pipeline/uji_suara.py ${IN_EP:+--ep "$IN_EP"}
+      - name: Taruh di Release uji-suara
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete uji-suara --yes --cleanup-tag 2>/dev/null || true
+          gh release create uji-suara out/uji_suara/*.mp3 --title "Uji suara kloning" --prerelease \
+            --notes "1_tts_biasa.mp3 = suara TTS asli. 2_suara_klon.mp3 = setelah dikloning ke suara referensi (0_referensi_demo.mp3 kalau voice/referensi belum diupload)."
