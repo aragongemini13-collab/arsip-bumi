@@ -10,7 +10,7 @@ Jumlah kata: 165 (±66 detik)
 | 3 | Akhir pekan itu, tercatat lonjakan sekitar lima ratus gempa vulkanik saat magma merayap naik mendekati kawah. | angka (gelap) |
 | 4 | Tanggal dua puluh lima Oktober, status bahaya dinaikkan ke level tertinggi dengan perintah evakuasi radius sepuluh kilometer. | ruang (ruang_kontrol, siang, STATUS LEVEL 4 AWAS) |
 | 5 | Tapi esok sorenya, kawah meledak dahsyat dan memuntahkan awan panas ke sektor selatan. | gunung (awan_panas, sore, daratan) |
-| 6 | Hari pertama itu merenggut delapan belas jiwa, termasuk sang juru kunci Merapi, Mbah Maridjan, yang tetap bertahan di desanya. | gunung (awan_panas, malam, daratan) |
+| 6 | Hari pertama itu merenggut puluhan jiwa, termasuk sang juru kunci Merapi, Mbah Maridjan, yang tetap bertahan di desanya. | gunung (awan_panas, malam, daratan) |
 | 7 | Letusan terus berlanjut hingga abu tebal membubung enam kilometer dan menutup bandara sejauh tiga puluh kilometer. | bandara (pagi, parkir) |
 | 8 | Seperti botol soda raksasa yang terus dikocok, tekanan magma Merapi dua ribu sepuluh melepaskan energi terbesar dalam kurun waktu satu abad. | gunung (meletus, siang, daratan) |
 | 9 | Bencana dahsyat ini akhirnya memaksa lebih dari tiga ratus ribu warga mengungsi demi keselamatan bersama. | angka (gelap) |

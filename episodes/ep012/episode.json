@@ -167,7 +167,7 @@
   },
   {
    "key": "mbah_maridjan",
-   "text": "Hari pertama itu merenggut delapan belas jiwa, termasuk sang juru kunci Merapi, Mbah Maridjan, yang tetap bertahan di desanya.",
+   "text": "Hari pertama itu merenggut puluhan jiwa, termasuk sang juru kunci Merapi, Mbah Maridjan, yang tetap bertahan di desanya.",
    "scene": "gunung",
    "params": {
     "stage": "awan_panas",
@@ -190,7 +190,7 @@
    ],
    "signs": [
     {
-     "text": "18 JIWA",
+     "text": "PULUHAN KORBAN JIWA",
      "sub": "hari pertama",
      "at": 5.0
     }
@@ -356,7 +356,7 @@
    ]
   },
   {
-   "claim": "Letusan eksplosif pertama terjadi pada 26 Oktober 2010 pukul 17.02 WIB dan menewaskan 18 orang termasuk Mbah Maridjan",
+   "claim": "Letusan eksplosif pertama terjadi pada 26 Oktober 2010 pukul 17.02 WIB dan menewaskan puluhan orang (laporan awal 18, lalu ≥25–37) termasuk Mbah Maridjan",
    "sources": [
     "https://id.wikipedia.org/wiki/Letusan_Merapi_2010",
     "https://en.wikipedia.org/wiki/2010_eruptions_of_Mount_Merapi"
