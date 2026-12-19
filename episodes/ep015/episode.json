@@ -1,0 +1,286 @@
+{
+ "ep": 15,
+ "title": "Kisah Remah Debu yang Menjadi Bumi",
+ "topic": "Teori nebula: lahirnya Matahari dan Bumi dari awan debu 4,6 miliar tahun lalu",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Seluruh samudra luas, bebatuan gunung, bahkan tubuh kita hanyalah remah debu buangan antariksa.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "samudra",
+    "state": "sekarang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Bumi Hari Ini",
+   "mood": "misteri",
+   "sfx": [
+    "angin",
+    "laut"
+   ],
+   "events": [],
+   "signs": []
+  },
+  {
+   "key": "runtuh",
+   "text": "Jadi begini. Sekitar empat koma enam miliar tahun lalu, awan molekuler raksasa di ruang angkasa mendadak runtuh oleh gravitasi.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula",
+    "state": "pangea"
+   },
+   "focus": "langit",
+   "motion": "pull",
+   "label": "Nebula Purba · 4,6 Miliar Tahun Lalu",
+   "mood": "purba",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "4,6 Miliar Thn",
+     "sub": "runtuhnya nebula",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "key": "pusaran",
+   "text": "Materi awan dingin itu terpelintir dan berputar makin kencang, menyerupai pusaran air yang luar biasa dahsyat.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula",
+    "state": "pangea"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": []
+  },
+  {
+   "key": "matahari_lahir",
+   "text": "Di bagian inti, tekanan dahsyat memicu fusi nuklir dan melahirkan bola api raksasa bernama Matahari.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula",
+    "state": "pangea"
+   },
+   "focus": "objek",
+   "motion": "push",
+   "label": "Kelahiran Sang Surya",
+   "mood": "epik",
+   "sfx": [
+    "api",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "nyala",
+     "at": 9.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "kerakusan",
+   "text": "Tapi kerakusan sang bintang baru ini nyaris menyedot habis seluruh materi awan tanpa sisa.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Matahari Lahir",
+      "icon": "matahari"
+     },
+     {
+      "title": "Remah Piringan",
+      "icon": "panah"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 1.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "panel1"
+   }
+  },
+  {
+   "key": "cakram",
+   "text": "Materi yang tertinggal kemudian memipih menjadi cakram piringan debu tipis yang terus berputar mengelilinginya.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula",
+    "state": "pangea"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Cakram Protoplanet",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": []
+  },
+  {
+   "key": "akresi",
+   "text": "Dalam piringan itu, butiran debu saling bertumbukan dan melebur menjadi batuan serta planet padat.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "akresi",
+    "state": "pangea"
+   },
+   "focus": "dekat",
+   "motion": "push",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "tabrakan",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "bumi_lahir",
+   "text": "Sekitar empat koma lima miliar tahun lalu, gumpalan debu sisa itulah yang akhirnya membentuk Bumi kita.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "akresi",
+    "state": "pangea"
+   },
+   "focus": "objek",
+   "motion": "orbit",
+   "label": "Bumi Purba Terbentuk",
+   "mood": "kagum",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "4,54 Miliar Thn",
+     "sub": "kelahiran bumi",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "key": "analogi",
+   "text": "Kita hanyalah remah roti kecil yang tercecer dari meja makan sang surya.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "samudra",
+    "state": "sekarang"
+   },
+   "focus": "dekat",
+   "motion": "push",
+   "label": "",
+   "mood": "tenang",
+   "sfx": [
+    "angin",
+    "laut"
+   ],
+   "events": [],
+   "signs": []
+  },
+  {
+   "key": "twist",
+   "text": "Namun lima miliar tahun lagi, sang induk akan mengembang dan menelan kembali remah-remah ini.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "nebula",
+    "state": "pangea"
+   },
+   "focus": "objek",
+   "motion": "pull",
+   "label": "Masa Depan Matahari",
+   "mood": "misteri",
+   "sfx": [
+    "api",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "nyala",
+     "at": 8.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "+5 Miliar Thn",
+     "sub": "raksasa merah",
+     "at": 1.0
+    }
+   ]
+  }
+ ],
+ "captions": {
+  "tiktok": "Kita semua ternyata cuma remah debu sisa kelahiran Matahari. #arsipbumi #sains #luarangkasa #bumi #sejarahbumi #tatasurya",
+  "instagram": "Seluruh samudra, benua, dan tubuh kita berawal dari remah debu buangan antariksa. Sekitar 4,6 miliar tahun lalu, awan nebula runtuh membentuk Matahari dan menyisakan cakram tipis yang akhirnya memadat jadi Bumi. Simpan video ini dan bagikan ke temanmu! #arsipbumi #astronomi #sainsbumi #sejarahalam",
+  "youtube_title": "Bumi Cuma Remah Debu Buangan Matahari? #shorts",
+  "youtube_description": "Tata Surya lahir dari keruntuhan awan molekuler raksasa 4,6 miliar tahun lalu, menyisakan debu tipis yang menjadi Bumi. Ilustrasi peristiwa nyata. Sumber: Ensiklopedia Sains & Sejarah Tata Surya. #arsipbumi #sains #tatasurya"
+ },
+ "thumbnail": {
+  "shot": "matahari_lahir",
+  "title": "BUMI HANYALAH|REMAH BUANGAN|MATAHARI",
+  "hl": 2,
+  "sub": "Tata Surya · 4,6 Miliar Tahun Lalu"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Matahari",
+  "https://id.wikipedia.org/wiki/Pembentukan_dan_evolusi_Tata_Surya"
+ ],
+ "facts": [
+  {
+   "claim": "Tata Surya dan Matahari terbentuk sekitar 4,6 miliar tahun lalu dari peristiwa keruntuhan gravitasi di dalam awan molekuler besar.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Matahari",
+    "https://id.wikipedia.org/wiki/Pembentukan_dan_evolusi_Tata_Surya"
+   ]
+  },
+  {
+   "claim": "Sebagian besar massa nebula terkumpul di pusat membentuk Matahari, sedangkan sisanya memipih menjadi cakram protoplanet yang membentuk planet-planet.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Matahari",
+    "https://id.wikipedia.org/wiki/Pembentukan_dan_evolusi_Tata_Surya"
+   ]
+  },
+  {
+   "claim": "Matahari akan mengembang menjadi raksasa merah dalam waktu sekitar 5 miliar tahun mendatang sebelum melepaskan lapisan luarnya.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Matahari",
+    "https://id.wikipedia.org/wiki/Pembentukan_dan_evolusi_Tata_Surya"
+   ]
+  }
+ ],
+ "omitted": [
+  "perbedaan rentang waktu matahari menjadi raksasa merah (4-7 miliar tahun vs 5 miliar tahun): digunakan versi umum 5 miliar tahun",
+  "angka persentase presisi massa matahari 99,86% hanya didukung 1 sumber, dinarasikan secara kualitatif sebagai hampir seluruh materi awan"
+ ]
+}

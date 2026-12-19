@@ -190,6 +190,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep14_Perangkap_Kanal_Batavia_1918.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep014"
+  },
+  "15": {
+   "status": "siap_video",
+   "title": "Kisah Remah Debu yang Menjadi Bumi",
+   "topic": "Teori nebula: lahirnya Matahari dan Bumi dari awan debu 4,6 miliar tahun lalu",
+   "words": 147,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/12",
+   "updated": "2026-12-19 10:01:22"
   }
  }
 }
