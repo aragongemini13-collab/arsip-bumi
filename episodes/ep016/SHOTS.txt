@@ -1,0 +1,10 @@
+hook | Air laut di seluruh planet pernah memanas hebat hingga menyentuh empat puluh derajat Celsius.
+latar | Jadi begini. Dua ratus lima puluh dua juta tahun lalu, Bumi nyaris kehilangan seluruh kehidupannya.
+erupsi | Di wilayah utara benua Pangea, letusan raksasa Siberia Traps memuntahkan lava selama dua juta tahun.
+darat | Suhu daratan melonjak ekstrem dan membunuh tujuh puluh persen spesies hewan bertulang belakang di darat.
+pembalikan | Tapi, bencana yang jauh lebih mengerikan justru bangkit dari kedalaman samudra Panthalassa.
+metana | Lautan yang memanas mencairkan endapan es metana beku di dasar samudra purba.
+efek_metana | Uap gas metana raksasa ini memicu pemanasan global susulan dua puluh kali lipat lebih dahsyat.
+angka_musnah | Bumi terasa seperti panci presto raksasa, memusnahkan sembilan puluh enam persen seluruh penghuni lautan.
+pemulihan | Ekosistem dunia runtuh dan membutuhkan waktu hingga sepuluh juta tahun lamanya untuk pulih.
+twist | Namun tanpa kiamat purba ini, dinosaurus tidak akan pernah punya panggung untuk menguasai dunia.

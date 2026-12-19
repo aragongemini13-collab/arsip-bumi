@@ -202,6 +202,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep15_Kisah_Remah_Debu_yang_Menjadi_Bumi.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep015"
+  },
+  "16": {
+   "status": "siap_video",
+   "title": "Ketika Lautan Memanas dan Dunia Nyaris Berakhir",
+   "topic": "Kepunahan Permian 252 juta tahun lalu, Great Dying yang membunuh 90 persen kehidupan",
+   "words": 139,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/13",
+   "updated": "2026-12-19 20:30:51"
   }
  }
 }

@@ -1,0 +1,385 @@
+{
+ "ep": 16,
+ "title": "Ketika Lautan Memanas dan Dunia Nyaris Berakhir",
+ "topic": "Kepunahan Permian 252 juta tahun lalu, Great Dying yang membunuh 90 persen kehidupan",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Air laut di seluruh planet pernah memanas hebat hingga menyentuh empat puluh derajat Celsius.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "samudra",
+    "state": "pangea"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Samudra Purba",
+   "mood": "misteri",
+   "sfx": [
+    "laut",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 9.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "40°C",
+     "sub": "suhu samudra",
+     "at": 9.0
+    }
+   ]
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Dua ratus lima puluh dua juta tahun lalu, Bumi nyaris kehilangan seluruh kehidupannya.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "pangea",
+    "state": "pangea"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "label": "252 Juta Tahun Lalu",
+   "mood": "purba",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "252 Ma",
+     "sub": "batas permian-trias",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "key": "erupsi",
+   "text": "Di wilayah utara benua Pangea, letusan raksasa Siberia Traps memuntahkan lava selama dua juta tahun.",
+   "scene": "peta",
+   "params": {
+    "region": "dunia"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "Siberian Traps, Pangea",
+   "mood": "tegang",
+   "sfx": [
+    "ledakan",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Siberian Traps",
+      "lon": 88.0,
+      "lat": 67.0,
+      "at": 7.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [
+     {
+      "lon": 88.0,
+      "lat": 67.0,
+      "at": 9.0,
+      "dir": 250.0
+     }
+    ],
+    "areas": []
+   }
+  },
+  {
+   "key": "darat",
+   "text": "Suhu daratan melonjak ekstrem dan membunuh tujuh puluh persen spesies hewan bertulang belakang di darat.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "trias",
+    "time": "siang",
+    "state": "setelah",
+    "kawanan": "campuran"
+   },
+   "focus": "dino",
+   "motion": "push",
+   "label": "Daratan Pangea",
+   "mood": "sedih",
+   "sfx": [
+    "angin",
+    "api"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "70%",
+     "sub": "hewan darat punah",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "pembalikan",
+   "text": "Tapi, bencana yang jauh lebih mengerikan justru bangkit dari kedalaman samudra Panthalassa.",
+   "scene": "bumi_purba",
+   "params": {
+    "tahap": "samudra",
+    "state": "pangea"
+   },
+   "focus": "dekat",
+   "motion": "pull",
+   "label": "Samudra Panthalassa",
+   "mood": "tegang",
+   "sfx": [
+    "laut",
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": []
+  },
+  {
+   "key": "metana",
+   "text": "Lautan yang memanas mencairkan endapan es metana beku di dasar samudra purba.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Es Metana Cair",
+      "icon": "salju"
+     },
+     {
+      "title": "Gas Menguap",
+      "icon": "angin"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel1",
+   "motion": "pan",
+   "label": "Dasar Laut Panthalassa",
+   "mood": "misteri",
+   "sfx": [
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "efek_metana",
+   "text": "Uap gas metana raksasa ini memicu pemanasan global susulan dua puluh kali lipat lebih dahsyat.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Erupsi Vulkanik",
+      "icon": "gunung"
+     },
+     {
+      "title": "20x Lebih Panas",
+      "icon": "termometer"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel2",
+   "motion": "push",
+   "label": "Pemanasan Ekstrem",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "panel",
+     "at": 8.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "20x",
+     "sub": "lebih kuat",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "angka_musnah",
+   "text": "Bumi terasa seperti panci presto raksasa, memusnahkan sembilan puluh enam persen seluruh penghuni lautan.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "96%",
+      "sub": "spesies laut"
+     },
+     {
+      "value": "70%",
+      "sub": "hewan darat"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "angka1",
+   "motion": "push",
+   "label": "The Great Dying",
+   "mood": "bencana",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 7.0
+    },
+    {
+     "type": "redup",
+     "at": 11.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "pemulihan",
+   "text": "Ekosistem dunia runtuh dan membutuhkan waktu hingga sepuluh juta tahun lamanya untuk pulih.",
+   "scene": "garis_waktu",
+   "params": {
+    "years": [
+     "252 Jt Lalu",
+     "242 Jt Lalu"
+    ],
+    "time": "siang"
+   },
+   "focus": "akhir",
+   "motion": "pan",
+   "label": "Fase Pemulihan",
+   "mood": "harapan",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "tahun",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 Juta Thn",
+     "sub": "masa pemulihan",
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "key": "twist",
+   "text": "Namun tanpa kiamat purba ini, dinosaurus tidak akan pernah punya panggung untuk menguasai dunia.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "trias",
+    "time": "pagi",
+    "state": "normal",
+    "kawanan": "campuran"
+   },
+   "focus": "dino",
+   "motion": "rise",
+   "label": "Awal Era Dinosaurus",
+   "mood": "epik",
+   "sfx": [
+    "raungan",
+    "burung"
+   ],
+   "events": [
+    {
+     "type": "raungan",
+     "at": 5.0
+    }
+   ],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Ketika air laut mendidih hingga 40°C dan 96% kehidupan musnah tanpa asteroid. #arsipbumi #sejarahbumi #kepunahanmasal #permian #sains #faktadunia",
+  "instagram": "Bumi pernah hampir mati total dua ratus lima puluh dua juta tahun lalu. Bukan karena hantaman asteroid, melainkan rantai bencana Siberian Traps dan ledakan gas metana dasar laut yang mendidihkan samudra. Tanpa peristiwa mengerikan ini, zaman dinosaurus mungkin tak pernah ada. Simpan dan bagikan kisah ini! #arsipbumi #sejarahbumi #paleontologi #dinosaurus #sainsbumi",
+  "youtube_title": "Saat 96% Kehidupan di Bumi Lenyap Seketika #shorts",
+  "youtube_description": "Peristiwa Kepunahan Permian dua ratus lima puluh dua juta tahun lalu adalah bencana terburuk sepanjang sejarah planet Bumi. Ilustrasi peristiwa nyata. Sumber: id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias dan id.wikipedia.org/wiki/Sejarah_kehidupan #arsipbumi #sejarah #sains"
+ },
+ "thumbnail": {
+  "shot": "erupsi",
+  "title": "BUMI HAMPIR MATI|LAUT MENDIDIH|96% LENYAP",
+  "hl": 3,
+  "sub": "Pangea · 252 Juta Tahun Lalu"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Sejarah_kehidupan",
+  "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias",
+  "https://id.wikipedia.org/wiki/Kepunahan"
+ ],
+ "facts": [
+  {
+   "claim": "Peristiwa kepunahan Perm-Trias terjadi sekitar 252 juta tahun lalu dan menjadi penanda batas geologis penting.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Sejarah_kehidupan",
+    "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias"
+   ]
+  },
+  {
+   "claim": "Lebih dari 99 persen spesies yang pernah ada di Bumi telah mengalami kepunahan.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Sejarah_kehidupan",
+    "https://id.wikipedia.org/wiki/Kepunahan"
+   ]
+  },
+  {
+   "claim": "Kepunahan memusnahkan sekitar 95 hingga 96 persen seluruh spesies laut.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias"
+   ]
+  },
+  {
+   "claim": "Sekitar 70 persen spesies vertebrata darat punah akibat cuaca ekstrem.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias"
+   ]
+  },
+  {
+   "claim": "Suhu air laut melonjak hingga mencapai 40 derajat Celsius.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias"
+   ]
+  },
+  {
+   "claim": "Penguapan es metana memicu pemanasan global susulan hingga 20 kali lebih kuat dibanding erupsi Siberian Traps itu sendiri.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias"
+   ]
+  },
+  {
+   "claim": "Pemulihan keanekaragaman hayati Bumi pascabencana membutuhkan waktu sekitar 8 hingga 10 juta tahun.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Peristiwa_kepunahan_Perm–Trias"
+   ]
+  }
+ ],
+ "omitted": [
+  "Tipografi 20 juta tahun silam pada Sejarah Kehidupan diabaikan karena jelas salah ketik dari 250 atau 252 Ma",
+  "Rentang kepunahan laut 95-96% disederhanakan ke angka paling umum 96%"
+ ]
+}
