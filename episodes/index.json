@@ -157,7 +157,15 @@
    "updated": "2026-12-18 08:49:02",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep12_Amukan_Terbesar_Merapi_dan_Sang_Juru_Kun.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep012"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep012",
+   "diposting": {
+    "waktu": "2026-12-19 12:00 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=YoHteEX344U"
+    }
+   }
   },
   "13": {
    "status": "selesai",
