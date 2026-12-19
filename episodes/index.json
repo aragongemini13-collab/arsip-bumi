@@ -204,14 +204,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep015"
   },
   "16": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Ketika Lautan Memanas dan Dunia Nyaris Berakhir",
    "topic": "Kepunahan Permian 252 juta tahun lalu, Great Dying yang membunuh 90 persen kehidupan",
    "words": 139,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/13",
-   "updated": "2026-12-19 20:53:17",
-   "voice_used": "tts"
+   "updated": "2026-12-19 21:06:17",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep16_Ketika_Lautan_Memanas_dan_Dunia_Nyaris_B.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep016"
   }
  }
 }
