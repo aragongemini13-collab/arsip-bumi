@@ -224,13 +224,14 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep016"
   },
   "17": {
-   "status": "siap_video",
+   "status": "dirender",
    "title": "Dua Gempa Beruntun Pengguncang Ranah Minang",
    "topic": "Gempa Padang 2009",
    "words": 138,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/15",
-   "updated": "2026-12-20 09:59:07"
+   "updated": "2026-12-20 10:52:48",
+   "voice_used": "tts"
   }
  }
 }
