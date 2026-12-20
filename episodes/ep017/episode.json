@@ -1,0 +1,392 @@
+{
+ "ep": 17,
+ "title": "Dua Gempa Beruntun Pengguncang Ranah Minang",
+ "topic": "Gempa Padang 2009",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Dua gempa besar mengguncang Sumatera Barat dalam selang waktu kurang dari sehari, di dua patahan yang berbeda.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Sumatera Barat, 2009",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Gempa Pertama",
+      "lon": 99.65,
+      "lat": -0.84,
+      "at": 1.0
+     },
+     {
+      "name": "Gempa Kedua",
+      "lon": 101.55,
+      "lat": -2.35,
+      "at": 14.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 99.65,
+      "lat": -0.84,
+      "at": 2.0
+     },
+     {
+      "lon": 101.55,
+      "lat": -2.35,
+      "at": 15.0
+     }
+    ],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Tiga puluh September dua ribu sembilan sore, gempa magnitudo tujuh koma enam mengguncang lepas pantai Padang.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "sore",
+    "weather": "cerah",
+    "state": "gempa"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "Padang · 30 September 2009",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "sirene"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 10.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "M 7,6",
+     "sub": "lepas pantai Padang",
+     "at": 10.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 4,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "bandara",
+   "text": "Getarannya terasa hingga negeri tetangga, memutus aliran listrik, dan merusak atap bandara sepanjang seratus meter.",
+   "scene": "bandara",
+   "params": {
+    "time": "sore",
+    "action": "parkir"
+   },
+   "focus": "terminal",
+   "motion": "pan",
+   "label": "Bandara Internasional Minangkabau",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100 M",
+     "sub": "atap rusak",
+     "at": 13.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "panik",
+    "where": "terminal"
+   }
+  },
+  {
+   "key": "kerusakan",
+   "text": "Lebih dari seratus tiga puluh lima ribu rumah rusak berat di berbagai penjuru wilayah.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "malam",
+    "weather": "mendung",
+    "state": "padam"
+   },
+   "focus": "gedung",
+   "motion": "drop",
+   "label": "Kota Padang & Pariaman",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "lampu_mati",
+     "at": 8.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "135.448",
+     "sub": "rumah rusak berat",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "menatap",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "korban",
+   "text": "Duka mendalam menyelimuti saat lebih dari seribu seratus jiwa dinyatakan meninggal dunia.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "1.117",
+      "sub": "korban jiwa"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Duka Korban Bencana",
+   "mood": "sedih",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 5.0
+    },
+    {
+     "type": "redup",
+     "at": 9.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "susulan",
+   "text": "Tapi belum genap dua puluh empat jam, tanah kembali berguncang keras.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "state": "gempa"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "1 Oktober 2009",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 8.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "<24 JAM",
+     "sub": "gempa kedua",
+     "at": 4.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "patahan_kedua",
+   "text": "Pagi berikutnya, gempa magnitudo enam koma delapan mendadak muncul jauh di daratan Patahan Semangko.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "pin1",
+   "motion": "push",
+   "label": "Dekat Sungaipenuh",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 5.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "M 6,8",
+     "sub": "Patahan Semangko",
+     "at": 5.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Sungaipenuh",
+      "lon": 101.55,
+      "lat": -2.35,
+      "at": 4.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 101.55,
+      "lat": -2.35,
+      "at": 5.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "1 OKT 2009"
+   }
+  },
+  {
+   "key": "analogi",
+   "text": "Bumi kita bekerja bagai rangkaian kartu domino yang saling bertumpu.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Subduksi Laut",
+      "icon": "gempa"
+     },
+     {
+      "title": "Tekanan Pindah",
+      "icon": "panah"
+     },
+     {
+      "title": "Patahan Darat",
+      "icon": "bukit"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "Mekanisme Tektonik",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "penjelasan",
+   "text": "Gesekan Lempeng Indo-Australia yang terlepas di palung laut langsung mengalihkan bebannya ke rekahan terdekat.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Zona Subduksi Sunda",
+   "mood": "kagum",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 99.65,
+      "lat": -0.84,
+      "at": 6.0
+     },
+     {
+      "lon": 101.55,
+      "lat": -2.35,
+      "at": 12.0
+     }
+    ],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Energi bumi tidak pernah benar-benar lenyap, ia hanya berpindah mencari titik terlemah berikutnya.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "Arsip Bumi #17",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Kurang dari 24 jam, dua gempa besar guncang Sumatera di dua patahan berbeda. Mengapa lempeng bumi saling memicu? #arsipbumi #sejarah #gempa #sains #sumbar",
+  "instagram": "Dua gempa kuat mengguncang Sumatera Barat dalam rentang kurang dari dua puluh empat jam pada musim gugur 2009. Bukan di titik yang sama, melainkan berpindah dari palung laut dalam langsung ke patahan darat. Simpan video ini dan bagikan untuk terus mengingat dinamika bumi kita! #arsipbumi #sejarahindonesia #mitigasibencana #gempapadang2009",
+  "youtube_title": "Dua Gempa Beruntun Pengguncang Sumatera Barat 2009 #shorts",
+  "youtube_description": "Gempa bumi Padang 2009 menunjukkan bagaimana pelepasan energi di lempeng subduksi dapat memicu tekanan pada patahan darat dalam hitungan jam. Ilustrasi peristiwa nyata. Sumber: BNPB dan Catatan Seismik Sumatera 2009. #arsipbumi #gempa #sains"
+ },
+ "thumbnail": {
+  "shot": "latar",
+  "title": "DUA GEMPA|DALAM SEHARI|RANAH MINANG",
+  "hl": 1,
+  "sub": "Sumatera Barat · 2009"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gempa_bumi_Sumatra_Barat_2009",
+  "https://id.wikipedia.org/wiki/Gempa_bumi_dan_tsunami_Samudra_Hindia_2004"
+ ],
+ "facts": [
+  {
+   "claim": "Pelepasan energi pada zona subduksi Mentawai memindahkan akumulasi tekanan tektonik ke patahan di sekitarnya sejak gempa Samudra Hindia 2004.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Sumatra_Barat_2009",
+    "https://id.wikipedia.org/wiki/Gempa_bumi_dan_tsunami_Samudra_Hindia_2004"
+   ]
+  }
+ ],
+ "omitted": [
+  "perbedaan rincian korban meninggal antara BNPB (1.115 jiwa) dan Satkorlak PB (1.117 jiwa), dipilih angka umum Satkorlak PB 1.117 jiwa",
+  "penyebutan kerusakan grafis tubuh korban dihindari demi menghormati para penyintas dan keluarga",
+  "pengalihan dana hibah masjid dihindari agar fokus penuh pada sains dinamika kebumian"
+ ]
+}
