@@ -1,0 +1,413 @@
+{
+ "ep": 18,
+ "title": "Kapal Raksasa di Tengah Kota",
+ "topic": "Tsunami Aceh 2004: kapal PLTD Apung terdampar di tengah kota",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sebuah kapal baja seberat dua ribu enam ratus ton mendarat di tengah permukiman warga.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "Banda Aceh",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "2.600 TON",
+     "sub": "bobot kapal",
+     "at": 7.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "menatap",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Tahun dua ribu tiga, kapal pembangkit listrik ini tiba di Aceh untuk memasok listrik warga.",
+   "scene": "pelabuhan",
+   "params": {
+    "era": "modern",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "kapal",
+   "motion": "travel",
+   "label": "Pelabuhan Ulee Lheue, 2003",
+   "mood": "tenang",
+   "sfx": [
+    "laut",
+    "mesin"
+   ],
+   "focus2": "dermaga",
+   "travel_at": 8.0,
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "pekerja",
+    "count": 2,
+    "action": "diam",
+    "where": "dermaga"
+   }
+  },
+  {
+   "key": "gempa",
+   "text": "Minggu, dua puluh enam Desember dua ribu empat, gempa sembilan koma dua skala Richter mengguncang samudra.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "26 Desember 2004",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 11.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,2 SR",
+     "sub": "kekuatan gempa",
+     "at": 9.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Samudra Hindia",
+      "lon": 95.3,
+      "lat": 5.4,
+      "at": 13.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 95.3,
+      "lat": 5.4,
+      "at": 14.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "26 DES 2004"
+   }
+  },
+  {
+   "key": "tsunami_datang",
+   "text": "Air laut terangkat membentuk tsunami dahsyat yang menyapu pesisir.",
+   "scene": "laut",
+   "params": {
+    "vessel": "kapal_modern",
+    "time": "pagi",
+    "weather": "badai",
+    "hazard": "tsunami"
+   },
+   "focus": "kapal",
+   "motion": "rise",
+   "label": "Pesisir Aceh, 08.45 WIB",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "kru",
+    "count": 1,
+    "action": "panik",
+    "where": "dek"
+   }
+  },
+  {
+   "key": "pembalikan",
+   "text": "Lalu, kapal raksasa ini terangkat dan terseret gelombang hingga jauh ke daratan.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "pagi",
+    "weather": "badai",
+    "state": "banjir"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "banjir",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "lari",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "peta_pendarata",
+   "text": "Gelombang membawanya masuk ke pemukiman warga di Banda Aceh.",
+   "scene": "peta",
+   "params": {
+    "region": "sumatra"
+   },
+   "focus": "pin1",
+   "motion": "push",
+   "label": "Banda Aceh",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "rute",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Punge Blang Cut",
+      "lon": 95.31,
+      "lat": 5.54,
+      "at": 6.0
+     }
+    ],
+    "routes": [
+     {
+      "from": [
+       95.28,
+       5.56
+      ],
+      "to": [
+       95.31,
+       5.54
+      ],
+      "at": 3.0,
+      "until": 9,
+      "icon": "kapal"
+     }
+    ],
+    "rings": [],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "kehancuran_kot",
+   "text": "Bencana ini meremukkan lebih dari enam puluh persen bangunan di seluruh kota.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": ">60%",
+      "sub": "bangunan kota hancur"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 4.0
+    },
+    {
+     "type": "redup",
+     "at": 8.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "penjelasan_sai",
+   "text": "Kerapatan air laut memberi daya apung luar biasa, membuat kapal baja raksasa hanyut seringan perahu kertas.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Daya Apung",
+      "icon": "air"
+     },
+     {
+      "title": "Arus Tsunami",
+      "icon": "kapal"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel1",
+   "motion": "travel",
+   "label": "",
+   "mood": "kagum",
+   "sfx": [],
+   "focus2": "panel2",
+   "travel_at": 8.0,
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "panel1"
+   }
+  },
+  {
+   "key": "museum",
+   "text": "Tahun dua ribu dua belas, pemerintah dan warga meresmikan kapal ini menjadi museum edukasi.",
+   "scene": "ruang",
+   "params": {
+    "variant": "museum",
+    "time": "siang",
+    "board": "MUSEUM PLTD APUNG"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Museum PLTD Apung",
+   "mood": "harapan",
+   "sfx": [
+    "langkah"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "2012",
+     "sub": "peresmian museum",
+     "at": 4.0
+    }
+   ],
+   "people": {
+    "type": "pelajar",
+    "count": 3,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Pembangkit cahaya itu kini membeku di daratan, mengabadikan dahsyatnya kekuatan alam semesta.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "gedung",
+   "motion": "pull",
+   "label": "Monumen PLTD Apung",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "diam",
+    "where": "jalan"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Kapal pembangkit 2.600 ton terseret tsunami ke tengah permukiman warga Banda Aceh. #arsipbumi #tsunamiaceh #sejarah #sains #bumi #edukasi",
+  "instagram": "Sebuah kapal baja raksasa seberat 2.600 ton terseret gelombang dahsyat hingga mendarat di tengah permukiman Banda Aceh pada 26 Desember 2004. Simak bukti nyata dahsyatnya kekuatan alam bumi kita. Simpan dan bagikan cerita ini! #arsipbumi #tsunamiaceh #bencanaalam #sejarahindonesia #edukasi",
+  "youtube_title": "Kapal 2.600 Ton Terdampar di Tengah Kota Banda Aceh #shorts",
+  "youtube_description": "Kisah nyata kapal PLTD Apung seberat 2.600 ton yang terhempas tsunami Aceh 2004 ke tengah pemukiman warga. Ilustrasi peristiwa nyata. Sumber: Arsip Museum Kapal PLTD Apung Aceh dan data geografi Banda Aceh. #arsipbumi #tsunamiaceh #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "KAPAL RAKSASA|MENDARAT DI|TENGAH KOTA",
+  "hl": 2,
+  "sub": "Banda Aceh · 2004"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Museum_Kapal_PLTD_Apung_Aceh",
+  "https://id.wikipedia.org/wiki/PLTD_Apung",
+  "https://id.wikipedia.org/wiki/Kota_Banda_Aceh",
+  "https://en.wikipedia.org/wiki/Banda_Aceh"
+ ],
+ "facts": [
+  {
+   "claim": "Kapal PLTD Apung memiliki bobot sekitar 2.600 ton.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Museum_Kapal_PLTD_Apung_Aceh",
+    "https://id.wikipedia.org/wiki/PLTD_Apung"
+   ]
+  },
+  {
+   "claim": "Bencana tsunami terjadi pada 26 Desember 2004.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Museum_Kapal_PLTD_Apung_Aceh",
+    "https://id.wikipedia.org/wiki/Kota_Banda_Aceh"
+   ]
+  },
+  {
+   "claim": "Gempa Samudra Hindia berkekuatan 9,2 Skala Richter.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Kota_Banda_Aceh",
+    "https://en.wikipedia.org/wiki/Banda_Aceh"
+   ]
+  },
+  {
+   "claim": "Tsunami menghancurkan lebih dari 60% bangunan di Kota Banda Aceh.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Kota_Banda_Aceh",
+    "https://en.wikipedia.org/wiki/Banda_Aceh"
+   ]
+  },
+  {
+   "claim": "Peresmian museum dan renovasi kapal dimulai pada tahun 2012.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Museum_Kapal_PLTD_Apung_Aceh",
+    "https://id.wikipedia.org/wiki/PLTD_Apung"
+   ]
+  }
+ ],
+ "omitted": [
+  "Jarak tempuh pasti terseretnya kapal (5 km vs 2,4 km) dihindari karena perbedaan acuan pengukuran antar sumber, diganti penjelasan kualitatif jauh ke daratan",
+  "Angka pasti korban jiwa yang bervariasi antar sumber dihindari demi penghormatan dan akurasi"
+ ]
+}
