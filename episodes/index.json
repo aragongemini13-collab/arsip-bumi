@@ -236,13 +236,14 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep017"
   },
   "18": {
-   "status": "siap_video",
+   "status": "dirender",
    "title": "Kapal Raksasa di Tengah Kota",
    "topic": "Tsunami Aceh 2004: kapal PLTD Apung terdampar di tengah kota",
    "words": 131,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/16",
-   "updated": "2026-12-20 20:47:44"
+   "updated": "2026-12-20 21:13:07",
+   "voice_used": "tts"
   }
  }
 }
