@@ -177,7 +177,15 @@
    "updated": "2026-12-18 11:17:11",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep13_Ketika_Danau_Toba_Menggelapkan_Seluruh_B.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep013"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep013",
+   "diposting": {
+    "waktu": "2026-12-20 12:00 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=pF-6Ez_McYA"
+    }
+   }
   },
   "14": {
    "status": "selesai",
