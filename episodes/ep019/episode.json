@@ -1,0 +1,356 @@
+{
+ "ep": 19,
+ "title": "Getaran Agar-Agar di Bawah Bantul",
+ "topic": "Gempa Yogyakarta 2006",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Ribuan rumah warga roboh serentak saat warganya masih terlelap pagi.",
+   "scene": "ruang",
+   "params": {
+    "variant": "rumah",
+    "time": "siang",
+    "board": ""
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Yogyakarta, 2006",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 3.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "panik",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "konteks",
+   "text": "Jadi begini. Sabtu pagi dua puluh tujuh Mei dua ribu enam, gempa dangkal mengguncang Yogyakarta.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "27 Mei 2006",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 12.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Episentrum Gempa",
+      "lon": 110.32,
+      "lat": -8.03,
+      "at": 11.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 110.32,
+      "lat": -8.03,
+      "at": 12.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "27 MEI 2006"
+   }
+  },
+  {
+   "key": "wilayah",
+   "text": "Episentrumnya berada di selatan Bantul, mengguncang sebelas kabupaten berpenduduk padat.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Pundong, Bantul",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [],
+   "signs": [
+    {
+     "text": "11 KABUPATEN",
+     "sub": "terdampak guncangan",
+     "at": 6.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Bantul",
+      "lon": 110.354,
+      "lat": -7.9625,
+      "at": 4.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 110.354,
+      "lat": -7.9625,
+      "at": 5.0
+     }
+    ],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "korban",
+   "text": "Padahal magnitudonya hanya sekitar enam, tapi merenggut lebih dari lima ribu tujuh ratus jiwa.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "M 5.9",
+      "sub": "kekuatan gempa"
+     },
+     {
+      "value": ">5.700",
+      "sub": "korban jiwa"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Dampak Korban",
+   "mood": "sedih",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 4.0
+    },
+    {
+     "type": "redup",
+     "at": 8.0
+    },
+    {
+     "type": "hitung",
+     "at": 10.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "kerusakan",
+   "text": "Sembilan puluh persen kerusakan parah justru menimpa rumah warga dan bangunan swasta.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "90% Kerusakan",
+      "icon": "rumah"
+     },
+     {
+      "title": "Zona Goyang",
+      "icon": "gempa"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel1",
+   "motion": "travel",
+   "label": "Tingkat Kerusakan",
+   "mood": "tegang",
+   "sfx": [],
+   "focus2": "panel2",
+   "travel_at": 5.0,
+   "events": [
+    {
+     "type": "panel",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "90%",
+     "sub": "perumahan warga",
+     "at": 0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "panel1"
+   }
+  },
+  {
+   "key": "sedimen",
+   "text": "Ternyata, bawah tanah Bantul dipenuhi sedimen pasir lahar Merapi setebal dua ratus meter.",
+   "scene": "gunung",
+   "params": {
+    "stage": "berasap",
+    "time": "pagi",
+    "setting": "daratan"
+   },
+   "focus": "desa",
+   "motion": "pull",
+   "label": "Endapan Vulkanik Merapi",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "200 METER",
+     "sub": "sedimen vulkanik",
+     "at": 10.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "menatap",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "agar_agar",
+   "text": "Lapisan gembur ini bekerja seperti agar-agar, melipatgandakan getaran hingga memicu pencairan tanah.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Efek Sedimen",
+      "icon": "gunung"
+     },
+     {
+      "title": "Likuifaksi",
+      "icon": "gempa"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "panel2",
+   "motion": "push",
+   "label": "Amplifikasi & Likuifaksi",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "panel2"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Pernahkah kamu merasakan guncangan gempa ini? Semua bencana dahsyat ini berawal ketika...",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "candi_hindu",
+    "state": "reruntuhan",
+    "time": "pagi",
+    "gunung": "ya"
+   },
+   "focus": "objek",
+   "motion": "pull",
+   "label": "Prambanan pascagempa",
+   "mood": "sedih",
+   "sfx": [
+    "burung"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "menatap",
+    "where": "warga"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Ribuan rumah roboh serentak saat warganya terlelap. Pernahkah kamu merasakan gempa ini? #gempa2006 #sejarahindonesia #arsipbumi",
+  "instagram": "Ribuan rumah warga roboh serentak saat warganya masih terlelap pagi. Gempa sedang di Yogyakarta berubah mematikan karena tanah pijakan mereka bertindak seperti agar-agar raksasa. Pernahkah kamu merasakan gempa ini? Kirim ke teman yang suka sejarah! #gempa2006 #yogyakarta #sejarahindonesia #arsipbumi",
+  "youtube_title": "Gempa Sedang yang Merobohkan Satu Provinsi #shorts",
+  "youtube_description": "Gempa bumi dangkal di Yogyakarta tahun dua ribu enam merenggut ribuan nyawa karena endapan pasir Merapi memperkuat guncangan tanah. Pernahkah kamu merasakan guncangan gempa ini? Ilustrasi peristiwa nyata. Sumber: USGS, BMKG, dan Wikipedia. #gempa2006 #sejarahindonesia #arsipbumi"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "GEMPA PAGI|MELULUH|LANTAKKAN KOTA",
+  "hl": 1,
+  "sub": "Yogyakarta · 2006"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gempa_bumi_Yogyakarta_2006",
+  "https://en.wikipedia.org/wiki/2006_Yogyakarta_earthquake"
+ ],
+ "facts": [
+  {
+   "claim": "Gempa bumi terjadi pada 27 Mei 2006 pukul 05:53 WIB",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Yogyakarta_2006",
+    "https://en.wikipedia.org/wiki/2006_Yogyakarta_earthquake"
+   ]
+  },
+  {
+   "claim": "Episentrum gempa berlokasi di selatan Yogyakarta/Bantul dan mengguncang sebelas kabupaten",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Yogyakarta_2006",
+    "https://en.wikipedia.org/wiki/2006_Yogyakarta_earthquake"
+   ]
+  },
+  {
+   "claim": "Korban tewas lebih dari 5.700 orang",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Yogyakarta_2006",
+    "https://en.wikipedia.org/wiki/2006_Yogyakarta_earthquake"
+   ]
+  },
+  {
+   "claim": "Sembilan puluh persen kerusakan menimpa perumahan warga dan sektor swasta",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Yogyakarta_2006",
+    "https://en.wikipedia.org/wiki/2006_Yogyakarta_earthquake"
+   ]
+  },
+  {
+   "claim": "Endapan sedimen pasir Merapi setebal 20 hingga 200 meter memperkuat guncangan gempa dan memicu pencairan tanah (likuifaksi)",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Yogyakarta_2006",
+    "https://en.wikipedia.org/wiki/2006_Yogyakarta_earthquake"
+   ]
+  }
+ ],
+ "omitted": [
+  "perbedaan nilai magnitudo antara BMKG (5,9) dan USGS (6,3) disederhanakan menjadi sekitar enam magnitudo",
+  "durasi 57 detik dan angka spesifik 800 ribu kehilangan tempat tinggal dihilangkan karena hanya ada di satu sumber",
+  "detail korban luka dan jenazah dihilangkan untuk menjaga etika penayangan"
+ ]
+}

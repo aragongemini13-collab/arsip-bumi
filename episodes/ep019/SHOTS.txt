@@ -1,0 +1,8 @@
+hook | Ribuan rumah warga roboh serentak saat warganya masih terlelap pagi.
+konteks | Jadi begini. Sabtu pagi dua puluh tujuh Mei dua ribu enam, gempa dangkal mengguncang Yogyakarta.
+wilayah | Episentrumnya berada di selatan Bantul, mengguncang sebelas kabupaten berpenduduk padat.
+korban | Padahal magnitudonya hanya sekitar enam, tapi merenggut lebih dari lima ribu tujuh ratus jiwa.
+kerusakan | Sembilan puluh persen kerusakan parah justru menimpa rumah warga dan bangunan swasta.
+sedimen | Ternyata, bawah tanah Bantul dipenuhi sedimen pasir lahar Merapi setebal dua ratus meter.
+agar_agar | Lapisan gembur ini bekerja seperti agar-agar, melipatgandakan getaran hingga memicu pencairan tanah.
+twist | Pernahkah kamu merasakan guncangan gempa ini? Semua bencana dahsyat ini berawal ketika...
