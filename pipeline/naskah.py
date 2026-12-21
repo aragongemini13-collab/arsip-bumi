@@ -51,7 +51,7 @@ if not topic and os.environ.get('TREN', 'aktif') != 'mati':   # mesin ide: perin
         TREN_LAPORAN = tren.report(sig, ideas); log('Mesin ide:\n' + TREN_LAPORAN)
         for d in ideas:
             t = (d.get('topik') or '').strip()
-            if t and not is_dup(t) and int(d.get('skor') or 0) >= 6: topic = t; log(f'Topik dari mesin ide: {topic} ({d.get("alasan", "")})'); break
+            if t and not is_dup(t) and tren.skor(d) >= 6: topic = t; log(f'Topik dari mesin ide: {topic} ({d.get("alasan", "")})'); break
     except Exception as e:
         log('Mesin ide dilewati:', e)
 if not topic:
