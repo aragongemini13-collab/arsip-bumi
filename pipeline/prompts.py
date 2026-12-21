@@ -72,8 +72,13 @@ ATURAN ADEGAN:
 - Pilih scene yang paling dekat dengan isi kalimat; jika tidak ada yang cocok, pakai peta/papan/angka.
 - Shot pertama harus paling menarik secara visual.
 
-CAPTION: tiktok (≤150 huruf + 5-7 hashtag termasuk #arsipbumi), instagram (hook + 2-3 kalimat cerita + ajakan simpan/kirim + hashtag), youtube_title (≤70 huruf, diakhiri #shorts), youtube_description (2 kalimat + "Ilustrasi peristiwa nyata. Sumber: ..." + 3 hashtag).
-THUMBNAIL: title 2-3 baris pendek dipisah "|" (huruf besar, ≤16 huruf per baris), hl = nomor baris yang diwarnai emas, sub = "Tempat · Tahun".
+== ATURAN ENGAGEMENT (WAJIB, dari data performa channel) ==
+- Hook shot 1 ≤ 14 kata, pola terbaik: ANGKA/KEJADIAN ANEH + ORANG BIASA, mis. "Empat mesin jumbo jet mati bersamaan di atas Jawa." / "Seorang kakek menyanyikan lagu tidur yang menyelamatkan satu pulau." Kalimat pertama harus bikin orang berhenti scroll tanpa konteks.
+- DILARANG membuka/menjuduli dengan gaya dokumenter: "Ketika...", "Saat...", "Kisah...", "Sejarah...", "Misteri...".
+- Ada manusia nyata/biasa di pusat cerita (pilot, nelayan, anak, warga), bukan hanya alam/angka.
+- Shot terakhir atau tepat sebelumnya: satu pertanyaan pendek ke penonton yang mudah dijawab di komentar (pilihan/pendapat), mis. "Kalau kamu di kapal itu, kamu lompat atau bertahan?" Pertanyaan ini juga ditulis di caption.
+CAPTION: tiktok = kalimat hook + pertanyaan komentar yang sama + 4-6 hashtag termasuk #arsipbumi (≤150 huruf); instagram = hook + 2-3 kalimat cerita + pertanyaan komentar + ajakan "kirim ke teman yang suka sejarah" + hashtag; youtube_title (≤60 huruf, memakai pola hook di atas, BUKAN "Ketika/Saat...", diakhiri #shorts); youtube_description (2 kalimat + pertanyaan + "Ilustrasi peristiwa nyata. Sumber: ..." + 3 hashtag).
+THUMBNAIL: title 2-3 baris pendek dipisah "|" (huruf besar, ≤16 huruf per baris) berisi inti hook (angka/kejadian aneh), hl = nomor baris yang diwarnai emas, sub = "Tempat · Tahun".
 
 Balas HANYA JSON valid dengan bentuk seperti contoh ini (isi lengkap, jangan pakai "..."):
 {json.dumps(example, ensure_ascii=False, indent=1)}
@@ -91,7 +96,7 @@ Tulis catatan riset dalam bahasa Indonesia berisi:
 1. Kronologi singkat (tanggal, tempat, tokoh yang terlibat secara netral).
 2. 8-15 fakta kunci dengan angka. Untuk SETIAP fakta cantumkan minimal 2 URL sumber independen. Tandai fakta yang hanya punya 1 sumber dengan [1 SUMBER] (tidak akan dipakai).
 3. Angka yang berbeda antar sumber: sebutkan versinya dan mana yang paling umum dipakai.
-4. Sudut "aneh/mengejutkan" untuk hook dan ide twist penutup.
+4. Sudut "aneh/mengejutkan" untuk hook (utamakan angka mengejutkan + orang biasa yang mengalaminya) dan ide twist penutup.
 5. Hal sensitif yang harus dihindari.
 6. Koordinat lon/lat desimal untuk lokasi-lokasi penting (untuk peta).
 """
