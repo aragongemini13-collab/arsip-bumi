@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 30
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}   # mesin ide: baca video terlaris channel
+      TREN_CHANNEL: arsip
       GH_TOKEN: ${{ github.token }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       VOICE_MODE: ${{ vars.VOICE_MODE }}

@@ -41,6 +41,19 @@ def is_dup(t):
 topic = a.topic.strip()
 if topic and not a.force and is_dup(topic):
     log(f'Topik "{topic}" sudah pernah dibuat ({is_dup(topic)}). Pakai --force / centang force kalau memang mau diulang.'); gh_output(made='false'); sys.exit(1)
+TREN_LAPORAN = ''
+if not topic and os.environ.get('TREN', 'aktif') != 'mati':   # mesin ide: peringatan, tren, berita, performa channel -> topik paling berpeluang ramai
+    try:
+        import tren
+        antre = [l.strip() for l in open(os.path.join(ROOT, 'config', 'topics.txt'), encoding='utf-8') if l.strip() and not l.startswith('#') and not is_dup(l.strip())]
+        sig = tren.collect()
+        ideas = tren.ask(sig, used, extra='ANTREAN TOPIK yang sudah disiapkan (boleh dipilih kalau memang paling cocok hari ini): ' + '; '.join(antre[:40]))
+        TREN_LAPORAN = tren.report(sig, ideas); log('Mesin ide:\n' + TREN_LAPORAN)
+        for d in ideas:
+            t = (d.get('topik') or '').strip()
+            if t and not is_dup(t) and int(d.get('skor') or 0) >= 6: topic = t; log(f'Topik dari mesin ide: {topic} ({d.get("alasan", "")})'); break
+    except Exception as e:
+        log('Mesin ide dilewati:', e)
 if not topic:
     for line in open(os.path.join(ROOT, 'config', 'topics.txt'), encoding='utf-8'):
         line = line.strip()
@@ -123,6 +136,7 @@ if WIKI: md += ['', '## Catatan sumber', '- Kuota Google Search habis, jadi rise
 elif gemini.NOSEARCH: md += ['', '## PERHATIAN', f'- Riset/cek fakta dibuat TANPA pencarian web (model: {", ".join(sorted(gemini.NOSEARCH))}). Periksa fakta & angka secara manual sebelum merekam suara.']
 if problems: md += ['', '## Catatan validasi'] + [f'- {p}' for p in problems]
 md += ['', '## Sumber (Wikipedia)' if WIKI else '## Sumber (dari pencarian Google)'] + [f"- [{s['title'] or s['uri']}]({s['uri']})" for s in {x['uri']: x for x in gsrc}.values()][:25]
+if TREN_LAPORAN: md += ['', '## Mesin ide (kenapa topik ini dipilih)', '```', TREN_LAPORAN, '```']
 open(os.path.join(d, 'script.md'), 'w').write('\n'.join(md) + '\n')
 c = ep['captions']
 open(os.path.join(d, 'captions.md'), 'w').write(f"# Caption Ep.{n:02d}: {ep['title']}\n\n## TikTok\n{c['tiktok']}\n\n## Instagram Reels\n{c['instagram']}\n\n## YouTube Shorts\nJudul: {c['youtube_title']}\n\n{c['youtube_description']}\n")
