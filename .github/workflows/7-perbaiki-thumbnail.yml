@@ -1,0 +1,16 @@
+name: "Perbaiki Thumbnail YouTube"
+# Pasang thumbnail episode sebagai thumbnail kustom di video YouTube yang sudah tayang (channel bersama Arsip Bumi + Dimas Narik).
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  thumbnail:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with: {sparse-checkout: pipeline}
+      - env:
+          ZERNIO_YT_API_KEY: ${{ secrets.ZERNIO_YT_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 pipeline/perbaiki_thumbnail.py
