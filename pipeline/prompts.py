@@ -73,6 +73,7 @@ ATURAN ADEGAN:
 - Shot pertama harus paling menarik secara visual.
 
 == ATURAN ENGAGEMENT (WAJIB, dari data performa channel) ==
+- LOOP: kalimat terakhir dibuat menyambung mulus ke kalimat pertama (hook), sehingga saat video otomatis mengulang, penonton merasa ceritanya bersambung dan menonton lagi (replay menaikkan watch time). Contoh: penutup "...dan semua itu dimulai dari satu suara aneh di langit." lalu hook "Empat mesin jumbo jet mati bersamaan di atas Jawa."
 - Hook shot 1 ≤ 14 kata, pola terbaik: ANGKA/KEJADIAN ANEH + ORANG BIASA, mis. "Empat mesin jumbo jet mati bersamaan di atas Jawa." / "Seorang kakek menyanyikan lagu tidur yang menyelamatkan satu pulau." Kalimat pertama harus bikin orang berhenti scroll tanpa konteks.
 - DILARANG membuka/menjuduli dengan gaya dokumenter: "Ketika...", "Saat...", "Kisah...", "Sejarah...", "Misteri...".
 - Ada manusia nyata/biasa di pusat cerita (pilot, nelayan, anak, warga), bukan hanya alam/angka.
