@@ -1,0 +1,301 @@
+{
+ "ep": 20,
+ "title": "72 Hari Bertahan di Puncak Andes",
+ "topic": "Tragedi Andes 1972: Bertahan Hidup di Puncak Es",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Enam belas penyintas bertahan hidup tujuh puluh dua hari di puncak es tanpa makanan.",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Pegunungan Andes, 1972",
+   "mood": "misteri",
+   "sfx": [
+    "angin",
+    "salju"
+   ],
+   "events": [
+    {
+     "type": "badai_salju",
+     "at": 9.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "72 HARI",
+     "sub": "bertahan hidup",
+     "at": 6.0
+    }
+   ],
+   "people": {
+    "type": "modern",
+    "count": 4,
+    "action": "diam",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "lokasi",
+   "text": "Mereka terjebak di ketinggian tiga ribu lima ratus tujuh puluh meter setelah pesawatnya hancur.",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "3.570 METER",
+     "sub": "di atas awan",
+     "at": 5.0
+    }
+   ],
+   "people": {
+    "type": "modern",
+    "count": 3,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Oktober sembilan belas tujuh puluh dua, tim rugbi Uruguay jatuh karena kesalahan navigasi.",
+   "scene": "langit",
+   "params": {
+    "object": "pesawat",
+    "time": "siang"
+   },
+   "focus": "objek",
+   "motion": "push",
+   "label": "13 Oktober 1972",
+   "mood": "tegang",
+   "sfx": [
+    "pesawat"
+   ],
+   "events": [
+    {
+     "type": "jatuh",
+     "at": 13.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "pencarian",
+   "text": "Delapan hari setelah jatuh, pencarian resmi dihentikan karena bangkai pesawat putih mustahil terlihat di salju.",
+   "scene": "peta",
+   "params": {
+    "region": "amerika_selatan"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 8.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Lokasi Jatuh",
+      "lon": -70.285,
+      "lat": -34.764,
+      "at": 4.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": [],
+    "date": "21 OKT 1972"
+   }
+  },
+  {
+   "key": "pendakian",
+   "text": "Dua bulan kemudian, dua penumpang nekat mendaki puncak setinggi empat ribu enam ratus lima puluh meter.",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "pagi"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "label": "",
+   "mood": "harapan",
+   "sfx": [
+    "langkah",
+    "salju"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "4.650 METER",
+     "sub": "tanpa alat daki",
+     "at": 10.0
+    }
+   ],
+   "people": {
+    "type": "modern",
+    "count": 2,
+    "action": "menunjuk",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "ekstrem",
+   "text": "Tapi, untuk bertahan hidup, mereka terpaksa memakan daging jenazah teman mereka sendiri demi asupan energi.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Suhu Ekstrem",
+      "icon": "termometer"
+     },
+     {
+      "title": "Tanpa Makanan",
+      "icon": "salju"
+     },
+     {
+      "title": "Bertahan Hidup",
+      "icon": "orang"
+     }
+    ],
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 5.0
+    },
+    {
+     "type": "panel",
+     "at": 10.0
+    },
+    {
+     "type": "panel",
+     "at": 15
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 1,
+    "action": "diam",
+    "where": null
+   }
+  },
+  {
+   "key": "sains",
+   "text": "Secara sains, tubuh manusia akan mati dalam hitungan hari tanpa energi di suhu dingin yang ekstrem.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "0",
+      "sub": "Kalori Tersisa"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 8.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "twist",
+   "text": "Dunia menyebutnya sebuah keajaiban, padahal mereka selamat karena mereka berhenti menunggu untuk diselamatkan.",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "label": "",
+   "mood": "hangat",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 5,
+    "action": "sorak",
+    "where": "luas"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Enam belas orang bertahan hidup tujuh puluh dua hari di puncak gunung es tanpa makanan. Kalau kamu di sana, apa kamu berani daki gunung salju tanpa alat? #andes #sejarah #arsipbumi",
+  "instagram": "Enam belas orang bertahan hidup tujuh puluh dua hari di puncak gunung es tanpa makanan. Mereka mendaki puncak setinggi empat ribu meter lebih tanpa alat daki. Kalau kamu di sana, apa kamu berani daki gunung salju tanpa alat? Kirim ke teman yang suka sejarah! #andes #sejarah #survival #arsipbumi #kisahnyata",
+  "youtube_title": "72 HARI BERTAHAN DI PUNCAK ES TANPA MAKANAN #shorts",
+  "youtube_description": "Enam belas orang bertahan hidup tujuh puluh dua hari di puncak gunung es tanpa makanan. Kalau kamu di sana, apa kamu berani daki gunung salju tanpa alat?\n\nIlustrasi peristiwa nyata. Sumber: Wikipedia Penerbangan 571, Dokumenter National Geographic. #arsipbumi #andes #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "72 HARI|TANPA MAKAN|DI PUNCAK ES",
+  "hl": 1,
+  "sub": "Andes · 1972"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+  "https://www.nationalgeographic.com/history/article/andes-plane-crash-survival-cannibalism",
+  "Society of the Snow (La Sociedad de la Nieve), J.A. Bayona, 2023"
+ ],
+ "facts": [
+  {
+   "claim": "Penerbangan 571 jatuh di Andes dan penyintas bertahan selama 72 hari.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+    "https://www.britannica.com/event/Uruguayan_Air_Force_flight_571"
+   ]
+  },
+  {
+   "claim": "Penyintas melakukan antropofagi untuk bertahan hidup di suhu ekstrem.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/andes-plane-crash-survival-cannibalism",
+    "Parrado, Nando (2006). Miracle in the Andes: 72 Days on the Mountain and My Long Trek Home."
+   ]
+  }
+ ],
+ "omitted": [
+  "deskripsi grafis proses memakan daging jenazah",
+  "jumlah spesifik korban tewas seketika karena variasi data kecil (11-13), menggunakan narasi 'pesawat hancur'"
+ ]
+}
