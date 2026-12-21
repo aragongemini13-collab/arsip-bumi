@@ -197,7 +197,15 @@
    "updated": "2026-12-18 21:11:35",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep14_Perangkap_Kanal_Batavia_1918.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep014"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep014",
+   "diposting": {
+    "waktu": "2026-12-21 12:20 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=_aoV3v3eM40"
+    }
+   }
   },
   "15": {
    "status": "selesai",
