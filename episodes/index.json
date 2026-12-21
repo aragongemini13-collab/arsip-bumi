@@ -268,14 +268,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep019"
   },
   "20": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "72 Hari Bertahan di Puncak Andes",
    "topic": "Tragedi Andes 1972: Bertahan Hidup di Puncak Es",
    "words": 118,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/21",
-   "updated": "2026-12-21 21:00:44",
-   "voice_used": "tts"
+   "updated": "2026-12-21 21:14:10",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep20_72_Hari_Bertahan_di_Puncak_Andes.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep020"
   }
  }
 }
