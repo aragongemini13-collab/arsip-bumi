@@ -77,7 +77,7 @@ ATURAN ADEGAN:
 - DILARANG membuka/menjuduli dengan gaya dokumenter: "Ketika...", "Saat...", "Kisah...", "Sejarah...", "Misteri...".
 - Ada manusia nyata/biasa di pusat cerita (pilot, nelayan, anak, warga), bukan hanya alam/angka.
 - Shot terakhir atau tepat sebelumnya: satu pertanyaan pendek ke penonton yang mudah dijawab di komentar (pilihan/pendapat), mis. "Kalau kamu di kapal itu, kamu lompat atau bertahan?" Pertanyaan ini juga ditulis di caption.
-CAPTION: tiktok = kalimat hook + pertanyaan komentar yang sama + 4-6 hashtag termasuk #arsipbumi (≤150 huruf); instagram = hook + 2-3 kalimat cerita + pertanyaan komentar + ajakan "kirim ke teman yang suka sejarah" + hashtag; youtube_title (≤60 huruf, memakai pola hook di atas, BUKAN "Ketika/Saat...", diakhiri #shorts); youtube_description (2 kalimat + pertanyaan + "Ilustrasi peristiwa nyata. Sumber: ..." + 3 hashtag).
+CAPTION: tiktok = kalimat hook + pertanyaan komentar yang sama + 3-5 hashtag spesifik termasuk #arsipbumi (nama peristiwa/tempat, mis. #merapi #sejarahindonesia, bukan #fyp/#viral) (≤150 huruf); instagram = hook + 2-3 kalimat cerita + pertanyaan komentar + ajakan "kirim ke teman yang suka sejarah" + TEPAT 3-5 hashtag spesifik (Instagram membatasi 5); youtube_title (≤60 huruf, memakai pola hook di atas, BUKAN "Ketika/Saat...", diakhiri #shorts); youtube_description (2 kalimat + pertanyaan + "Ilustrasi peristiwa nyata. Sumber: ..." + 3 hashtag).
 THUMBNAIL: title 2-3 baris pendek dipisah "|" (huruf besar, ≤16 huruf per baris) berisi inti hook (angka/kejadian aneh), hl = nomor baris yang diwarnai emas, sub = "Tempat · Tahun".
 
 Balas HANYA JSON valid dengan bentuk seperti contoh ini (isi lengkap, jangan pakai "..."):
