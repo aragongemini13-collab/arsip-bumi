@@ -2,7 +2,7 @@
 import json
 from common import CATALOG, cfg
 
-STYLE = """Channel "Arsip Bumi" (@arsipbumi.id): video vertikal ±60 detik tentang KISAH NYATA sejarah, bencana alam, dan sains bumi, bahasa Indonesia santai tapi faktual, untuk TikTok, Instagram Reels, YouTube Shorts.
+STYLE = """Channel "Arsip Bumi" (@arsipbumi.id): video vertikal ±40 detik (pendek = ditonton sampai habis) tentang KISAH NYATA sejarah, bencana alam, dan sains bumi, bahasa Indonesia santai tapi faktual, untuk TikTok, Instagram Reels, YouTube Shorts.
 Rumus cerita: kejadian aneh/mengejutkan + fakta nyata yang menjelaskannya + twist di akhir.
 Struktur naskah:
 1) HOOK (shot 1): kejadian aneh dinyatakan sebagai fakta, tanpa "tahukah kamu". 1-2 kalimat pendek.
