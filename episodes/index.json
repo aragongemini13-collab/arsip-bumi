@@ -256,13 +256,14 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep018"
   },
   "19": {
-   "status": "siap_video",
+   "status": "dirender",
    "title": "Getaran Agar-Agar di Bawah Bantul",
    "topic": "Gempa Yogyakarta 2006",
    "words": 98,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/19",
-   "updated": "2026-12-21 10:48:27"
+   "updated": "2026-12-21 11:08:45",
+   "voice_used": "tts"
   }
  }
 }
