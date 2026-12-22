@@ -300,14 +300,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep021"
   },
   "22": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Ombak 524 Meter di Teluk Alaska",
    "topic": "Tsunami Lituya Bay 1958, gelombang 524 meter",
    "words": 106,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/24",
-   "updated": "2026-12-22 21:11:05",
-   "voice_used": "tts"
+   "updated": "2026-12-22 21:31:40",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep22_Ombak_524_Meter_di_Teluk_Alaska.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep022"
   }
  }
 }
