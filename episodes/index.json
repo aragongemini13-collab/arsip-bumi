@@ -217,7 +217,15 @@
    "updated": "2026-12-19 11:02:47",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep15_Kisah_Remah_Debu_yang_Menjadi_Bumi.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep015"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep015",
+   "diposting": {
+    "waktu": "2026-12-22 12:11 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=P3BJAisyFX0"
+    }
+   }
   },
   "16": {
    "status": "selesai",
