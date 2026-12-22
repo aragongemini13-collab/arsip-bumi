@@ -288,14 +288,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep020"
   },
   "21": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Tsunami Tanpa Gempa di Panggung Seventeen",
    "topic": "Tsunami Banten 2018 tanpa gempa",
    "words": 127,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/23",
-   "updated": "2026-12-22 11:03:18",
-   "voice_used": "tts"
+   "updated": "2026-12-22 11:16:23",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep21_Tsunami_Tanpa_Gempa_di_Panggung_Seventee.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep021"
   }
  }
 }
