@@ -1,0 +1,331 @@
+{
+ "ep": 21,
+ "title": "Tsunami Tanpa Gempa di Panggung Seventeen",
+ "topic": "Tsunami Banten 2018 tanpa gempa",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Panggung konser musik hancur diterjang ombak raksasa dari arah belakang.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "malam",
+    "weather": "hujan",
+    "state": "normal",
+    "era": "modern"
+   },
+   "focus": "pantai",
+   "motion": "push",
+   "label": "Tanjung Lesung, Banten",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "keramaian"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 5,
+    "action": "panik",
+    "where": "pantai"
+   }
+  },
+  {
+   "key": "intro",
+   "text": "Jadi begini. Dua puluh dua Desember dua ribu delapan belas, pesisir Banten sedang ramai.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "22 Desember 2018",
+   "mood": "tenang",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Selat Sunda",
+      "lon": 105.423,
+      "lat": -6.102,
+      "at": 10.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [],
+    "areas": [],
+    "date": "22 DES 2018"
+   }
+  },
+  {
+   "key": "seventeen",
+   "text": "Satu. Pukul sembilan malam, grup musik Seventeen sedang menghibur penonton di Tanjung Lesung.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "malam",
+    "weather": "cerah",
+    "state": "normal",
+    "era": "modern"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "",
+   "mood": "hangat",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 6,
+    "action": "bernyanyi",
+    "where": "pantai"
+   }
+  },
+  {
+   "key": "impact",
+   "text": "Dua. Detik berikutnya, air laut naik dua meter dan menghantam panggung dengan sangat keras.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "malam",
+    "weather": "mendung",
+    "state": "normal",
+    "era": "modern"
+   },
+   "focus": "rumah",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 4,
+    "action": "panik",
+    "where": "pantai"
+   }
+  },
+  {
+   "key": "victims",
+   "text": "Tiga. Empat ratus dua puluh enam nyawa hilang dalam satu malam yang gelap.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "426",
+      "sub": "jiwa meninggal"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "angka1",
+   "motion": "pull",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [],
+   "events": [
+    {
+     "type": "redup",
+     "at": 5.0
+    },
+    {
+     "type": "hitung",
+     "at": 1.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "mystery",
+   "text": "Tapi anehnya, tidak ada gempa bumi yang terasa sama sekali sebelum air datang.",
+   "scene": "desa_pesisir",
+   "params": {
+    "time": "malam",
+    "weather": "mendung",
+    "state": "normal",
+    "era": "modern"
+   },
+   "focus": "pantai",
+   "motion": "static",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "laut"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 2,
+    "action": "menatap",
+    "where": "pantai"
+   }
+  },
+  {
+   "key": "cause",
+   "text": "Ternyata, enam puluh empat hektar lereng Gunung Anak Krakatau longsor ke bawah laut.",
+   "scene": "gunung",
+   "params": {
+    "stage": "berasap",
+    "time": "malam",
+    "setting": "pulau_laut"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gempa",
+     "at": 10.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "64 HEKTAR",
+     "sub": "LERENG LONGSOR",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "key": "metaphor",
+   "text": "Ini seperti menjatuhkan batu besar ke kolam yang tenang secara tiba-tiba.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Batu Jatuh",
+      "icon": "bukit"
+     },
+     {
+      "title": "Air Tumpah",
+      "icon": "air"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tenang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    },
+    {
+     "type": "panel",
+     "at": 8.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "tsunami_vulkan",
+   "text": "Airnya terdorong kuat dan menjadi tsunami yang datang tanpa suara peringatan.",
+   "scene": "laut",
+   "params": {
+    "vessel": "perahu",
+    "time": "malam",
+    "weather": "mendung",
+    "hazard": "tsunami"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "twist",
+   "text": "Sang anak baru saja mengulang sejarah kelam ayahnya di tahun delapan belas delapan puluh tiga.",
+   "scene": "garis_waktu",
+   "params": {
+    "years": [
+     "1883",
+     "2018"
+    ],
+    "time": "malam"
+   },
+   "focus": "akhir",
+   "motion": "pull",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "tahun",
+     "at": 10.0
+    }
+   ],
+   "signs": []
+  }
+ ],
+ "captions": {
+  "tiktok": "Panggung konser musik hancur diterjang ombak raksasa dari arah belakang. Kalau kamu lagi di pantai dan air mendadak naik, apa tindakanmu? #arsipbumi #tsunami2018 #seventeen #banten",
+  "instagram": "Panggung konser musik hancur diterjang ombak raksasa dari arah belakang. Tanpa gempa, tanpa peringatan, Banten berduka pada 2018. Kalau kamu lagi di pantai dan air mendadak naik, apa tindakanmu? Kirim ke teman yang suka sejarah. #arsipbumi #tsunami2018 #anakkrakatau #sejarah #banten",
+  "youtube_title": "PANGGUNG KONSER HANCUR DISAPU OMBAK TANPA GEMPA #shorts",
+  "youtube_description": "Panggung konser musik hancur diterjang ombak raksasa dari arah belakang. Kalau kamu lagi di pantai dan air mendadak naik, apa tindakanmu? Ilustrasi peristiwa nyata. Sumber: Wikipedia. #arsipbumi #tsunami2018 #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "PANGGUNG KONSER|HANCUR DISAPU|OMBAK RAKSASA",
+  "hl": 2,
+  "sub": "Tanjung Lesung · 2018"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Tsunami_Selat_Sunda_2018",
+  "https://id.wikipedia.org/wiki/Tsunami"
+ ],
+ "facts": [
+  {
+   "claim": "Tsunami Selat Sunda 2018 menyebabkan 426 orang meninggal dunia.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Tsunami_Selat_Sunda_2018",
+    "https://id.wikipedia.org/wiki/Tsunami"
+   ]
+  },
+  {
+   "claim": "Penyebab tsunami adalah longsoran lereng Gunung Anak Krakatau seluas 64 hektare.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Tsunami_Selat_Sunda_2018",
+    "https://id.wikipedia.org/wiki/Tsunami"
+   ]
+  }
+ ],
+ "omitted": [
+  "Angka korban 429 jiwa dihindari dan menggunakan 426 sebagai angka resmi yang paling umum."
+ ]
+}
