@@ -1,0 +1,337 @@
+{
+ "ep": 22,
+ "title": "Ombak 524 Meter di Teluk Alaska",
+ "topic": "Tsunami Lituya Bay 1958, gelombang 524 meter",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Gelombang megatsunami dahsyat pernah mengangkat perahu seorang ayah dan anak kecilnya ke udara.",
+   "scene": "laut",
+   "params": {
+    "vessel": "perahu",
+    "time": "malam",
+    "weather": "mendung",
+    "hazard": "tsunami"
+   },
+   "focus": "kapal",
+   "motion": "rise",
+   "label": "Teluk Lituya, 1958",
+   "mood": "tegang",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "524 METER",
+     "sub": "tinggi hempasan",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "nelayan",
+    "count": 2,
+    "action": "menatap",
+    "where": "dek"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Sembilan Juli sembilan belas lima puluh delapan, Teluk Lituya di Alaska berguncang hebat.",
+   "scene": "peta",
+   "params": {
+    "region": "amerika_utara"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "9 Juli 1958, 22:15 PST",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 13.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Episentrum Fairwea",
+      "lon": -136.67,
+      "lat": 58.37,
+      "at": 12.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": -136.67,
+      "lat": 58.37,
+      "at": 13.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "9 JULI 1958"
+   }
+  },
+  {
+   "key": "eskalasi",
+   "text": "Gempa berkekuatan tujuh koma delapan meruntuhkan tiga puluh juta meter kubik batu tebing ke teluk sempit.",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "7.8 Mw",
+     "sub": "kekuatan gempa",
+     "at": 4.0
+    },
+    {
+     "text": ">30 JUTA M³",
+     "sub": "volume longsoran",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "pembalikan",
+   "text": "Lalu, air terhempas ke lereng hingga ketinggian lima ratus dua puluh empat meter, menyapu gletser.",
+   "scene": "laut",
+   "params": {
+    "vessel": "perahu",
+    "time": "malam",
+    "weather": "mendung",
+    "hazard": "tsunami"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "gelombang",
+     "at": 2.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "524 M",
+     "sub": "rekor megatsunami",
+     "at": 8.0
+    }
+   ],
+   "people": {
+    "type": "nelayan",
+    "count": 2,
+    "action": "panik",
+    "where": "dek"
+   }
+  },
+  {
+   "key": "sains",
+   "text": "Mirip air bak mandi yang tumpah mendadak saat dijatuhi batu bata raksasa.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Tebing Runtuh",
+      "icon": "bukit"
+     },
+     {
+      "title": "Air Terhempas",
+      "icon": "air"
+     }
+    ],
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tenang",
+   "sfx": [
+    "air_deras"
+   ],
+   "events": [
+    {
+     "type": "panel",
+     "at": 0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "tokoh",
+   "text": "Perahu Howard dan anaknya terlempar melewati pucuk pepohonan, namun ajaibnya mereka selamat.",
+   "scene": "laut",
+   "params": {
+    "vessel": "perahu",
+    "time": "malam",
+    "weather": "cerah",
+    "hazard": "none"
+   },
+   "focus": "kapal",
+   "motion": "push",
+   "label": "",
+   "mood": "harapan",
+   "sfx": [
+    "laut",
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "nelayan",
+    "count": 2,
+    "action": "menatap",
+    "where": "dek"
+   }
+  },
+  {
+   "key": "pertanyaan",
+   "text": "Dari bencana sedahsyat ini, korban jiwa hanya lima orang. Kalau perahumu terangkat setinggi itu, apa reaksimu?",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "5",
+      "sub": "total korban jiwa"
+     },
+     {
+      "value": "524 m",
+      "sub": "hempasan ombak"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "kagum",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 8.0
+    },
+    {
+     "type": "redup",
+     "at": 6.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "twist_loop",
+   "text": "Dan keajaiban bertahan hidup itu berawal dari...",
+   "scene": "laut",
+   "params": {
+    "vessel": "perahu",
+    "time": "malam",
+    "weather": "mendung",
+    "hazard": "tsunami"
+   },
+   "focus": "cakrawala",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "nelayan",
+    "count": 2,
+    "action": "menatap",
+    "where": "dek"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Ombak 500 meter terjang Alaska! Kalau perahumu terangkat setinggi itu, apa reaksimu? #arsipbumi #tsunami #alaska #sejarahdunia",
+  "instagram": "Ombak setinggi lima ratus meter mengangkat seorang ayah dan anaknya ke udara di Alaska tahun 1958. Gempa 7,8 Mw memicu longsoran batu raksasa ke teluk sempit dan menciptakan hempasan ombak tertinggi di bumi. Kalau perahumu terangkat setinggi itu, apa reaksimu? Kirim ke teman yang suka sejarah bumi! #arsipbumi #tsunami #alaska #sejarahdunia #megatsunami",
+  "youtube_title": "Ombak 500 Meter Angkat Perahu ke Langit #shorts",
+  "youtube_description": "Megatsunami Teluk Lituya 1958 menghasilkan hempasan gelombang setinggi 524 meter setelah tebing batu longsor ke dalam teluk sempit. Kalau perahumu terangkat setinggi itu, apa reaksimu? Ilustrasi peristiwa nyata. Sumber: USGS, Catatan Sejarah Lituya Bay 1958. #arsipbumi #tsunami #alaska"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "OMBAK 524 METER|ANGKAT PERAHU|KE LANGIT",
+  "hl": 1,
+  "sub": "Teluk Lituya · 1958"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Megatsunami",
+  "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami",
+  "https://en.wikipedia.org/wiki/Lituya_Bay"
+ ],
+ "facts": [
+  {
+   "claim": "Ketinggian hempasan gelombang mencapai 524 meter.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Megatsunami",
+    "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami"
+   ]
+  },
+  {
+   "claim": "Volume runtuhan batu pemicu melebihi 30 juta meter kubik.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Megatsunami",
+    "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami"
+   ]
+  },
+  {
+   "claim": "Kekuatan gempa bumi pemicu berada pada kisaran 7,8 magnitudo momen.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Megatsunami",
+    "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami"
+   ]
+  },
+  {
+   "claim": "Total korban jiwa adalah 5 orang.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Megatsunami",
+    "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami"
+   ]
+  }
+ ],
+ "omitted": [
+  "perdebatan rentang magnitudo 7,8-8,3 Mw: dipakai versi paling umum 7,8 Mw",
+  "panjang teluk yang berbeda antar teks: dihindari penyebutan panjang total"
+ ]
+}

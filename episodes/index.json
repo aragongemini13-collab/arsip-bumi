@@ -298,6 +298,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep21_Tsunami_Tanpa_Gempa_di_Panggung_Seventee.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep021"
+  },
+  "22": {
+   "status": "siap_video",
+   "title": "Ombak 524 Meter di Teluk Alaska",
+   "topic": "Tsunami Lituya Bay 1958, gelombang 524 meter",
+   "words": 106,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/24",
+   "updated": "2026-12-22 20:41:49"
   }
  }
 }

@@ -1,0 +1,8 @@
+hook | Gelombang megatsunami dahsyat pernah mengangkat perahu seorang ayah dan anak kecilnya ke udara.
+latar | Jadi begini. Sembilan Juli sembilan belas lima puluh delapan, Teluk Lituya di Alaska berguncang hebat.
+eskalasi | Gempa berkekuatan tujuh koma delapan meruntuhkan tiga puluh juta meter kubik batu tebing ke teluk sempit.
+pembalikan | Lalu, air terhempas ke lereng hingga ketinggian lima ratus dua puluh empat meter, menyapu gletser.
+sains | Mirip air bak mandi yang tumpah mendadak saat dijatuhi batu bata raksasa.
+tokoh | Perahu Howard dan anaknya terlempar melewati pucuk pepohonan, namun ajaibnya mereka selamat.
+pertanyaan | Dari bencana sedahsyat ini, korban jiwa hanya lima orang. Kalau perahumu terangkat setinggi itu, apa reaksimu?
+twist_loop | Dan keajaiban bertahan hidup itu berawal dari...
