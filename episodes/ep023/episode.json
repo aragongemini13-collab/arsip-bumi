@@ -1,0 +1,279 @@
+{
+ "ep": 23,
+ "title": "Letusan Gunung Agung 1963 yang Mendinginkan Bumi",
+ "topic": "Letusan Gunung Agung 1963",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Satu gunung di Bali membekukan separuh bumi selama tiga tahun.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "siang",
+    "setting": "pulau_laut"
+   },
+   "focus": "kawah",
+   "motion": "push",
+   "label": "Gunung Agung, Bali",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "meletus",
+     "at": 1.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "awal",
+   "text": "Jadi begini. Februari sembilan belas enam puluh tiga, warga Karangasem mendengar dentuman dahsyat dari Gunung Agung.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "siang",
+    "setting": "pulau_laut"
+   },
+   "focus": "desa",
+   "motion": "pan",
+   "label": "18 Februari 1963",
+   "mood": "tegang",
+   "sfx": [
+    "ledakan",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 9.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "panik",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "eskalasi",
+   "text": "Abu panas membubung dua puluh ribu meter ke angkasa, lalu lava mengalir sejauh tujuh kilometer.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "Februari 1963",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "20.000 METER",
+     "sub": "tinggi kolom abu",
+     "at": 3.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Gunung Agung",
+      "lon": 115.508,
+      "lat": -8.343,
+      "at": 0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [
+     {
+      "lon": 115.508,
+      "lat": -8.343,
+      "at": 3.0,
+      "dir": 250.0
+     }
+    ],
+    "areas": [],
+    "date": "18 FEB 1963"
+   }
+  },
+  {
+   "key": "puncak",
+   "text": "Puncaknya pada tujuh belas Maret, awan panas meluncur hebat dan menewaskan seribu seratus lebih warga lereng.",
+   "scene": "gunung",
+   "params": {
+    "stage": "awan_panas",
+    "time": "siang",
+    "setting": "pulau_laut"
+   },
+   "focus": "luas",
+   "motion": "travel",
+   "label": "17 Maret 1963",
+   "mood": "sedih",
+   "sfx": [
+    "gemuruh",
+    "api"
+   ],
+   "focus2": "desa",
+   "travel_at": 6.0,
+   "events": [
+    {
+     "type": "awan_panas",
+     "at": 5.0
+    },
+    {
+     "type": "redup",
+     "at": 9.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "VEI 5",
+     "sub": "skala letusan",
+     "at": 5.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "lari",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "pura",
+   "text": "Tapi di tengah kehancuran, aliran lava mendadak terbelah hanya beberapa meter di depan Pura Besakih.",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "candi_hindu",
+    "state": "utuh",
+    "time": "siang",
+    "gunung": "ya"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Pura Besakih, Rendang",
+   "mood": "kagum",
+   "sfx": [
+    "api",
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "menatap",
+    "where": "warga"
+   }
+  },
+  {
+   "key": "dunia",
+   "text": "Di atmosfer, kabut sulfatnya menyelimuti langit hingga suhu bumi utara anjlok nol koma empat derajat.",
+   "scene": "peta",
+   "params": {
+    "region": "dunia"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "label": "Dampak Global 1963-1966",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "-0,4 °C",
+     "sub": "suhu bumi utara",
+     "at": 11.0
+    }
+   ]
+  },
+  {
+   "key": "twist",
+   "text": "Menurutmu, selamatnya pura suci itu murni bentuk lereng atau keajaiban? Karena sungguh ajaib bagaimana...",
+   "scene": "situs_kuno",
+   "params": {
+    "bangunan": "candi_hindu",
+    "state": "utuh",
+    "time": "siang",
+    "gunung": "ya"
+   },
+   "focus": "gunung",
+   "motion": "pull",
+   "label": "",
+   "mood": "epik",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 1,
+    "action": "menatap",
+    "where": "warga"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Satu gunung di Bali mendinginkan separuh bumi selama 3 tahun! Menurutmu selamatnya Besakih kebetulan atau keajaiban? #arsipbumi #gunungagung #bali",
+  "instagram": "Satu gunung di Bali membekukan separuh bumi selama tiga tahun. Letusan dahsyat Gunung Agung 1963 memuntahkan abu puluhan ribu meter ke stratosfer dan meleset tipis dari Pura Besakih. Menurutmu, selamatnya pura suci itu murni bentuk lereng atau keajaiban? Kirim ke teman yang suka sejarah! #arsipbumi #gunungagung #sejarahbali #gunungberapi #sejarahindonesia",
+  "youtube_title": "Gunung di Bali Ini Mendinginkan Separuh Bumi #shorts",
+  "youtube_description": "Letusan Gunung Agung tahun 1963 melontarkan abu hingga stratosfer dan menurunkan suhu bumi belahan utara. Menurutmu, selamatnya Pura Besakih murni kontur alam atau keajaiban? Ilustrasi peristiwa nyata. Sumber: Arsip Vulkanologi Indonesia, Wikipedia. #arsipbumi #gunungagung #sejarahindonesia"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "SATU GUNUNG BALI|BEKUKAN SEPARUH|BUMI KITA",
+  "hl": 2,
+  "sub": "Gunung Agung · 1963"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Letusan_Gunung_Agung_1963",
+  "https://id.wikipedia.org/wiki/Gunung_Agung"
+ ],
+ "facts": [
+  {
+   "claim": "Kolom abu letusan awal Gunung Agung mencapai ketinggian 20.000 meter pada 18 Februari 1963.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Gunung_Agung_1963",
+    "https://id.wikipedia.org/wiki/Gunung_Agung"
+   ]
+  },
+  {
+   "claim": "Letusan puncak berkekuatan VEI 5 pada 17 Maret 1963 menewaskan sedikitnya 1.148 orang.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Gunung_Agung_1963",
+    "https://id.wikipedia.org/wiki/Gunung_Agung"
+   ]
+  },
+  {
+   "claim": "Lava mengalir sejauh 7 kilometer dan berhenti beberapa meter sebelum kompleks Pura Besakih.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Gunung_Agung_1963",
+    "https://id.wikipedia.org/wiki/Gunung_Agung"
+   ]
+  },
+  {
+   "claim": "Partikel aerosol vulkanik menurunkan suhu belahan bumi utara sebesar 0,4 derajat Celsius dari tahun 1963 hingga 1966.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Gunung_Agung_1963",
+    "https://id.wikipedia.org/wiki/Gunung_Agung"
+   ]
+  }
+ ],
+ "omitted": [
+  "perbedaan estimasi korban jiwa 1.148 hingga 1.549 orang disederhanakan menjadi seribu seratus lebih",
+  "kontroversi tanggal pasti berakhirnya letusan antara Januari dan Februari 1964 dihindari",
+  "catatan lontar terkait konteks politik 1965 diabaikan demi kenetralan narasi sejarah"
+ ]
+}
