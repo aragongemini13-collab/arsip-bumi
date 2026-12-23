@@ -237,7 +237,15 @@
    "updated": "2026-12-19 21:06:17",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep16_Ketika_Lautan_Memanas_dan_Dunia_Nyaris_B.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep016"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep016",
+   "diposting": {
+    "waktu": "2026-12-23 12:12 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=9TDsWqsFsYE"
+    }
+   }
   },
   "17": {
    "status": "selesai",
