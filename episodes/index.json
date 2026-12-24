@@ -320,13 +320,14 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep022"
   },
   "23": {
-   "status": "siap_video",
+   "status": "dirender",
    "title": "Letusan Gunung Agung 1963 yang Mendinginkan Bumi",
    "topic": "Letusan Gunung Agung 1963",
    "words": 101,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/26",
-   "updated": "2026-12-23 20:39:35"
+   "updated": "2026-12-24 00:31:41",
+   "voice_used": "tts"
   }
  }
 }
