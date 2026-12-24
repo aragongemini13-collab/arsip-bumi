@@ -257,7 +257,15 @@
    "updated": "2026-12-20 11:06:24",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep17_Dua_Gempa_Beruntun_Pengguncang_Ranah_Min.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep017"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep017",
+   "diposting": {
+    "waktu": "2026-12-24 12:14 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=Ki_hF2teMqs"
+    }
+   }
   },
   "18": {
    "status": "selesai",
