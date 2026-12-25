@@ -277,7 +277,15 @@
    "updated": "2026-12-20 21:30:07",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep18_Kapal_Raksasa_di_Tengah_Kota.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep018"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep018",
+   "diposting": {
+    "waktu": "2026-12-25 18:39 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=Fqq4yfLG3Ho"
+    }
+   }
   },
   "19": {
    "status": "selesai",
