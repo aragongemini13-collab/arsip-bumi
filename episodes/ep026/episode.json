@@ -1,0 +1,270 @@
+{
+ "ep": 26,
+ "title": "Ban Kempis dan Rebutan Monster Purba",
+ "topic": "Tyrannosaurus Sue, fosil T-rex terlengkap yang diperebutkan di pengadilan 1990-an",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Sebuah ban truk kempis melahirkan perebutan salah satu fosil dinosaurus termahal di dunia.",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "siang",
+    "weather": "cerah"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Faith, South Dakota",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 2,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "penemuan",
+   "text": "Jadi begini. Agustus sembilan belas sembilan puluh, Sue Hendrickson melihat tulang raksasa menonjol di tebing Dakota Selatan.",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "siang",
+    "weather": "cerah"
+   },
+   "focus": "rumah",
+   "motion": "travel",
+   "label": "12 Agustus 1990",
+   "mood": "kagum",
+   "sfx": [
+    "langkah"
+   ],
+   "focus2": "luas",
+   "travel_at": 8.0,
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "kelengkapan",
+   "text": "Itu kerangka T-rex dengan kelengkapan sekitar delapan puluh lima persen, terutuh dalam sejarah.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "85%",
+      "sub": "kelengkapan tulang"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "angka1",
+   "motion": "push",
+   "label": "",
+   "mood": "kagum",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 6.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "85% LENGKAP",
+     "sub": "Rekor Dunia",
+     "at": 6.0
+    }
+   ]
+  },
+  {
+   "key": "sengketa",
+   "text": "Lalu pada sembilan belas sembilan puluh dua, sengketa hak milik membuat pemerintah menyita sang fosil.",
+   "scene": "ruang",
+   "params": {
+    "variant": "ruang_sidang",
+    "time": "siang",
+    "board": "SENGKETA SUE 1992"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "South Dakota, 1992",
+   "mood": "tegang",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "pejabat",
+    "count": 3,
+    "action": "bicara",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "putusan",
+   "text": "Pemilik lahan akhirnya memenangkan perkara dan memutuskan menjual tulang purba itu ke balai lelang.",
+   "scene": "ruang",
+   "params": {
+    "variant": "ruang_sidang",
+    "time": "siang",
+    "board": "PUTUSAN SIDANG 1996"
+   },
+   "focus": "meja",
+   "motion": "pull",
+   "label": "",
+   "mood": "tenang",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "pejabat",
+    "count": 2,
+    "action": "diam",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "lelang",
+   "text": "Dalam waktu kurang dari sepuluh menit, museum Chicago menebusnya seharga delapan koma tiga juta dolar.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "< 10 MENIT",
+      "sub": "durasi lelang"
+     },
+     {
+      "value": "$8,36 JUTA",
+      "sub": "harga akhir"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "label": "Sotheby's, 4 Okt 1997",
+   "mood": "epik",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 5.0
+    },
+    {
+     "type": "hitung",
+     "at": 11.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$8.362.500",
+     "sub": "Rekor Termahal",
+     "at": 11.0
+    }
+   ]
+  },
+  {
+   "key": "tanya",
+   "text": "Kalau kamu menemukan fosil berharga di tanahmu, kamu jual atau simpan?",
+   "scene": "ruang",
+   "params": {
+    "variant": "museum",
+    "time": "siang",
+    "board": "FIELD MUSEUM"
+   },
+   "focus": "orang",
+   "motion": "push",
+   "label": "Field Museum, Chicago",
+   "mood": "harapan",
+   "sfx": [],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "turis",
+    "count": 3,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Semua keributan jutaan dolar ini tidak akan pernah ada tanpa...",
+   "scene": "padang",
+   "params": {
+    "state": "normal",
+    "time": "siang",
+    "weather": "cerah"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menatap",
+    "where": "luas"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Ban truk kempis memicu perebutan fosil termahal di dunia! Kalau nemu fosil di tanahmu, kamu jual atau simpan? #arsipbumi #trex #sejarah #arkeologi",
+  "instagram": "Sebuah ban truk kempis melahirkan perebutan fosil dinosaurus termahal di dunia.\n\nFosil T-rex Sue yang ditemukan tahun 1990 sempat disita pemerintah dan diperebutkan di pengadilan selama bertahun-tahun sebelum akhirnya dilelang jutaan dolar.\n\nKalau kamu menemukan fosil langka di tanahmu, kamu bakal jual atau simpan?\n\nKirim ke teman kamu yang suka dinosaurus!\n\n#arsipbumi #trex #fosil #sejarahdunia #paleontologi",
+  "youtube_title": "Ban Kempis Berujung Rebutan Fosil Miliaran Rupiah #shorts",
+  "youtube_description": "Fosil Tyrannosaurus Sue yang paling utuh di dunia ditemukan tanpa sengaja karena sebuah ban truk kempes. Sengketa kepemilikannya bahkan menyeret pemerintah hingga berakhir di meja lelang termahal.\n\nKalau kamu menemukan fosil berharga di halamanmu, kamu jual atau simpan?\n\nIlustrasi peristiwa nyata. Sumber: Arsip Sejarah Field Museum Chicago & Catatan Fosil Sue.\n\n#arsipbumi #dinosaurus #sejarah"
+ },
+ "thumbnail": {
+  "shot": "penemuan",
+  "title": "BAN KEMPIS|HARTA PURBA|JUTAAN DOLAR",
+  "hl": 2,
+  "sub": "South Dakota · 1990"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Tyrannosaurus",
+  "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
+  "https://en.wikipedia.org/wiki/Tyrannosaurus"
+ ],
+ "facts": [
+  {
+   "claim": "Fosil Sue ditemukan pada 12 Agustus 1990 di South Dakota",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Tyrannosaurus",
+    "https://en.wikipedia.org/wiki/Sue_(dinosaur)"
+   ]
+  },
+  {
+   "claim": "Tingkat kelengkapan kerangka Sue sekitar 85 persen menjadikannya spesimen T-rex paling lengkap",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Tyrannosaurus",
+    "https://en.wikipedia.org/wiki/Tyrannosaurus"
+   ]
+  },
+  {
+   "claim": "Field Museum memenangkan lelang dengan tawaran tertinggi 7,6 juta dolar dan total biaya akhir 8,3 juta dolar",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
+    "https://en.wikipedia.org/wiki/Tyrannosaurus"
+   ]
+  }
+ ],
+ "omitted": [
+  "perincian perselisihan kepabeanan individu yang tidak berhubungan langsung dengan kepemilikan fosil dinosaurus"
+ ]
+}

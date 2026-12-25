@@ -370,6 +370,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep25_Kota_yang_Lenyap_dalam_Tiga_Puluh_Tujuh_.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep025"
+  },
+  "26": {
+   "status": "siap_video",
+   "title": "Ban Kempis dan Rebutan Monster Purba",
+   "topic": "Tyrannosaurus Sue, fosil T-rex terlengkap yang diperebutkan di pengadilan 1990-an",
+   "words": 108,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/31",
+   "updated": "2026-12-25 23:51:07"
   }
  }
 }
