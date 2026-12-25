@@ -1,0 +1,267 @@
+{
+ "ep": 24,
+ "title": "Tiga Tulang yang Mengubah Sejarah Evolusi",
+ "topic": "Manusia Jawa Trinil 1891",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Tiga potong tulang kecil dari pinggir sungai mengubah seluruh sejarah evolusi manusia.",
+   "scene": "hutan",
+   "params": {
+    "time": "siang",
+    "state": "normal"
+   },
+   "focus": "sungai",
+   "motion": "push",
+   "label": "Trinil, Ngawi",
+   "mood": "misteri",
+   "sfx": [
+    "air_deras",
+    "burung"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "menunjuk",
+    "where": "sungai"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Tahun delapan belas sembilan puluh satu, Eugène Dubois menemukan tempurung tengkorak di tepi Bengawan Solo.",
+   "scene": "hutan",
+   "params": {
+    "time": "siang",
+    "state": "normal"
+   },
+   "focus": "pohon",
+   "motion": "pan",
+   "label": "1891",
+   "mood": "tenang",
+   "sfx": [
+    "burung"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "ilmuwan",
+    "count": 2,
+    "action": "diam",
+    "where": "pohon"
+   }
+  },
+  {
+   "key": "eskalasi",
+   "text": "Penemuan fosil berusia setidaknya tujuh ratus ribu tahun ini langsung mengguncang ilmuwan dunia.",
+   "scene": "prasejarah",
+   "params": {
+    "era": "kapur",
+    "time": "siang",
+    "state": "normal",
+    "kawanan": "campuran"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "700.000 Tahun Lalu",
+   "mood": "purba",
+   "sfx": [
+    "raungan"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "700.000 TAHUN",
+     "sub": "Usia Fosil Trinil",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "key": "pembalikan",
+   "text": "Tapi, keraguan muncul. Sebuah laporan setebal tiga ratus empat puluh dua halaman terbit mempertanyakan keabsahannya.",
+   "scene": "ruang",
+   "params": {
+    "variant": "perpustakaan",
+    "time": "siang",
+    "board": "Laporan Keraguan 1891"
+   },
+   "focus": "meja",
+   "motion": "push",
+   "label": "Kritik Ilmiah",
+   "mood": "tegang",
+   "sfx": [
+    "mesin_ketik"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "342 HALAMAN",
+     "sub": "Laporan Keraguan",
+     "at": 6.0
+    }
+   ],
+   "people": {
+    "type": "ilmuwan",
+    "count": 1,
+    "action": "bicara",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "penjelasan",
+   "text": "Lalu pada sembilan belas tiga puluh enam, penemuan di Sangiran melengkapi teka-teki keberadaan manusia purba ini.",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "pin1",
+   "motion": "travel",
+   "label": "Sangiran & Trinil",
+   "mood": "kagum",
+   "sfx": [],
+   "focus2": "pin2",
+   "travel_at": 5.0,
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Trinil (1891)",
+      "lon": 111.3562,
+      "lat": -7.3719,
+      "at": 2.0
+     },
+     {
+      "name": "Sangiran (1936)",
+      "lon": 110.8351,
+      "lat": -7.4556,
+      "at": 6.0
+     }
+    ],
+    "routes": [
+     {
+      "from": [
+       111.3562,
+       -7.3719
+      ],
+      "to": [
+       110.8351,
+       -7.4556
+      ],
+      "at": 5.0,
+      "until": 16,
+      "icon": "kapal"
+     }
+    ],
+    "rings": [],
+    "plumes": [],
+    "areas": []
+   }
+  },
+  {
+   "key": "dampak",
+   "text": "Kawasan tiga hektare museum kini berdiri untuk mengenang hunian purba sejak satu juta tahun lalu.",
+   "scene": "ruang",
+   "params": {
+    "variant": "museum",
+    "time": "siang",
+    "board": "Museum Trinil"
+   },
+   "focus": "luas",
+   "motion": "orbit",
+   "label": "Museum Trinil, Ngawi",
+   "mood": "hangat",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "3 HEKTAR",
+     "sub": "Area Museum Trinil",
+     "at": 1.0
+    }
+   ],
+   "people": {
+    "type": "pelajar",
+    "count": 3,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Meski sempat diragukan laporan tebal, Manusia Jawa abadi di pelajaran dunia. Menurutmu, mampukah sains membuktikan segalanya?",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Manusia Jawa",
+      "icon": "buku"
+     },
+     {
+      "title": "Pithecanthropus",
+      "icon": "orang"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "static",
+   "label": "Warisan Sejarah",
+   "mood": "epik",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 2,
+    "action": "bicara",
+    "where": "luas"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Tiga potong tulang kecil di Ngawi ini mengubah teori evolusi dunia! Menurutmu, mampukah sains membuktikan segalanya? #arsipbumi #manusiajawa #trinil #sejarahindonesia #sangiran",
+  "instagram": "Tiga potong tulang kecil di tepi Bengawan Solo mengubah teori evolusi dunia. Temuan Eugène Dubois di Trinil sempat diragukan laporan 342 halaman sebelum terbukti secara ilmiah. Menurutmu, mampukah sains membuktikan segalanya? Kirim ke teman yang suka sejarah! #arsipbumi #manusiajawa #trinil #sejarahindonesia #sangiran",
+  "youtube_title": "Tiga Tulang Kecil Mengubah Sejarah Evolusi Manusia #shorts",
+  "youtube_description": "Tiga potong tulang fosil yang ditemukan di Trinil pada 1891 mengguncang teori evolusi dunia. Meski sempat diperdebatkan laporan tebal, temuan Manusia Jawa kini abadi dalam ilmu pengetahuan. Menurutmu, mampukah sains membuktikan segalanya?\n\nIlustrasi peristiwa nyata. Sumber: Wikipedia, Prehistoric Indonesia. #arsipbumi #manusiajawa #sejarahindonesia"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "TIGA TULANG|MENGUBAH|SEJARAH DUNIA",
+  "hl": 1,
+  "sub": "Trinil · 1891"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Manusia_Jawa",
+  "https://id.wikipedia.org/wiki/Trinil",
+  "https://en.wikipedia.org/wiki/Prehistoric_Indonesia"
+ ],
+ "facts": [
+  {
+   "claim": "Eugène Dubois menemukan fosil Manusia Jawa di Trinil, Ngawi pada tahun 1891.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Manusia_Jawa",
+    "https://id.wikipedia.org/wiki/Trinil"
+   ]
+  },
+  {
+   "claim": "Penemuan Homo erectus yang lebih lengkap ditemukan oleh G.H. Ralph von Koenigswald di Sangiran pada tahun 1936.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Manusia_Jawa",
+    "https://en.wikipedia.org/wiki/Prehistoric_Indonesia"
+   ]
+  }
+ ],
+ "omitted": [
+  "perdebatan detail ilmiah antarahli anatomi abad 19 disederhanakan sebagai laporan keraguan 342 halaman"
+ ]
+}

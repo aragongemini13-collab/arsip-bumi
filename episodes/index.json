@@ -338,6 +338,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep23_Letusan_Gunung_Agung_1963_yang_Mendingin.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep023"
+  },
+  "24": {
+   "status": "siap_video",
+   "title": "Tiga Tulang yang Mengubah Sejarah Evolusi",
+   "topic": "Manusia Jawa Trinil 1891",
+   "words": 104,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/28",
+   "updated": "2026-12-25 00:06:24"
   }
  }
 }
