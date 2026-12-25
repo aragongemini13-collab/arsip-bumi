@@ -340,14 +340,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep023"
   },
   "24": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Tiga Tulang yang Mengubah Sejarah Evolusi",
    "topic": "Manusia Jawa Trinil 1891",
    "words": 104,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/28",
-   "updated": "2026-12-25 06:26:17",
-   "voice_used": "tts"
+   "updated": "2026-12-25 06:36:59",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep24_Tiga_Tulang_yang_Mengubah_Sejarah_Evolus.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep024"
   }
  }
 }
