@@ -360,14 +360,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep024"
   },
   "25": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Kota yang Lenyap dalam Tiga Puluh Tujuh Detik",
    "topic": "Gempa dan tsunami Messina 1908",
    "words": 111,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/30",
-   "updated": "2026-12-25 21:25:08",
-   "voice_used": "tts"
+   "updated": "2026-12-25 21:59:52",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep25_Kota_yang_Lenyap_dalam_Tiga_Puluh_Tujuh_.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep025"
   }
  }
 }
