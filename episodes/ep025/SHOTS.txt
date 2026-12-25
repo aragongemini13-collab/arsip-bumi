@@ -1,0 +1,9 @@
+hook | Warga kota pelabuhan megah ini lenyap hanya dalam tiga puluh tujuh detik.
+latar | Jadi begini. Dua puluh delapan Desember sembilan belas nol delapan, fajar dingin menyelimuti Messina.
+gempa_peta | Tepat pukul lima lewat dua puluh, gempa dangkal mengguncang keras dari Selat Messina.
+kehancuran | Guncangan tiga puluh tujuh detik itu langsung meruntuhkan sembilan puluh satu persen bangunan kota.
+tsunami_datang | Tapi dari kegelapan laut selat, longsor bawah air mendadak membangkitkan bahaya berikutnya.
+terjang_tsunam | Dinding gelombang tsunami setinggi dua belas meter seketika menghantam seluruh garis pantai.
+korban_katedra | Lebih dari tujuh puluh lima ribu korban melayang dan katedral kuno pun rata.
+interaksi | Kalau berada di pesisir saat gempa mendadak terjadi, ke mana langkah pertamamu?
+twist_loop | Sejarah pahit ini mengingatkan seberapa cepat alam dapat membuat...

@@ -1,0 +1,337 @@
+{
+ "ep": 25,
+ "title": "Kota yang Lenyap dalam Tiga Puluh Tujuh Detik",
+ "topic": "Gempa dan tsunami Messina 1908",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Warga kota pelabuhan megah ini lenyap hanya dalam tiga puluh tujuh detik.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "pagi",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "Messina, Italia",
+   "mood": "misteri",
+   "sfx": [
+    "keramaian",
+    "langkah"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 3,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Dua puluh delapan Desember sembilan belas nol delapan, fajar dingin menyelimuti Messina.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "pagi",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "gedung",
+   "motion": "pull",
+   "label": "28 Desember 1908, 05:20",
+   "mood": "tenang",
+   "sfx": [
+    "lonceng"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "diam",
+    "where": "gedung"
+   }
+  },
+  {
+   "key": "gempa_peta",
+   "text": "Tepat pukul lima lewat dua puluh, gempa dangkal mengguncang keras dari Selat Messina.",
+   "scene": "peta",
+   "params": {
+    "region": "eropa"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "Selat Messina, Italia",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "M 7.1",
+     "sub": "magnitudo",
+     "at": 6.0
+    }
+   ],
+   "map": {
+    "pins": [
+     {
+      "name": "Pusat Gempa",
+      "lon": 15.65,
+      "lat": 38.18,
+      "at": 10.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 15.65,
+      "lat": 38.18,
+      "at": 11.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "28 DES 1908"
+   }
+  },
+  {
+   "key": "kehancuran",
+   "text": "Guncangan tiga puluh tujuh detik itu langsung meruntuhkan sembilan puluh satu persen bangunan kota.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "37 dtk",
+      "sub": "durasi getaran"
+     },
+     {
+      "value": "91%",
+      "sub": "bangunan hancur"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 1.0
+    },
+    {
+     "type": "hitung",
+     "at": 8.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "tsunami_datang",
+   "text": "Tapi dari kegelapan laut selat, longsor bawah air mendadak membangkitkan bahaya berikutnya.",
+   "scene": "pelabuhan",
+   "params": {
+    "era": "lama",
+    "time": "pagi",
+    "weather": "mendung",
+    "state": "normal"
+   },
+   "focus": "dermaga",
+   "motion": "rise",
+   "label": "Pesisir Messina",
+   "mood": "tegang",
+   "sfx": [
+    "laut",
+    "gemuruh"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga_lama",
+    "count": 2,
+    "action": "menunjuk",
+    "where": "dermaga"
+   }
+  },
+  {
+   "key": "terjang_tsunam",
+   "text": "Dinding gelombang tsunami setinggi dua belas meter seketika menghantam seluruh garis pantai.",
+   "scene": "pelabuhan",
+   "params": {
+    "era": "lama",
+    "time": "pagi",
+    "weather": "mendung",
+    "state": "tsunami"
+   },
+   "focus": "kapal",
+   "motion": "push",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 METER",
+     "sub": "tinggi gelombang",
+     "at": 4.0
+    }
+   ],
+   "people": {
+    "type": "warga_lama",
+    "count": 2,
+    "action": "lari",
+    "where": "kapal"
+   }
+  },
+  {
+   "key": "korban_katedra",
+   "text": "Lebih dari tujuh puluh lima ribu korban melayang dan katedral kuno pun rata.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "pagi",
+    "weather": "mendung",
+    "state": "gempa"
+   },
+   "focus": "alun",
+   "motion": "drop",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 7.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "75.000+",
+     "sub": "korban jiwa",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "eropa_lama",
+    "count": 1,
+    "action": "menatap",
+    "where": "alun"
+   }
+  },
+  {
+   "key": "interaksi",
+   "text": "Kalau berada di pesisir saat gempa mendadak terjadi, ke mana langkah pertamamu?",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "pagi",
+    "weather": "mendung",
+    "state": "gempa"
+   },
+   "focus": "jalan",
+   "motion": "pull",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "bicara",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "twist_loop",
+   "text": "Sejarah pahit ini mengingatkan seberapa cepat alam dapat membuat...",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "pagi",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [
+    "lonceng"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "diam",
+    "where": "luas"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Kota pelabuhan runtuh cuma dalam 37 detik! Kalau ada di pesisir pas gempa, kamu lari ke mana? #arsipbumi #messina1908 #tsunami #sejarahbumi",
+  "instagram": "Tiga puluh tujuh detik guncangan gempa dan terjangan tsunami dua belas meter meluluhlantakkan kota Messina pada tahun sembilan belas nol delapan. Kalau berada di tepi laut saat gempa hebat, ke mana langkah pertamamu? Kirim ke teman yang suka sejarah! #arsipbumi #messina1908 #tsunami #sejarahdunia #bencanaalam",
+  "youtube_title": "Kota Ini Lenyap Hanya dalam 37 Detik! #shorts",
+  "youtube_description": "Gempa dan tsunami dahsyat di Selat Messina tahun 1908 menghancurkan 91 persen kota dalam hitungan detik. Kalau kamu ada di pesisir saat gempa, apa tindakan pertamamu? Ilustrasi peristiwa nyata. Sumber: Arsip Sejarah Gempa Messina 1908. #arsipbumi #messina1908 #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "KOTA LENYAP|DALAM 37 DETIK|TSUNAMI MESSINA",
+  "hl": 2,
+  "sub": "Messina · 1908"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gempa_bumi_Messina_1908"
+ ],
+ "facts": [
+  {
+   "claim": "Gempa Messina 1908 berkekuatan 7,1 Mw dan guncangannya berlangsung selama 37 detik pada 28 Desember 1908.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Messina_1908"
+   ]
+  },
+  {
+   "claim": "Tsunami setinggi 12 meter menerjang pesisir setelah longsor bawah laut yang dipicu oleh gempa.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Messina_1908"
+   ]
+  },
+  {
+   "claim": "Sebanyak setidaknya 91% bangunan di Messina hancur dan total korban jiwa diperkirakan 75.000 hingga 82.000 orang.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Messina_1908"
+   ]
+  }
+ ],
+ "omitted": [
+  "Rincian angka korban terpisah 25.000 orang di luar Reggio Calabria dan 75.000 orang di Reggio Calabria dihindari karena perhitungannya tidak konsisten dengan rentang umum 75.000 hingga 82.000 jiwa total."
+ ]
+}

@@ -358,6 +358,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep24_Tiga_Tulang_yang_Mengubah_Sejarah_Evolus.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep024"
+  },
+  "25": {
+   "status": "siap_video",
+   "title": "Kota yang Lenyap dalam Tiga Puluh Tujuh Detik",
+   "topic": "Gempa dan tsunami Messina 1908",
+   "words": 111,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/30",
+   "updated": "2026-12-25 16:51:51"
   }
  }
 }
