@@ -402,6 +402,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep27_Gempa_Erzincan_1939_Bencana_di_Tengah_Ba.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep027"
+  },
+  "28": {
+   "status": "siap_video",
+   "title": "Pagi Abu di Tanah Pasundan",
+   "topic": "Hujan abu Kelud 2014 sampai Jawa Barat",
+   "words": 117,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/34",
+   "updated": "2026-12-26 23:44:06"
   }
  }
 }

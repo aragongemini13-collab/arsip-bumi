@@ -1,0 +1,301 @@
+{
+ "ep": 28,
+ "title": "Pagi Abu di Tanah Pasundan",
+ "topic": "Hujan abu Kelud 2014 sampai Jawa Barat",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Warga di Jawa Barat terbangun dan mendapati genting rumah mereka memutih tertutup abu pekat.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "pagi",
+    "weather": "mendung",
+    "state": "asap"
+   },
+   "focus": "atap",
+   "motion": "push",
+   "label": "Bandung, 14 Februari 2014",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "menatap",
+    "where": "atap"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Malam tiga belas Februari dua ribu empat belas, Gunung Kelud di Jawa Timur meletus dahsyat.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "malam",
+    "setting": "daratan"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "Gunung Kelud, Jawa Timur",
+   "mood": "tegang",
+   "sfx": [
+    "gemuruh",
+    "ledakan"
+   ],
+   "events": [
+    {
+     "type": "meletus",
+     "at": 13.0
+    },
+    {
+     "type": "guncang",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "lari",
+    "where": "desa"
+   }
+  },
+  {
+   "key": "eskalasi",
+   "text": "Kurang dari dua jam setelah status bahaya diumumkan, kubah lavanya hancur berantakan.",
+   "scene": "gunung",
+   "params": {
+    "stage": "meletus",
+    "time": "malam",
+    "setting": "daratan"
+   },
+   "focus": "kawah",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "ledakan",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 9.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "< 2 JAM",
+     "sub": "jeda ke letusan",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "key": "ledakan",
+   "text": "Dentuman keras terdengar ratusan kilometer, melontarkan kolom abu lebih dari tujuh belas kilometer ke angkasa.",
+   "scene": "langit",
+   "params": {
+    "object": "pesawat",
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "rise",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "kilat",
+     "at": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "> 17 KM",
+     "sub": "tinggi kolom abu",
+     "at": 8.0
+    }
+   ]
+  },
+  {
+   "key": "bandara",
+   "text": "Hembusan angin membawa abu tebal ke arah barat, memaksa tujuh bandara besar ditutup serentak.",
+   "scene": "bandara",
+   "params": {
+    "time": "pagi",
+    "action": "parkir"
+   },
+   "focus": "landasan",
+   "motion": "pan",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "7 BANDARA",
+     "sub": "ditutup total",
+     "at": 8.0
+    }
+   ],
+   "people": {
+    "type": "pekerja",
+    "count": 2,
+    "action": "menatap",
+    "where": "landasan"
+   }
+  },
+  {
+   "key": "jalanan",
+   "text": "Di Jawa Timur dan Tengah, jarak pandang anjlok menjadi tiga meter dan abu berubah jadi lumpur.",
+   "scene": "kota_modern",
+   "params": {
+    "time": "pagi",
+    "weather": "hujan",
+    "state": "asap"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "hujan",
+    "keramaian"
+   ],
+   "events": [],
+   "signs": [
+    {
+     "text": "3-5 METER",
+     "sub": "jarak pandang",
+     "at": 8.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "korban",
+   "text": "Empat warga wafat akibat dampak ikutan. Kamu sempat mengalami pagi kelabu akibat abu letusan ini?",
+   "scene": "ruang",
+   "params": {
+    "variant": "rumah",
+    "time": "siang",
+    "board": "FEBRUARI 2014"
+   },
+   "focus": "orang",
+   "motion": "static",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 2.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "diam",
+    "where": "meja"
+   }
+  },
+  {
+   "key": "twist",
+   "text": "Hebatnya, amukan raksasa yang melumpuhkan separuh Pulau Jawa ini tuntas hanya dalam semalam, sebelum...",
+   "scene": "peta",
+   "params": {
+    "region": "jawa_bali"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "kagum",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Gunung Kelud",
+      "lon": 112.31,
+      "lat": -7.93,
+      "at": 5.0
+     },
+     {
+      "name": "Bandung",
+      "lon": 107.61,
+      "lat": -6.91,
+      "at": 7.0
+     }
+    ],
+    "routes": [],
+    "rings": [],
+    "plumes": [
+     {
+      "lon": 112.31,
+      "lat": -7.93,
+      "at": 6.0,
+      "dir": 250.0
+     }
+    ],
+    "areas": [],
+    "date": "14 FEB 2014"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Genting rumah di Bandung memutih padahal gunungnya di Jawa Timur. Kamu sempat mengalami pagi kelabu ini? #arsipbumi #kelud #gunungkelud #sejarahindonesia",
+  "instagram": "Warga di Jawa Barat kaget saat genting rumah mendadak putih tertutup abu tebal dari Jawa Timur. Letusan Kelud 2014 melumpuhkan tujuh bandara besar dalam hitungan jam. Kamu sempat mengalami pagi kelabu akibat abu letusan ini? Kirim ke teman yang suka sejarah! #arsipbumi #kelud #gunungkelud #bencanaalam #sejarahindonesia",
+  "youtube_title": "Genting Memutih di Bandung Akibat Gunung Jawa Timur #shorts",
+  "youtube_description": "Letusan Gunung Kelud 2014 melontarkan abu sejauh ratusan kilometer hingga menyeberang ke Jawa Barat. Kamu sempat mengalami pagi kelabu akibat abu letusan ini? Ilustrasi peristiwa nyata. Sumber: Arsip PVMBG dan data kebencanaan nasional. #arsipbumi #kelud #bencanaalam"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "GENTING MEMUTIH|KARENA ABU|DARI TIMUR",
+  "hl": 1,
+  "sub": "Jawa · Februari 2014"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gunung_Kelud",
+  "https://id.wikipedia.org/wiki/Letusan_Kelud_2014"
+ ],
+ "facts": [
+  {
+   "claim": "Letusan Kelud 2014 menyebarkan abu vulkanik hingga ke Jawa Barat seperti Ciamis dan Bandung.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Kelud_2014",
+    "https://id.wikipedia.org/wiki/Gunung_Kelud"
+   ]
+  },
+  {
+   "claim": "Sebanyak tujuh bandara di Pulau Jawa ditutup akibat paparan abu vulkanik Kelud 2014.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Letusan_Kelud_2014",
+    "https://id.wikipedia.org/wiki/Gunung_Kelud"
+   ]
+  }
+ ],
+ "omitted": [
+  "perbedaan catatan sebaran abu masa lalu (1901 ke Bogor, 1951 ke Bandung) dihindari demi fokus pada letusan 2014",
+  "angka kerugian rupiah pada kebun apel dan bandara dihindari demi menjaga tempo narasi pendek"
+ ]
+}
