@@ -390,6 +390,15 @@
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep26_Ban_Kempis_dan_Rebutan_Monster_Purba.mp4",
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep026"
+  },
+  "27": {
+   "status": "siap_video",
+   "title": "Gempa Erzincan 1939: Bencana di Tengah Badai Salju",
+   "topic": "Gempa Erzincan 1939: narapidana penyelamat di tengah badai salju",
+   "words": 109,
+   "voice_mode": "tts",
+   "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/33",
+   "updated": "2026-12-26 16:03:52"
   }
  }
 }

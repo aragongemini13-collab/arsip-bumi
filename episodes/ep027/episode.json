@@ -1,0 +1,294 @@
+{
+ "ep": 27,
+ "title": "Gempa Erzincan 1939: Bencana di Tengah Badai Salju",
+ "topic": "Gempa Erzincan 1939: narapidana penyelamat di tengah badai salju",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Puluhan ribu warga terjebak di bawah reruntuhan saat suhu minus tiga puluh derajat.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "malam",
+    "weather": "salju",
+    "state": "gempa"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "Erzincan, Turki · 1939",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "salju",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "gempa",
+     "at": 2.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "-30°C",
+     "sub": "suhu ekstrem",
+     "at": 9.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 4,
+    "action": "panik",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Pada dua puluh tujuh Desember seribu sembilan ratus tiga puluh sembilan, gempa tujuh koma delapan melanda Erzincan, Turki.",
+   "scene": "peta",
+   "params": {
+    "region": "timur_tengah"
+   },
+   "focus": "pin1",
+   "motion": "drop",
+   "label": "27 Desember 1939",
+   "mood": "misteri",
+   "sfx": [
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 14.0
+    }
+   ],
+   "signs": [],
+   "map": {
+    "pins": [
+     {
+      "name": "Erzincan",
+      "lon": 39.5,
+      "lat": 39.75,
+      "at": 18.0
+     }
+    ],
+    "routes": [],
+    "rings": [
+     {
+      "lon": 39.5,
+      "lat": 39.75,
+      "at": 14.0
+     }
+    ],
+    "plumes": [],
+    "areas": [],
+    "date": "27 DES 1939"
+   }
+  },
+  {
+   "key": "kerusakan",
+   "text": "Guncangan meretakkan tanah sepanjang tiga ratus enam puluh kilometer dan merusak seratus enam belas ribu bangunan.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "malam",
+    "weather": "salju",
+    "state": "gempa"
+   },
+   "focus": "gedung",
+   "motion": "pan",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "gemuruh",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "gempa",
+     "at": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "360 KM",
+     "sub": "retakan tanah",
+     "at": 5.0
+    }
+   ],
+   "people": {
+    "type": "warga",
+    "count": 3,
+    "action": "panik",
+    "where": "gedung"
+   }
+  },
+  {
+   "key": "eskalasi",
+   "text": "Laporan awal mencatat delapan ribu korban jiwa. Namun dalam sehari, angka kematian membengkak menjadi dua puluh ribu orang.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "8.000",
+      "sub": "korban awal"
+     },
+     {
+      "value": "20.000",
+      "sub": "hari berikutnya"
+     }
+    ],
+    "theme": "gelap"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 4.0
+    },
+    {
+     "type": "hitung",
+     "at": 14.0
+    },
+    {
+     "type": "redup",
+     "at": 10.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "masalah",
+   "text": "Tapi musuh terbesar korban selamat bukanlah guncangan susulan, melainkan badai salju ekstrem dan suhu pembeku.",
+   "scene": "salju",
+   "params": {
+    "setting": "desa",
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "salju",
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "badai_salju",
+     "at": 10.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 2,
+    "action": "menatap",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "penjelasan_dan",
+   "text": "Rangkaian gempa di sepanjang Patahan Anatolia Utara ini terus menjalar selama enam puluh tahun.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "Geser 3.7m",
+      "icon": "gempa"
+     },
+     {
+      "title": "Pergeseran 60Thn",
+      "icon": "panah"
+     }
+    ],
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [
+    "angin"
+   ],
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 1,
+    "action": "bicara",
+    "where": "luas"
+   }
+  },
+  {
+   "key": "twist_loop",
+   "text": "Bencana ini membuktikan suhu pembeku bisa lebih mematikan daripada guncangan bumi, terutama ketika...",
+   "scene": "salju",
+   "params": {
+    "setting": "gunung",
+    "time": "malam"
+   },
+   "focus": "luas",
+   "motion": "pull",
+   "label": "",
+   "mood": "sedih",
+   "sfx": [
+    "salju",
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "warga",
+    "count": 1,
+    "action": "diam",
+    "where": "luas"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Puluhan ribu warga terjebak di bawah reruntuhan saat suhu minus 30 derajat. Menurutmu, mana yang lebih menakutkan, gempa atau badai salju? #arsipbumi #gempaerzincan #sejarah #bencanaalam",
+  "instagram": "Puluhan ribu warga terjebak di bawah reruntuhan saat suhu minus 30 derajat. Gempa Erzincan 1939 menewaskan lebih dari 32 ribu jiwa akibat guncangan dahsyat dan cuaca ekstrem. Menurutmu, mana yang lebih menakutkan, gempa atau badai salju? Kirim ke teman yang suka sejarah! #arsipbumi #gempaerzincan #sejarah #bencanaalam",
+  "youtube_title": "Puluhan Warga Terjebak Badai dan Gempa #shorts",
+  "youtube_description": "Gempa dahsyat Erzincan 1939 terjadi di tengah badai salju ekstrem. Menurutmu, mana yang lebih menakutkan, gempa atau badai salju? Ilustrasi peristiwa nyata. Sumber: https://id.wikipedia.org/wiki/Gempa_bumi_Erzincan_1939 #arsipbumi #gempaerzincan #sejarah"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "TERJEBAK GEMPA|DAN BADAI SALJU|MINUS 30 DERAJAT",
+  "hl": 3,
+  "sub": "Erzincan, Turki · 1939"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Gempa_bumi_Erzincan_1939",
+  "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes",
+  "https://id.wikipedia.org/wiki/Gempa_bumi_İzmit_1999"
+ ],
+ "facts": [
+  {
+   "claim": "Gempa Erzincan 1939 berkekuatan 7,8 Mw dan merupakan gempa terkuat kedua yang pernah tercatat di Turki.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Erzincan_1939",
+    "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes"
+   ]
+  },
+  {
+   "claim": "Gempa memicu pergerakan patahan yang bergeser secara progresif dari timur ke barat di Sesar Anatolia Utara selama 60 tahun.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Gempa_bumi_Erzincan_1939",
+    "https://id.wikipedia.org/wiki/Gempa_bumi_İzmit_1999"
+   ]
+  }
+ ],
+ "omitted": [
+  "Angka korban awal 8.000 meningkat ke 20.000 dan hasil akhir disepakati 32.968 korban jiwa."
+ ]
+}
