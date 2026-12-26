@@ -313,6 +313,11 @@ def main():
         return
 
     ix = load_index()
+    if not a.ep.strip() and not a.ulang:   # scheduled retries: once today's episode is out, later runs do nothing (1 post per day)
+        today = time.strftime('%Y-%m-%d', time.gmtime(time.time() + 7 * 3600))
+        if any(str((v.get('diposting') or {}).get('waktu', '')).startswith(today) for v in ix['episodes'].values()):
+            log(f'Episode hari ini ({today}) sudah tayang: tidak ada yang diposting lagi.')
+            return
     n = pick(ix, a.ep.strip(), a.ulang)
     if n is None:
         log('Antrian kosong: tidak ada episode selesai yang belum diposting.')

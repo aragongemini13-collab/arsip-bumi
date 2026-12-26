@@ -8,7 +8,7 @@ name: "4. Upload Otomatis (TikTok, Instagram, YouTube)"
 # Jam posting bisa diganti lewat variable JAM_POSTING (mis. 19:00).
 on:
   schedule:
-    - cron: '20 4 * * *'   # 11:20 WIB; job menunggu sampai jam posting (antisipasi jadwal GitHub yang suka telat)
+    - cron: '20 4,7,10,13 * * *'   # 11:20 WIB (menunggu jam posting 12.00); 14.20/17.20/20.20 = coba ulang kalau hari ini belum tayang
   workflow_dispatch:
     inputs:
       ep: {description: 'Nomor episode (kosong = antrian berikutnya). Isi "cek" untuk mengecek API key Zernio, "uji-email" untuk kirim email uji', required: false, default: ''}
