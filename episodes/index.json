@@ -392,14 +392,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep026"
   },
   "27": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Gempa Erzincan 1939: Bencana di Tengah Badai Salju",
    "topic": "Gempa Erzincan 1939: narapidana penyelamat di tengah badai salju",
    "words": 109,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/33",
-   "updated": "2026-12-26 17:46:19",
-   "voice_used": "tts"
+   "updated": "2026-12-26 17:56:43",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep27_Gempa_Erzincan_1939_Bencana_di_Tengah_Ba.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep027"
   }
  }
 }
