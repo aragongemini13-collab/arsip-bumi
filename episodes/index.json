@@ -297,7 +297,15 @@
    "updated": "2026-12-21 11:19:47",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep19_Getaran_Agar-Agar_di_Bawah_Bantul.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep019"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep019",
+   "diposting": {
+    "waktu": "2026-12-26 18:07 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=ziBrsXTSL_I"
+    }
+   }
   },
   "20": {
    "status": "selesai",
