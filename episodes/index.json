@@ -372,14 +372,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep025"
   },
   "26": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Ban Kempis dan Rebutan Monster Purba",
    "topic": "Tyrannosaurus Sue, fosil T-rex terlengkap yang diperebutkan di pengadilan 1990-an",
    "words": 108,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/31",
-   "updated": "2026-12-26 02:27:12",
-   "voice_used": "tts"
+   "updated": "2026-12-26 02:39:11",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep26_Ban_Kempis_dan_Rebutan_Monster_Purba.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep026"
   }
  }
 }
