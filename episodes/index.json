@@ -337,7 +337,15 @@
    "updated": "2026-12-22 11:16:23",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep21_Tsunami_Tanpa_Gempa_di_Panggung_Seventee.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep021"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep021",
+   "diposting": {
+    "waktu": "2026-12-28 01:30 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=N9bC55ri_Lc"
+    }
+   }
   },
   "22": {
    "status": "selesai",
