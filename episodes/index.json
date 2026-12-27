@@ -424,14 +424,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep028"
   },
   "29": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Tsunami Sirup yang Menenggelamkan Boston",
    "topic": "Banjir molase Boston 1919",
    "words": 117,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/36",
-   "updated": "2026-12-27 17:01:46",
-   "voice_used": "tts"
+   "updated": "2026-12-27 17:17:00",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep29_Tsunami_Sirup_yang_Menenggelamkan_Boston.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep029"
   }
  }
 }
