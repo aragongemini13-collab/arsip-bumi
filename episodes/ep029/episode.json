@@ -1,0 +1,313 @@
+{
+ "ep": 29,
+ "title": "Tsunami Sirup yang Menenggelamkan Boston",
+ "topic": "Banjir molase Boston 1919",
+ "shots": [
+  {
+   "key": "hook",
+   "text": "Tsunami sirup setinggi tujuh koma enam meter pernah menerjang kota Boston dan menenggelamkan jalanan.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "banjir"
+   },
+   "focus": "jalan",
+   "motion": "push",
+   "label": "Boston, Massachusetts",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 5.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "7,6 METER",
+     "sub": "tinggi gelombang",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "eropa_lama",
+    "count": 3,
+    "action": "lari",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "latar",
+   "text": "Jadi begini. Lima belas Januari sembilan belas sembilan belas, sebuah tangki raksasa berdiri di North End.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "gedung",
+   "motion": "pull",
+   "label": "15 Januari 1919",
+   "mood": "tenang",
+   "sfx": [
+    "kereta_kuda"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "diam",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "tangki",
+   "text": "Tangki raksasa itu menampung hingga delapan koma tujuh juta liter molase kental sebelum akhirnya hancur.",
+   "scene": "angka",
+   "params": {
+    "items": [
+     {
+      "value": "8.700.000 L",
+      "sub": "cairan molase"
+     },
+     {
+      "value": "15 METER",
+      "sub": "tinggi tangki"
+     }
+    ],
+    "theme": "terang"
+   },
+   "focus": "luas",
+   "motion": "push",
+   "label": "",
+   "mood": "tegang",
+   "sfx": [],
+   "events": [
+    {
+     "type": "hitung",
+     "at": 3.0
+    }
+   ],
+   "signs": []
+  },
+  {
+   "key": "meledak",
+   "text": "Lalu siang itu, dinding baja mendadak pecah dan memuntahkan gelombang pekat secepat mobil balap.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "banjir"
+   },
+   "focus": "luas",
+   "motion": "drop",
+   "label": "North End, 12:30 Siang",
+   "mood": "bencana",
+   "sfx": [
+    "ledakan",
+    "gemuruh"
+   ],
+   "events": [
+    {
+     "type": "guncang",
+     "at": 6.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 4,
+    "action": "panik",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "dampak",
+   "text": "Gelombang molase melesat lima puluh enam kilometer per jam, merusak rel kereta dan merobohkan gedung.",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "banjir"
+   },
+   "focus": "gedung",
+   "motion": "travel",
+   "label": "",
+   "mood": "bencana",
+   "sfx": [
+    "air_deras"
+   ],
+   "focus2": "jalan",
+   "travel_at": 6.0,
+   "events": [],
+   "signs": [
+    {
+     "text": "56 KM/JAM",
+     "sub": "kecepatan arus",
+     "at": 3.0
+    }
+   ],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "lari",
+    "where": "jalan"
+   }
+  },
+  {
+   "key": "penjelasan",
+   "text": "Sains mencatat, lonjakan suhu mendadak memicu fermentasi gas di dalam tangki berdinding terlalu tipis.",
+   "scene": "papan",
+   "params": {
+    "panels": [
+     {
+      "title": "SUHU NAIK",
+      "icon": "termometer"
+     },
+     {
+      "title": "GAS FERMENTASI",
+      "icon": "angin"
+     },
+     {
+      "title": "BAJA TIPIS",
+      "icon": "rumah"
+     }
+    ],
+    "time": "siang"
+   },
+   "focus": "luas",
+   "motion": "pan",
+   "label": "",
+   "mood": "misteri",
+   "sfx": [],
+   "events": [
+    {
+     "type": "panel",
+     "at": 4.0
+    }
+   ],
+   "signs": [],
+   "people": {
+    "type": "modern",
+    "count": 1,
+    "action": "menunjuk",
+    "where": null
+   }
+  },
+  {
+   "key": "pertanyaan",
+   "text": "Seratus enam belas taruna segera mengevakuasi korban di tengah genangan lengket. Pernahkah kamu membayangkan banjir semanis ini?",
+   "scene": "pelabuhan",
+   "params": {
+    "era": "lama",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "dermaga",
+   "motion": "push",
+   "label": "Kapal USS Nantucket",
+   "mood": "sedih",
+   "sfx": [
+    "keramaian"
+   ],
+   "events": [
+    {
+     "type": "redup",
+     "at": 6.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "116 TARUNA",
+     "sub": "tim evakuasi awal",
+     "at": 0
+    }
+   ],
+   "people": {
+    "type": "tentara_lama",
+    "count": 3,
+    "action": "menatap",
+    "where": "dermaga"
+   }
+  },
+  {
+   "key": "twist_loop",
+   "text": "Puluhan tahun setelahnya, aroma sirup itu konon masih tercium manis tepat sebelum...",
+   "scene": "kota_lama",
+   "params": {
+    "style": "eropa",
+    "time": "siang",
+    "weather": "cerah",
+    "state": "normal"
+   },
+   "focus": "alun",
+   "motion": "orbit",
+   "label": "Warisan Kota Boston",
+   "mood": "misteri",
+   "sfx": [
+    "angin"
+   ],
+   "events": [],
+   "signs": [],
+   "people": {
+    "type": "eropa_lama",
+    "count": 2,
+    "action": "diam",
+    "where": "alun"
+   }
+  }
+ ],
+ "captions": {
+  "tiktok": "Tsunami sirup setinggi 8 meter sapu Boston! Pernahkah kamu membayangkan banjir semanis ini? #arsipbumi #sejarah #boston #bencana",
+  "instagram": "Tsunami sirup setinggi delapan meter pernah menerjang kota Boston pada 1919. Tangki raksasa pecah dan memuntahkan jutaan liter cairan molase pekat ke jalanan. Pernahkah kamu membayangkan banjir semanis ini? Kirim ke teman yang suka sejarah! #arsipbumi #sejarah #bencana #sainsbumi",
+  "youtube_title": "Tsunami Sirup 8 Meter Menelan Kota Boston #shorts",
+  "youtube_description": "Pada 1919, tangki raksasa di Boston pecah dan memuntahkan jutaan liter sirup molase berkecepatan tinggi ke pemukiman warga. Pernahkah kamu membayangkan banjir semanis ini?\n\nIlustrasi peristiwa nyata. Sumber: Plympton (2014) & Catatan Sejarah Boston Molasses Disaster.\n\n#arsipbumi #sejarahdunia #faktanyata"
+ },
+ "thumbnail": {
+  "shot": "hook",
+  "title": "TSUNAMI SIRUP|SAPU KOTA BOSTON|SETINGGI 8 METER",
+  "hl": 1,
+  "sub": "Boston · 1919"
+ },
+ "sources": [
+  "https://id.wikipedia.org/wiki/Bencana_Molase_Boston",
+  "https://www.history.com/news/the-great-molasses-flood-of-1919"
+ ],
+ "facts": [
+  {
+   "claim": "Tangki molase di North End Boston pecah pada 15 Januari 1919 dan memuntahkan sekitar 2,3 juta galon AS cairan molase.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Bencana_Molase_Boston",
+    "https://www.history.com/news/the-great-molasses-flood-of-1919"
+   ]
+  },
+  {
+   "claim": "Gelombang molase mencapai ketinggian puncak 7,6 meter dengan kecepatan arus hingga 56 kilometer per jam.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Bencana_Molase_Boston",
+    "https://www.scientificamerican.com/article/molasses-flood-physics/"
+   ]
+  },
+  {
+   "claim": "Sebanyak 116 taruna dari kapal pelatihan USS Nantucket menjadi kelompok pertama yang tiba di lokasi untuk evakuasi.",
+   "sources": [
+    "https://id.wikipedia.org/wiki/Bencana_Molase_Boston",
+    "https://www.massmoments.org/moment-details/great-molasses-flood.html"
+   ]
+  }
+ ],
+ "omitted": [
+  "Rincian grafis jenazah atau hewan penarik yang terperangkap molase dihilangkan demi kepatuhan etika siaran.",
+  "Klaim sabotase kelompok anarkis dihilangkan karena tidak terbukti di pengadilan."
+ ]
+}
