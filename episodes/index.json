@@ -404,14 +404,16 @@
    "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep027"
   },
   "28": {
-   "status": "dirender",
+   "status": "selesai",
    "title": "Pagi Abu di Tanah Pasundan",
    "topic": "Hujan abu Kelud 2014 sampai Jawa Barat",
    "words": 117,
    "voice_mode": "tts",
    "issue": "https://github.com/aragongemini13-collab/arsip-bumi/issues/34",
-   "updated": "2026-12-27 01:42:04",
-   "voice_used": "tts"
+   "updated": "2026-12-27 01:54:20",
+   "voice_used": "tts",
+   "video": "Arsip_Bumi_Ep28_Pagi_Abu_di_Tanah_Pasundan.mp4",
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep028"
   }
  }
 }
