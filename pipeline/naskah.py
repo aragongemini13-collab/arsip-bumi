@@ -14,9 +14,9 @@ if not a.topic: a.topic = os.environ.get('IN_TOPIC', '') or ''
 if not a.ep and (os.environ.get('IN_EP') or '').strip().isdigit(): a.ep = int(os.environ['IN_EP'])
 if not a.force and os.environ.get('IN_FORCE') == 'true': a.force = True
 ix = load_index(); eps = ix['episodes']
-waiting = [k for k, v in eps.items() if v.get('status') in ('menunggu_suara', 'siap_video')]
+waiting = [k for k, v in eps.items() if v.get('status') in ('menunggu_suara', 'siap_video') or (v.get('status') == 'selesai' and not v.get('diposting'))]   # video jadi tapi belum tayang juga dihitung stok: topik tetap segar (mesin ide) dan antrean tidak menumpuk
 if not a.force and not a.ep and len(waiting) >= int(cfg('scripts_ahead', 2)):
-    log(f'Sudah ada {len(waiting)} naskah menunggu ({", ".join(waiting)}); tidak membuat baru.'); gh_output(made='false'); sys.exit(0)
+    log(f'Sudah ada {len(waiting)} episode menunggu tayang ({", ".join(waiting)}); tidak membuat baru.'); gh_output(made='false'); sys.exit(0)
 n = a.ep or max([int(k) for k, v in eps.items() if v.get('status') != 'duplikat'] + [int(cfg('first_episode', 5)) - 1]) + 1
 if str(n) in eps and not a.ep: n = max(int(k) for k in eps) + 1  # jangan menimpa folder lama
 topics_used = [v.get('topic', '') for v in eps.values() if v.get('topic')]
