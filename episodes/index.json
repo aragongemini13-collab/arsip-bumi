@@ -377,7 +377,15 @@
    "updated": "2026-12-24 00:43:35",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep23_Letusan_Gunung_Agung_1963_yang_Mendingin.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep023"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep023",
+   "diposting": {
+    "waktu": "2026-12-30 03:52 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=13MVskNp1GY"
+    }
+   }
   },
   "24": {
    "status": "selesai",
