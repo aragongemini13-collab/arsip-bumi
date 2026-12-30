@@ -397,7 +397,15 @@
    "updated": "2026-12-25 06:36:59",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep24_Tiga_Tulang_yang_Mengubah_Sejarah_Evolus.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep024"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep024",
+   "diposting": {
+    "waktu": "2026-12-31 03:19 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=qmNdAFgY8Yg"
+    }
+   }
   },
   "25": {
    "status": "selesai",
