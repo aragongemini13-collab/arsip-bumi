@@ -417,7 +417,15 @@
    "updated": "2026-12-25 21:59:52",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep25_Kota_yang_Lenyap_dalam_Tiga_Puluh_Tujuh_.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep025"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep025",
+   "diposting": {
+    "waktu": "2027-01-01 03:36 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=NKWI2QR5XQk"
+    }
+   }
   },
   "26": {
    "status": "selesai",
