@@ -437,7 +437,15 @@
    "updated": "2026-12-26 02:39:11",
    "voice_used": "tts",
    "video": "Arsip_Bumi_Ep26_Ban_Kempis_dan_Rebutan_Monster_Purba.mp4",
-   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep026"
+   "release": "https://github.com/aragongemini13-collab/arsip-bumi/releases/tag/ep026",
+   "diposting": {
+    "waktu": "2027-01-02 03:55 WIB",
+    "platform": {
+     "tiktok": "uploading",
+     "instagram": "processing",
+     "youtube": "published https://www.youtube.com/watch?v=BTp2wY3xpIo"
+    }
+   }
   },
   "27": {
    "status": "selesai",
